@@ -2,7 +2,17 @@ import fs from 'node:fs/promises';
 
 const file = new URL('../_content/ja-copy-pages.json', import.meta.url);
 const source = JSON.parse(await fs.readFile(file, 'utf8'));
-const bead = (campaign) => `https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=${campaign}`;
+const beadPaths = {
+  'dot-ribbon': '/zuan',
+  'dot-star': '/oshare',
+  'dot-heart': '/zuan',
+  'dot-xmas': '/christmas',
+  'dot-christmas': '/christmas'
+};
+const bead = (campaign) => {
+  const collection = beadPaths[campaign] || '/';
+  return `https://beads.mojimoon.com${collection}?utm_source=mojimoon&utm_medium=referral&utm_campaign=${campaign}`;
+};
 
 const pair = (value, label, tags = [], extra = {}) => ({ value, label, tags, ...extra });
 const group = (category, heading, tags, items, extra = {}) => ({ category, heading, tags, ...extra, items });

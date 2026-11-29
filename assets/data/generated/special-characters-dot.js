@@ -53,7 +53,7 @@ window.MojiMoonToolData = {
         "リボン"
       ],
       "wide": true,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
+      "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
     },
     {
       "value": "╭╮╭╮\n╰╯╰╯\n ╰╯",
@@ -64,7 +64,7 @@ window.MojiMoonToolData = {
         "リボン"
       ],
       "wide": true,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
+      "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
     },
     {
       "value": "═╗  ╔═\n ╚╗╔╝\n  ╚╝",
@@ -75,7 +75,7 @@ window.MojiMoonToolData = {
         "リボン"
       ],
       "wide": true,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
+      "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
     },
     {
       "value": "⠤⠤♡⠤⠤",
@@ -86,7 +86,7 @@ window.MojiMoonToolData = {
         "リボン"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
+      "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
     },
     {
       "value": "· · ♡ · ·",
@@ -97,7 +97,7 @@ window.MojiMoonToolData = {
         "リボン"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
+      "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
     },
     {
       "value": "  ✦\n ✦ ✦\n✦   ✦\n ✦ ✦\n  ✦",
@@ -108,7 +108,7 @@ window.MojiMoonToolData = {
         "星"
       ],
       "wide": true,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
+      "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
     },
     {
       "value": "★☆★\n☆★☆\n★☆★",
@@ -119,7 +119,7 @@ window.MojiMoonToolData = {
         "星"
       ],
       "wide": true,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
+      "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
     },
     {
       "value": "✦ · ✦ · ✦",
@@ -130,7 +130,7 @@ window.MojiMoonToolData = {
         "星"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
+      "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
     },
     {
       "value": "⋆･⋆･⋆･⋆",
@@ -141,7 +141,7 @@ window.MojiMoonToolData = {
         "星"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
+      "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
     },
     {
       "value": "⠀✦⠀✦⠀✦",
@@ -152,7 +152,7 @@ window.MojiMoonToolData = {
         "星"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
+      "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
     },
     {
       "value": "♡⠀♡⠀♡",
@@ -163,7 +163,7 @@ window.MojiMoonToolData = {
         "ハート"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
+      "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
     },
     {
       "value": "⢀⣠⣤⣤⣄\n⠙♡  ♡⠋\n ⠈⠛⠛⠁",
@@ -174,7 +174,7 @@ window.MojiMoonToolData = {
         "ハート"
       ],
       "wide": true,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
+      "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
     },
     {
       "value": "· ♡ · ♡ ·",
@@ -185,7 +185,7 @@ window.MojiMoonToolData = {
         "ハート"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
+      "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
     },
     {
       "value": "♥︎.♥︎.♥︎",
@@ -196,7 +196,7 @@ window.MojiMoonToolData = {
         "ハート"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
+      "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
     },
     {
       "value": "  ★\n ★★★\n★★★★★\n  ┃",
@@ -207,7 +207,7 @@ window.MojiMoonToolData = {
         "クリスマス"
       ],
       "wide": true,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-xmas"
+      "beadHref": "https://beads.mojimoon.com/christmas?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-xmas"
     },
     {
       "value": "❄️ · ❄️ · ❄️",
@@ -218,7 +218,7 @@ window.MojiMoonToolData = {
         "クリスマス"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-xmas"
+      "beadHref": "https://beads.mojimoon.com/christmas?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-xmas"
     },
     {
       "value": "🎁┈🎁┈🎁",
@@ -229,7 +229,7 @@ window.MojiMoonToolData = {
         "クリスマス"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-xmas"
+      "beadHref": "https://beads.mojimoon.com/christmas?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-xmas"
     },
     {
       "value": "· · 🎄 · ·",
@@ -240,7 +240,7 @@ window.MojiMoonToolData = {
         "クリスマス"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-xmas"
+      "beadHref": "https://beads.mojimoon.com/christmas?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-xmas"
     }
   ]
 };
