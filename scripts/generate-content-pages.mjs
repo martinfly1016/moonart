@@ -472,15 +472,19 @@ async function syncLegacyListGrids(checkOnly) {
 }
 
 const siteFooterPattern = /<footer class="site-footer">\s*<p>MojiMoon - 文字と絵文字を楽しく使うための無料ツール集。(\s*<a href="\/guide\.html">月文字ガイド<\/a>)?<\/p>\s*<\/footer>/u;
-const beadFooterBlock = '<div class="footer-block"><strong>図案</strong><a href="https://beads.mojimoon.com/" target="_blank" rel="noopener">アイロンビーズ図案（無料）</a></div>';
+const beadFooterAnchor = '<a href="https://beads.mojimoon.com/">アイロンビーズ 図案（無料）</a>';
+const beadFooterBlock = `<div class="footer-block"><strong>図案</strong>${beadFooterAnchor}</div>`;
+const legacyBeadFooterAnchor = '<a href="https://beads.mojimoon.com/" target="_blank" rel="noopener">アイロンビーズ図案（無料）</a>';
 
 function injectBeadFooter(html) {
   const match = html.match(/<footer class="site-footer">[\s\S]*?<\/footer>/u);
   if (!match) return html;
-  const footer = match[0];
-  if (!footer.includes('class="footer-blocks"') || footer.includes('https://beads.mojimoon.com/')) return html;
+  let footer = match[0].split(legacyBeadFooterAnchor).join(beadFooterAnchor);
+  if (!footer.includes('class="footer-blocks"') || footer.includes('https://beads.mojimoon.com/')) {
+    return footer === match[0] ? html : html.replace(match[0], footer);
+  }
   if (!footer.includes('</nav>')) return html;
-  return html.replace(footer, footer.replace('</nav>', `${beadFooterBlock}</nav>`));
+  return html.replace(match[0], footer.replace('</nav>', `${beadFooterBlock}</nav>`));
 }
 
 async function listHtmlFiles(dir) {

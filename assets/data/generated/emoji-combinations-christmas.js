@@ -438,7 +438,7 @@ window.MojiMoonToolData = {
         "絵文字"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-christmas"
+      "beadHref": "https://beads.mojimoon.com/christmas?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-christmas"
     },
     {
       "value": "🎀🎄",
@@ -663,7 +663,7 @@ window.MojiMoonToolData = {
         "雪"
       ],
       "wide": false,
-      "beadHref": "https://beads.mojimoon.com/?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-christmas"
+      "beadHref": "https://beads.mojimoon.com/christmas?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-christmas"
     },
     {
       "value": "❄️✨",
