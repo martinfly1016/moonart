@@ -18,6 +18,14 @@ window.MojiMoonToolData = {
     {
       "label": "布団",
       "query": "布団"
+    },
+    {
+      "label": "あくび",
+      "query": "あくび"
+    },
+    {
+      "label": "うたたね",
+      "query": "うたたね"
     }
   ],
   "categories": [
@@ -32,6 +40,14 @@ window.MojiMoonToolData = {
     {
       "id": "drowsy",
       "label": "眠い"
+    },
+    {
+      "id": "yawn",
+      "label": "あくび"
+    },
+    {
+      "id": "nap",
+      "label": "うたたね"
     },
     {
       "id": "night",
@@ -270,6 +286,332 @@ window.MojiMoonToolData = {
       "category": "drowsy",
       "tags": [
         "眠い",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(´～｀)",
+      "label": "あくび",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "大きなあくび(￣～￣)",
+      "label": "大きなあくび",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "あくび(｡～ω～｡)",
+      "label": "あくびの一言",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(ᵕ～ᵕ)ｚ",
+      "label": "あくびのあと",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(˘～˘)",
+      "label": "口を開けたあくび",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ふぁ(´～ω～`)",
+      "label": "ふぁ",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(๑ᵕ～ᵕ๑)",
+      "label": "丸いあくび",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "大きなあくび(￣□￣)",
+      "label": "口が四角のあくび",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(｡-～-｡)",
+      "label": "小さいあくび",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(っ˘～˘ς)",
+      "label": "頬杖のあくび",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(ᴗ～ᴗ)",
+      "label": "目を閉じたあくび",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "あくびがでる(´-～-`)",
+      "label": "あくびがでる",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(⸝⸝～ ̫ ～⸝⸝)",
+      "label": "ほっぺのあくび",
+      "category": "yawn",
+      "tags": [
+        "眠い",
+        "あくび",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "うたたね(˘ᵕ˘)｡",
+      "label": "うたたね",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "こっくり(｡～ωก)",
+      "label": "こっくり",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(－ω－)ｚｚｚ",
+      "label": "舟をこぐ",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "机でこっくり(＿˘ω˘＿)",
+      "label": "机でこっくり",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "船をこぐ(｡-ε-｡)",
+      "label": "船をこぐ",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(๑˘ᵕ˘๑)こっくり",
+      "label": "小さくこっくり",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "まぶたが重い(｡˘‸˘｡)",
+      "label": "まぶたが重い",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "まだ起きてる(っ˘ ˘c)",
+      "label": "まだ起きてる",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(ᵕωᵕ)｡o○",
+      "label": "思考がとぶ",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "電車でうたたね(¦˘[▓▓]",
+      "label": "電車でうたたね",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字",
+        "布団"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(⸝⸝˘ω˘⸝⸝)ｚ",
+      "label": "ほっぺでうとうと",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "こっくりこっくり(´～ก`)",
+      "label": "こっくりこっくり",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
+        "うとうと",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "うたた寝(∪˘ω˘∪)",
+      "label": "丸まってうたた寝",
+      "category": "nap",
+      "tags": [
+        "眠い",
+        "うたたね",
         "うとうと",
         "顔文字"
       ],
