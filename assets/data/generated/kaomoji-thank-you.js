@@ -18,6 +18,18 @@ window.MojiMoonToolData = {
     {
       "label": "返信",
       "query": "返信"
+    },
+    {
+      "label": "推し",
+      "query": "推し"
+    },
+    {
+      "label": "感激",
+      "query": "感激"
+    },
+    {
+      "label": "サンキュー",
+      "query": "サンキュー"
     }
   ],
   "categories": [
@@ -43,7 +55,19 @@ window.MojiMoonToolData = {
     },
     {
       "id": "more",
-      "label": "ほか"
+      "label": "文末"
+    },
+    {
+      "id": "oshi",
+      "label": "推し"
+    },
+    {
+      "id": "glad",
+      "label": "感激"
+    },
+    {
+      "id": "saved",
+      "label": "サンキュー"
     }
   ],
   "pageSize": 160,
@@ -126,6 +150,17 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
+      "value": "(๑′ᴗ‵๑)",
+      "label": "(๑′ᴗ‵๑)",
+      "category": "short",
+      "tags": [
+        "ありがとう",
+        "短い"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
       "value": "(人´∀`)",
       "label": "頭を下げるお礼",
       "category": "polite",
@@ -183,6 +218,17 @@ window.MojiMoonToolData = {
     {
       "value": "(〃￣∇￣)ﾉ",
       "label": "明るいお辞儀",
+      "category": "polite",
+      "tags": [
+        "ありがとう",
+        "感謝"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(人´ω｀*)",
+      "label": "(人´ω｀*)",
       "category": "polite",
       "tags": [
         "ありがとう",
@@ -316,6 +362,61 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
+      "value": "( ˶ˆᗜˆ˵ )",
+      "label": "( ˶ˆᗜˆ˵ )",
+      "category": "cute",
+      "tags": [
+        "ありがとう",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(◍ ´꒳` ◍)",
+      "label": "(◍ ´꒳` ◍)",
+      "category": "cute",
+      "tags": [
+        "ありがとう",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(๑•ᴗ•๑)♡",
+      "label": "(๑•ᴗ•๑)♡",
+      "category": "cute",
+      "tags": [
+        "ありがとう",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(ㅅ´ ˘ `)♡",
+      "label": "(ㅅ´ ˘ `)♡",
+      "category": "cute",
+      "tags": [
+        "ありがとう",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(*ᴗ͈ˬᴗ͈)ꕤ*.ﾟ",
+      "label": "(*ᴗ͈ˬᴗ͈)ꕤ*.ﾟ",
+      "category": "cute",
+      "tags": [
+        "ありがとう",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
       "value": "ありがとう(ᵕ̤ᴗᵕ̤)",
       "label": "一言の後ろ",
       "category": "reply",
@@ -377,76 +478,6 @@ window.MojiMoonToolData = {
       "tags": [
         "ありがとう",
         "返信"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "( ˶ˆᗜˆ˵ )",
-      "label": "( ˶ˆᗜˆ˵ )",
-      "category": "more",
-      "tags": [
-        "その他"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "(◍ ´꒳` ◍)",
-      "label": "(◍ ´꒳` ◍)",
-      "category": "more",
-      "tags": [
-        "その他"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "(๑•ᴗ•๑)♡",
-      "label": "(๑•ᴗ•๑)♡",
-      "category": "more",
-      "tags": [
-        "その他"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "(人´ω｀*)",
-      "label": "(人´ω｀*)",
-      "category": "more",
-      "tags": [
-        "その他"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "(ㅅ´ ˘ `)♡",
-      "label": "(ㅅ´ ˘ `)♡",
-      "category": "more",
-      "tags": [
-        "その他"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "(*ᴗ͈ˬᴗ͈)ꕤ*.ﾟ",
-      "label": "(*ᴗ͈ˬᴗ͈)ꕤ*.ﾟ",
-      "category": "more",
-      "tags": [
-        "その他"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "(๑′ᴗ‵๑)",
-      "label": "(๑′ᴗ‵๑)",
-      "category": "more",
-      "tags": [
-        "その他"
       ],
       "wide": false,
       "beadHref": ""
@@ -687,6 +718,318 @@ window.MojiMoonToolData = {
       "category": "more",
       "tags": [
         "その他"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "推しにありがとう(｡♡‿♡｡)",
+      "label": "推しへのお礼",
+      "category": "oshi",
+      "tags": [
+        "ありがとう",
+        "推し",
+        "感謝",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "会いに行けて、それだけで(๑ˊᗜˋ๑)",
+      "label": "現場のあと",
+      "category": "oshi",
+      "tags": [
+        "ありがとう",
+        "推し",
+        "感謝",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "今日の歌、胸に残ってます(ﾉ´∀｀*)♡",
+      "label": "歌へのお礼",
+      "category": "oshi",
+      "tags": [
+        "ありがとう",
+        "推し",
+        "感謝",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ペンライト振れて幸せ(♡˘꒳˘♡)",
+      "label": "ペンライト",
+      "category": "oshi",
+      "tags": [
+        "ありがとう",
+        "推し",
+        "感謝",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "手紙の最後は、ありがとう(｡•́‿•̀｡)",
+      "label": "手紙の結び",
+      "category": "oshi",
+      "tags": [
+        "ありがとう",
+        "推し",
+        "感謝",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "画面の向こうまで届きますように(っ˘ω˘っ)",
+      "label": "画面の向こう",
+      "category": "oshi",
+      "tags": [
+        "ありがとう",
+        "推し",
+        "感謝",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "次の現場も、この顔で待ってます(๑•̀ㅂ•́)و",
+      "label": "次の現場",
+      "category": "oshi",
+      "tags": [
+        "ありがとう",
+        "推し",
+        "感謝",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "尊い日をありがとう(˶ᵔ ᵕ ᵔ˶)",
+      "label": "尊い日",
+      "category": "oshi",
+      "tags": [
+        "ありがとう",
+        "推し",
+        "感謝",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "うれしくて跳ねてる(ﾉ´∀`)ﾉﾞ",
+      "label": "跳ねるお礼",
+      "category": "glad",
+      "tags": [
+        "ありがとう",
+        "うれしい",
+        "感激",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "胸がいっぱいのありがとう(｡>ω<｡)",
+      "label": "胸がいっぱい",
+      "category": "glad",
+      "tags": [
+        "ありがとう",
+        "うれしい",
+        "感激",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "感激です(๑°꒳°๑)♡",
+      "label": "感激",
+      "category": "glad",
+      "tags": [
+        "ありがとう",
+        "うれしい",
+        "感激",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "きらきらが止まらない( ✧Д✧ )",
+      "label": "きらきら",
+      "category": "glad",
+      "tags": [
+        "ありがとう",
+        "うれしい",
+        "感激",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "飛び上がるありがとう(ﾉ≧∀≦)ﾉ",
+      "label": "飛び上がる",
+      "category": "glad",
+      "tags": [
+        "ありがとう",
+        "うれしい",
+        "感激",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "泣きそうなくらい嬉しい(；ᵕ；)♡",
+      "label": "泣きそう",
+      "category": "glad",
+      "tags": [
+        "ありがとう",
+        "うれしい",
+        "感激",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "宝物みたいな一言(｡•̀ᴗ-)★",
+      "label": "宝物",
+      "category": "glad",
+      "tags": [
+        "ありがとう",
+        "うれしい",
+        "感激",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "幸せがこぼれる(♡ˊ꒳ˋ♡)",
+      "label": "こぼれる幸せ",
+      "category": "glad",
+      "tags": [
+        "ありがとう",
+        "うれしい",
+        "感激",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "サンキュー(・∀・)ﾉ",
+      "label": "サンキュー",
+      "category": "saved",
+      "tags": [
+        "ありがとう",
+        "助かった",
+        "サンキュー",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "助かった、本当(人´•ω•`)",
+      "label": "本当に助かった",
+      "category": "saved",
+      "tags": [
+        "ありがとう",
+        "助かった",
+        "サンキュー",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "助け舟ありがとう(；ω；)ﾉ",
+      "label": "助け舟",
+      "category": "saved",
+      "tags": [
+        "ありがとう",
+        "助かった",
+        "サンキュー",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "間に合ったよ、サンキュー(ง ˃̵ᴗ˂̵)ว",
+      "label": "間に合った",
+      "category": "saved",
+      "tags": [
+        "ありがとう",
+        "助かった",
+        "サンキュー",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "君がいて助かった(｡•ω•｡)ﾉ♡",
+      "label": "いてくれて",
+      "category": "saved",
+      "tags": [
+        "ありがとう",
+        "助かった",
+        "サンキュー",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "サンキューを顔で置く(๑˃̵ᴗ˂̵)و",
+      "label": "顔でサンキュー",
+      "category": "saved",
+      "tags": [
+        "ありがとう",
+        "助かった",
+        "サンキュー",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "もう大丈夫、ありがとう( ˶ˆ꒳ˆ˵ )",
+      "label": "もう大丈夫",
+      "category": "saved",
+      "tags": [
+        "ありがとう",
+        "助かった",
+        "サンキュー",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ピンチのあとです(人ᵕᴗᵕ)感謝",
+      "label": "ピンチのあと",
+      "category": "saved",
+      "tags": [
+        "ありがとう",
+        "助かった",
+        "サンキュー",
+        "顔文字"
       ],
       "wide": false,
       "beadHref": ""
