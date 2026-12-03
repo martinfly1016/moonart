@@ -16,6 +16,10 @@ window.MojiMoonToolData = {
       "query": "結晶"
     },
     {
+      "label": "特殊文字",
+      "query": "特殊文字"
+    },
+    {
       "label": "寒い",
       "query": "寒い"
     },
@@ -26,6 +30,10 @@ window.MojiMoonToolData = {
     {
       "label": "こたつ",
       "query": "こたつ"
+    },
+    {
+      "label": "冬至",
+      "query": "冬至"
     },
     {
       "label": "推し",
@@ -42,12 +50,24 @@ window.MojiMoonToolData = {
       "label": "かわいい"
     },
     {
+      "id": "snowcute",
+      "label": "雪あそび"
+    },
+    {
       "id": "snow",
       "label": "雪"
     },
     {
+      "id": "symbol",
+      "label": "特殊文字"
+    },
+    {
       "id": "cold",
       "label": "寒い"
+    },
+    {
+      "id": "coldcombo",
+      "label": "寒い絵文字"
     },
     {
       "id": "snowman",
@@ -56,6 +76,10 @@ window.MojiMoonToolData = {
     {
       "id": "home",
       "label": "おうち"
+    },
+    {
+      "id": "december",
+      "label": "12月"
     },
     {
       "id": "date",
@@ -184,6 +208,118 @@ window.MojiMoonToolData = {
         "顔文字"
       ],
       "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "🐻‍❄️🤍",
+      "label": "しろくま",
+      "category": "snowcute",
+      "tags": [
+        "雪",
+        "かわいい",
+        "絵文字",
+        "白い",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🐱🤍❄️",
+      "label": "白い猫",
+      "category": "snowcute",
+      "tags": [
+        "雪",
+        "かわいい",
+        "絵文字",
+        "白い",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🐇❄️",
+      "label": "雪原のうさぎ",
+      "category": "snowcute",
+      "tags": [
+        "雪",
+        "かわいい",
+        "絵文字",
+        "白い",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🍦🤍❄️",
+      "label": "雪見の白",
+      "category": "snowcute",
+      "tags": [
+        "雪",
+        "かわいい",
+        "絵文字",
+        "白い",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🍡❄️",
+      "label": "雪見だんご",
+      "category": "snowcute",
+      "tags": [
+        "雪",
+        "かわいい",
+        "絵文字",
+        "白い",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🧤⚪️❄️",
+      "label": "雪合戦",
+      "category": "snowcute",
+      "tags": [
+        "雪",
+        "かわいい",
+        "絵文字",
+        "白い",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🛷🏔️❄️",
+      "label": "雪山のそり",
+      "category": "snowcute",
+      "tags": [
+        "雪",
+        "かわいい",
+        "絵文字",
+        "白い",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "❄️🛖🕯️",
+      "label": "かまくら",
+      "category": "snowcute",
+      "tags": [
+        "雪",
+        "かわいい",
+        "絵文字",
+        "白い",
+        "冬"
+      ],
+      "wide": false,
       "beadHref": ""
     },
     {
@@ -324,6 +460,136 @@ window.MojiMoonToolData = {
         "顔文字"
       ],
       "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "･ﾟ❄ ･ﾟ❅ ･ﾟ❆ ･ﾟ",
+      "label": "粉雪の一行",
+      "category": "symbol",
+      "tags": [
+        "冬",
+        "特殊文字",
+        "雪",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "˚₊❄ なまえ ❄₊˚",
+      "label": "名前を雪で挟む",
+      "category": "symbol",
+      "tags": [
+        "冬",
+        "特殊文字",
+        "雪",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "┈┈ ❅ ┈┈",
+      "label": "短い区切り",
+      "category": "symbol",
+      "tags": [
+        "冬",
+        "特殊文字",
+        "雪",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "❉ ˚ ❄ ˚ ❉",
+      "label": "結晶を囲む",
+      "category": "symbol",
+      "tags": [
+        "冬",
+        "特殊文字",
+        "雪",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "⁂ ❆ ⁂",
+      "label": "雪の記号",
+      "category": "symbol",
+      "tags": [
+        "冬",
+        "特殊文字",
+        "雪",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "⊹ ･ﾟ ❅ ･ﾟ ⊹",
+      "label": "きらきらの粉雪",
+      "category": "symbol",
+      "tags": [
+        "冬",
+        "特殊文字",
+        "雪",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "✻ ❅ ❆ ✼",
+      "label": "結晶を並べる",
+      "category": "symbol",
+      "tags": [
+        "冬",
+        "特殊文字",
+        "雪",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ᨒ ❄ ˚ ❄ ᨒ",
+      "label": "木のあいだ",
+      "category": "symbol",
+      "tags": [
+        "冬",
+        "特殊文字",
+        "雪",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "₊˚ ❉ ⋆ ❉ ˚₊",
+      "label": "降る雪",
+      "category": "symbol",
+      "tags": [
+        "冬",
+        "特殊文字",
+        "雪",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ꕀ ❅ ꕀ",
+      "label": "小さな枠",
+      "category": "symbol",
+      "tags": [
+        "冬",
+        "特殊文字",
+        "雪",
+        "記号"
+      ],
+      "wide": false,
       "beadHref": ""
     },
     {
@@ -494,6 +760,110 @@ window.MojiMoonToolData = {
         "冬"
       ],
       "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "🪟❄️",
+      "label": "窓の霜",
+      "category": "coldcombo",
+      "tags": [
+        "寒い",
+        "絵文字",
+        "組み合わせ",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "✋️🥶",
+      "label": "凍った手",
+      "category": "coldcombo",
+      "tags": [
+        "寒い",
+        "絵文字",
+        "組み合わせ",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "😮💨❄️",
+      "label": "息が白い",
+      "category": "coldcombo",
+      "tags": [
+        "寒い",
+        "絵文字",
+        "組み合わせ",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🧤🔥",
+      "label": "カイロ",
+      "category": "coldcombo",
+      "tags": [
+        "寒い",
+        "絵文字",
+        "組み合わせ",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🛏️♨️",
+      "label": "湯たんぽ",
+      "category": "coldcombo",
+      "tags": [
+        "寒い",
+        "絵文字",
+        "組み合わせ",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🧣🛌",
+      "label": "毛布",
+      "category": "coldcombo",
+      "tags": [
+        "寒い",
+        "絵文字",
+        "組み合わせ",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🦷🥶",
+      "label": "歯がカチカチ",
+      "category": "coldcombo",
+      "tags": [
+        "寒い",
+        "絵文字",
+        "組み合わせ",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "👂❄️",
+      "label": "耳が冷たい",
+      "category": "coldcombo",
+      "tags": [
+        "寒い",
+        "絵文字",
+        "組み合わせ",
+        "冬"
+      ],
+      "wide": false,
       "beadHref": ""
     },
     {
@@ -703,6 +1073,119 @@ window.MojiMoonToolData = {
         "こたつ",
         "みかん",
         "おうち",
+        "顔文字"
+      ],
+      "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "🟡🛁",
+      "label": "ゆず湯",
+      "category": "december",
+      "tags": [
+        "12月",
+        "冬至",
+        "年の瀬",
+        "冬",
+        "ゆず湯"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "♨️🟡",
+      "label": "ゆずの湯気",
+      "category": "december",
+      "tags": [
+        "12月",
+        "冬至",
+        "年の瀬",
+        "冬",
+        "ゆず湯"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🍠🔥",
+      "label": "焼き芋",
+      "category": "december",
+      "tags": [
+        "12月",
+        "冬至",
+        "年の瀬",
+        "冬",
+        "焼き芋"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🧹🏠",
+      "label": "大掃除",
+      "category": "december",
+      "tags": [
+        "12月",
+        "冬至",
+        "年の瀬",
+        "冬",
+        "大掃除"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "📅🌙",
+      "label": "年の瀬",
+      "category": "december",
+      "tags": [
+        "12月",
+        "冬至",
+        "年の瀬",
+        "冬"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "今日は冬至、ゆず湯にする ♨️",
+      "label": "冬至のゆず湯",
+      "category": "december",
+      "tags": [
+        "12月",
+        "冬至",
+        "年の瀬",
+        "冬",
+        "ゆず湯"
+      ],
+      "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "冬至の夜は焼き芋が先 (˘꒳˘)🍠",
+      "label": "焼き芋が先",
+      "category": "december",
+      "tags": [
+        "12月",
+        "冬至",
+        "年の瀬",
+        "冬",
+        "焼き芋",
+        "顔文字"
+      ],
+      "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "年の瀬、すみから掃こう (っ˘ω˘)っ🧹",
+      "label": "すみから掃く",
+      "category": "december",
+      "tags": [
+        "12月",
+        "冬至",
+        "年の瀬",
+        "冬",
+        "大掃除",
         "顔文字"
       ],
       "wide": true,
