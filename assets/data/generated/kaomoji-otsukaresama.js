@@ -26,6 +26,18 @@ window.MojiMoonToolData = {
     {
       "label": "ありがとう",
       "query": "ありがとう"
+    },
+    {
+      "label": "かわいい",
+      "query": "かわいい"
+    },
+    {
+      "label": "お疲れ様です",
+      "query": "お疲れ様です"
+    },
+    {
+      "label": "推し",
+      "query": "推し"
     }
   ],
   "categories": [
@@ -52,9 +64,25 @@ window.MojiMoonToolData = {
     {
       "id": "emoji",
       "label": "絵文字"
+    },
+    {
+      "id": "keigo",
+      "label": "敬語"
+    },
+    {
+      "id": "cute",
+      "label": "かわいい"
+    },
+    {
+      "id": "combo",
+      "label": "絵文字だけ"
+    },
+    {
+      "id": "oshi",
+      "label": "推し"
     }
   ],
-  "pageSize": 96,
+  "pageSize": 160,
   "items": [
     {
       "value": "( ´ ▽ ` )ﾉ",
@@ -700,6 +728,452 @@ window.MojiMoonToolData = {
         "絵文字",
         "労い",
         "LINE"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "お疲れ様です(ᴗ̤ .̮ ᴗ̤ )",
+      "label": "小さい笑顔の敬語",
+      "category": "keigo",
+      "tags": [
+        "お疲れ様です",
+        "敬語",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "お疲れ様でした(_ _)",
+      "label": "頭を下げる締め",
+      "category": "keigo",
+      "tags": [
+        "お疲れ様です",
+        "敬語",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "本日もお疲れ様でした(˘ᵕ˘)",
+      "label": "本日の締め",
+      "category": "keigo",
+      "tags": [
+        "お疲れ様です",
+        "敬語",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "お疲れ様です(._.)",
+      "label": "短いお辞儀",
+      "category": "keigo",
+      "tags": [
+        "お疲れ様です",
+        "敬語",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "お疲れ様でした(´･ω･`)",
+      "label": "口を結んだ締め",
+      "category": "keigo",
+      "tags": [
+        "お疲れ様です",
+        "敬語",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "本日もお疲れ様でした(ᵕ.ᵕ)",
+      "label": "丸い目の締め",
+      "category": "keigo",
+      "tags": [
+        "お疲れ様です",
+        "敬語",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "お疲れ様です( ˘ ᵕ ˘ )",
+      "label": "やわらかい敬語",
+      "category": "keigo",
+      "tags": [
+        "お疲れ様です",
+        "敬語",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "お疲れ様でした(ᴗ.̮ᴗ)",
+      "label": "にこっとした締め",
+      "category": "keigo",
+      "tags": [
+        "お疲れ様です",
+        "敬語",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "本日もお疲れ様です(ᵕ̈)",
+      "label": "本日の短い顔",
+      "category": "keigo",
+      "tags": [
+        "お疲れ様です",
+        "敬語",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "お疲れ様でした(˶ᵕ˶)",
+      "label": "もふっとした締め",
+      "category": "keigo",
+      "tags": [
+        "お疲れ様です",
+        "敬語",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おつかれ(ᐢ ᵕ ᐢ)",
+      "label": "丸いおつかれ",
+      "category": "cute",
+      "tags": [
+        "かわいい",
+        "おつかれ",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(ᐢ.ˬ.ᐢ)🍵",
+      "label": "お茶を持つうさぎ",
+      "category": "cute",
+      "tags": [
+        "かわいい",
+        "おつかれ",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "꒰ᐢ ᵕ ᐢ꒱おつかれ",
+      "label": "包んだおつかれ",
+      "category": "cute",
+      "tags": [
+        "かわいい",
+        "おつかれ",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ฅ(ᐢ ᵕ ᐢ)ฅ",
+      "label": "猫のおつかれ",
+      "category": "cute",
+      "tags": [
+        "かわいい",
+        "おつかれ",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ʕᵕᴥᵕʔ🍵",
+      "label": "お茶を持つくま",
+      "category": "cute",
+      "tags": [
+        "かわいい",
+        "おつかれ",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おつかれ꒰ ˶ᵕ˶ ꒱",
+      "label": "もふっとおつかれ",
+      "category": "cute",
+      "tags": [
+        "かわいい",
+        "おつかれ",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(ᐢ ᵕ ᐢ)☕",
+      "label": "コーヒーのうさぎ",
+      "category": "cute",
+      "tags": [
+        "かわいい",
+        "おつかれ",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ฅ^ᵕﻌᵕ^ฅおつかれ",
+      "label": "にこっとした猫",
+      "category": "cute",
+      "tags": [
+        "かわいい",
+        "おつかれ",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ʕ•ᴥ•ʔ旦",
+      "label": "湯のみのくま",
+      "category": "cute",
+      "tags": [
+        "かわいい",
+        "おつかれ",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おつかれさま(ᐢ˶ᵕ˶ᐢ)",
+      "label": "もふうさぎのおつかれ",
+      "category": "cute",
+      "tags": [
+        "かわいい",
+        "おつかれ",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🍵🍡🌙",
+      "label": "お茶と月",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🛁🫧🌙",
+      "label": "お風呂と月",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🛏️💤✨",
+      "label": "布団",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🍺🍻🌙",
+      "label": "ビール",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🍰🍮🍵",
+      "label": "スイーツとお茶",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "👏🍵🌸",
+      "label": "拍手とお茶",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🛀🌙💤",
+      "label": "湯船と眠り",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🍙🍵✨",
+      "label": "ごはんとお茶",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🍨🌸🌙",
+      "label": "夜のスイーツ",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🍵⭐👏",
+      "label": "お茶と拍手",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "配信おつかれさま(ᐢ ᵕ ᐢ)",
+      "label": "配信のあと",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "配信",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ライブおつかれ✨",
+      "label": "ライブのあと",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "配信",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "遠征おつかれ(˘ω˘)",
+      "label": "遠征のあと",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "配信",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "撮影おつかれ📷",
+      "label": "撮影のあと",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "配信",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "リハおつかれ(๑•᎑•๑)",
+      "label": "リハーサルのあと",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "配信",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "舞台おつかれ👏",
+      "label": "舞台のあと",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "配信",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "配信おつかれ🍵",
+      "label": "配信にお茶",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "配信",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ライブおつかれさま(´꒳`)",
+      "label": "ライブの締め",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "配信",
+        "お疲れ様"
       ],
       "wide": false,
       "beadHref": ""

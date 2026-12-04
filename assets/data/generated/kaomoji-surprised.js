@@ -30,6 +30,14 @@ window.MojiMoonToolData = {
     {
       "label": "ビックリ",
       "query": "ビックリ"
+    },
+    {
+      "label": "特殊文字",
+      "query": "特殊文字"
+    },
+    {
+      "label": "衝撃",
+      "query": "衝撃"
     }
   ],
   "categories": [
@@ -68,9 +76,25 @@ window.MojiMoonToolData = {
     {
       "id": "emoji",
       "label": "絵文字"
+    },
+    {
+      "id": "symbol",
+      "label": "特殊文字"
+    },
+    {
+      "id": "shock",
+      "label": "衝撃"
+    },
+    {
+      "id": "ecute",
+      "label": "えっ？"
+    },
+    {
+      "id": "animal",
+      "label": "動物"
     }
   ],
-  "pageSize": 160,
+  "pageSize": 200,
   "items": [
     {
       "value": "(☆_☆)",
@@ -1480,6 +1504,414 @@ window.MojiMoonToolData = {
         "びっくり",
         "かわいい",
         "驚き"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "＼ えっ！？ ／",
+      "label": "斜線のえっ",
+      "category": "symbol",
+      "tags": [
+        "特殊文字",
+        "びっくり",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "‼︎ びっくり ‼︎",
+      "label": "二重のびっくり",
+      "category": "symbol",
+      "tags": [
+        "特殊文字",
+        "びっくり",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "＿人人人人人人人＿\n＞　突然の驚き　＜\n￣Y^Y^Y^Y^Y^Y^Y￣",
+      "label": "突然の驚き",
+      "category": "symbol",
+      "tags": [
+        "特殊文字",
+        "びっくり",
+        "記号"
+      ],
+      "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "❢ えっ ❢",
+      "label": "飾りのえっ",
+      "category": "symbol",
+      "tags": [
+        "特殊文字",
+        "びっくり",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "❣ びっくり ❣",
+      "label": "飾りのびっくり",
+      "category": "symbol",
+      "tags": [
+        "特殊文字",
+        "びっくり",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "⁉︎ 驚き ⁉︎",
+      "label": "驚きの疑問符",
+      "category": "symbol",
+      "tags": [
+        "特殊文字",
+        "びっくり",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "Σ えっ Σ",
+      "label": "シグマのえっ",
+      "category": "symbol",
+      "tags": [
+        "特殊文字",
+        "びっくり",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "∑ ！？ ∑",
+      "label": "シグマの疑問",
+      "category": "symbol",
+      "tags": [
+        "特殊文字",
+        "びっくり",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "!? びっくり !?",
+      "label": "半角のびっくり",
+      "category": "symbol",
+      "tags": [
+        "特殊文字",
+        "びっくり",
+        "記号"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "＿人人人人人人人人人＿\n＞　突然のびっくり　＜\n￣Y^Y^Y^Y^Y^Y^Y^Y^Y￣",
+      "label": "突然のびっくり",
+      "category": "symbol",
+      "tags": [
+        "特殊文字",
+        "びっくり",
+        "記号"
+      ],
+      "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "Σ(ﾟロﾟ;)ｶﾞｰﾝ",
+      "label": "のけぞってガーン",
+      "category": "shock",
+      "tags": [
+        "衝撃",
+        "ガーン",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "衝撃Σ(°□°;)",
+      "label": "衝撃の四角い口",
+      "category": "shock",
+      "tags": [
+        "衝撃",
+        "ガーン",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ｶﾞｰﾝ(ﾟＡﾟ;)",
+      "label": "全角の口でガーン",
+      "category": "shock",
+      "tags": [
+        "衝撃",
+        "ガーン",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "Σ(ﾟ□ﾟ;)衝撃",
+      "label": "後ろに衝撃",
+      "category": "shock",
+      "tags": [
+        "衝撃",
+        "ガーン",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(((;ﾟ□ﾟ)))ｶﾞｰﾝ",
+      "label": "震えてガーン",
+      "category": "shock",
+      "tags": [
+        "衝撃",
+        "ガーン",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ガーン(⊙口⊙)",
+      "label": "丸い目のガーン",
+      "category": "shock",
+      "tags": [
+        "衝撃",
+        "ガーン",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "衝撃(ﾟＡﾟ)",
+      "label": "短い衝撃",
+      "category": "shock",
+      "tags": [
+        "衝撃",
+        "ガーン",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "∑(ﾟロﾟ)ｶﾞｰﾝ",
+      "label": "シグマのガーン",
+      "category": "shock",
+      "tags": [
+        "衝撃",
+        "ガーン",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "えっ？(ᐢ ᵒ̴̶̷ ᐢ)",
+      "label": "小さいえっ",
+      "category": "ecute",
+      "tags": [
+        "えっ",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(ᐢ ᵕ ᐢ)？",
+      "label": "丸い疑問",
+      "category": "ecute",
+      "tags": [
+        "えっ",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(˶ᵕ˶)？",
+      "label": "もふっと疑問",
+      "category": "ecute",
+      "tags": [
+        "えっ",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "꒰ ᐢ ᵕ ᐢ ꒱？",
+      "label": "包んだ疑問",
+      "category": "ecute",
+      "tags": [
+        "えっ",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "えっ(˶ ᵕ ˶)",
+      "label": "言葉だけのえっ",
+      "category": "ecute",
+      "tags": [
+        "えっ",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(ᐢ ･□･ ᐢ)",
+      "label": "口が四角の小顔",
+      "category": "ecute",
+      "tags": [
+        "えっ",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "꒰ ˶°□°˶ ꒱",
+      "label": "もふっと口が開く",
+      "category": "ecute",
+      "tags": [
+        "えっ",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "えっ？꒰ᐢ •̥ ༝ •̥ ᐢ꒱",
+      "label": "うるっとしたえっ",
+      "category": "ecute",
+      "tags": [
+        "えっ",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ฅ(°ロ°)ฅ",
+      "label": "口を開けた猫",
+      "category": "animal",
+      "tags": [
+        "動物",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ฅ(º□º)ฅ",
+      "label": "四角い口の猫",
+      "category": "animal",
+      "tags": [
+        "動物",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ʕ•̀ロ•́ʔ",
+      "label": "口を開けたくま",
+      "category": "animal",
+      "tags": [
+        "動物",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ʕ๑°□°ʔ",
+      "label": "丸いくまの驚き",
+      "category": "animal",
+      "tags": [
+        "動物",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(ᐢ°ロ°ᐢ)",
+      "label": "口を開けたうさぎ",
+      "category": "animal",
+      "tags": [
+        "動物",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(ᐢ.□.ᐢ)！",
+      "label": "小さいうさぎの驚き",
+      "category": "animal",
+      "tags": [
+        "動物",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ฅ^•ロ•^ฅ",
+      "label": "耳を立てた猫",
+      "category": "animal",
+      "tags": [
+        "動物",
+        "かわいい",
+        "びっくり"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "／(ᐢ..ᐢ)＼？",
+      "label": "手を上げたうさぎ",
+      "category": "animal",
+      "tags": [
+        "動物",
+        "かわいい",
+        "びっくり"
       ],
       "wide": false,
       "beadHref": ""
