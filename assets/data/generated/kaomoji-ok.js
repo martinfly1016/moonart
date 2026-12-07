@@ -22,6 +22,10 @@ window.MojiMoonToolData = {
     {
       "label": "いいよ",
       "query": "いいよ"
+    },
+    {
+      "label": "絵文字",
+      "query": "絵文字"
     }
   ],
   "categories": [
@@ -52,6 +56,18 @@ window.MojiMoonToolData = {
     {
       "id": "cute",
       "label": "かわいい"
+    },
+    {
+      "id": "emoji",
+      "label": "絵文字"
+    },
+    {
+      "id": "iiyoemoji",
+      "label": "いいよ絵文字"
+    },
+    {
+      "id": "animal",
+      "label": "動物"
     }
   ],
   "pageSize": 200,
@@ -1076,6 +1092,394 @@ window.MojiMoonToolData = {
         "了解",
         "かわいい",
         "りょ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "了解👌",
+      "label": "了解と親指",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "OK",
+        "りょ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "りょ🫡",
+      "label": "りょと敬礼",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "OK",
+        "りょ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🙆‍♀️✨",
+      "label": "丸の了解にきらめき",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "OK",
+        "りょ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "👌💮",
+      "label": "親指と花丸",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "OK",
+        "りょ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "了解です🙆‍♀️",
+      "label": "了解ですと丸",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "OK",
+        "りょ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "りょ👌✨",
+      "label": "りょに親指",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "OK",
+        "りょ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "👍💮",
+      "label": "親指と花丸の印",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "OK",
+        "りょ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "OKです🫡",
+      "label": "OKですと敬礼",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "OK",
+        "りょ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "👌✨りょ",
+      "label": "先に親指",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "OK",
+        "りょ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🙆‍♀️👍",
+      "label": "丸と親指",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "OK",
+        "りょ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "いいよ👌",
+      "label": "いいよと親指",
+      "category": "iiyoemoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "いいよ",
+        "かしこまりました",
+        "承知"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "いいよ✨🙆‍♀️",
+      "label": "いいよにきらめき",
+      "category": "iiyoemoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "いいよ",
+        "かしこまりました",
+        "承知"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "かしこまりました🙇",
+      "label": "かしこまりましたに礼",
+      "category": "iiyoemoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "いいよ",
+        "かしこまりました",
+        "承知"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "承知です👍",
+      "label": "承知ですと親指",
+      "category": "iiyoemoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "いいよ",
+        "かしこまりました",
+        "承知"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "かしこまりました💮",
+      "label": "かしこまりましたに花丸",
+      "category": "iiyoemoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "いいよ",
+        "かしこまりました",
+        "承知"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "いいよ🫡",
+      "label": "いいよと敬礼",
+      "category": "iiyoemoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "いいよ",
+        "かしこまりました",
+        "承知"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "承知です🙆‍♀️",
+      "label": "承知ですと丸",
+      "category": "iiyoemoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "いいよ",
+        "かしこまりました",
+        "承知"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "かしこまりました✨👌",
+      "label": "花丸の前に親指",
+      "category": "iiyoemoji",
+      "tags": [
+        "顔文字",
+        "了解",
+        "絵文字",
+        "いいよ",
+        "かしこまりました",
+        "承知"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "了解ฅ(˶ᵕᵕ˶)ฅ",
+      "label": "猫の了解",
+      "category": "animal",
+      "tags": [
+        "顔文字",
+        "了解",
+        "動物",
+        "猫",
+        "くま",
+        "うさぎ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "りょʕᴥʔ",
+      "label": "短いくまのりょ",
+      "category": "animal",
+      "tags": [
+        "顔文字",
+        "了解",
+        "動物",
+        "猫",
+        "くま",
+        "うさぎ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "了解です(ᐢ. ̫ .ᐢ)",
+      "label": "うさぎの了解です",
+      "category": "animal",
+      "tags": [
+        "顔文字",
+        "了解",
+        "動物",
+        "猫",
+        "くま",
+        "うさぎ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "承知ฅ^•ﻌ•^ฅ",
+      "label": "猫の承知",
+      "category": "animal",
+      "tags": [
+        "顔文字",
+        "了解",
+        "動物",
+        "猫",
+        "くま",
+        "うさぎ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "OKだよʕ•̫͡•ʔ",
+      "label": "くまのOK",
+      "category": "animal",
+      "tags": [
+        "顔文字",
+        "了解",
+        "動物",
+        "猫",
+        "くま",
+        "うさぎ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "いいよ(ᐢ ᴗ ᐢ)",
+      "label": "うさぎのいいよ",
+      "category": "animal",
+      "tags": [
+        "顔文字",
+        "了解",
+        "動物",
+        "猫",
+        "くま",
+        "うさぎ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "りょうかいฅ(•ㅅ•)ฅ",
+      "label": "猫のりょうかい",
+      "category": "animal",
+      "tags": [
+        "顔文字",
+        "了解",
+        "動物",
+        "猫",
+        "くま",
+        "うさぎ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "了解っʕ￫ᴥ￩ʔ",
+      "label": "くまの了解っ",
+      "category": "animal",
+      "tags": [
+        "顔文字",
+        "了解",
+        "動物",
+        "猫",
+        "くま",
+        "うさぎ",
+        "かわいい"
       ],
       "wide": false,
       "beadHref": ""
