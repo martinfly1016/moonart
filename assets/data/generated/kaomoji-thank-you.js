@@ -30,6 +30,10 @@ window.MojiMoonToolData = {
     {
       "label": "サンキュー",
       "query": "サンキュー"
+    },
+    {
+      "label": "あざす",
+      "query": "あざす"
     }
   ],
   "categories": [
@@ -68,6 +72,10 @@ window.MojiMoonToolData = {
     {
       "id": "saved",
       "label": "サンキュー"
+    },
+    {
+      "id": "kudake",
+      "label": "あざす"
     }
   ],
   "pageSize": 160,
@@ -1029,6 +1037,118 @@ window.MojiMoonToolData = {
         "ありがとう",
         "助かった",
         "サンキュー",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "あざす(ᵕᴗᵕ)",
+      "label": "短いあざす",
+      "category": "kudake",
+      "tags": [
+        "ありがとう",
+        "ありがと",
+        "あざす",
+        "くだけた",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "あざっす(｡•ᴗ•｡)",
+      "label": "伸ばしたあざす",
+      "category": "kudake",
+      "tags": [
+        "ありがとう",
+        "ありがと",
+        "あざす",
+        "くだけた",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "さんきゅ(´꒳`)",
+      "label": "さんきゅ",
+      "category": "kudake",
+      "tags": [
+        "ありがとう",
+        "ありがと",
+        "あざす",
+        "くだけた",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ｻﾝｸｽ(*´꒳`*)",
+      "label": "半角のサンクス",
+      "category": "kudake",
+      "tags": [
+        "ありがとう",
+        "ありがと",
+        "あざす",
+        "くだけた",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ありがと〜(ᐢ ᵕ ᐢ)",
+      "label": "くだけたありがと",
+      "category": "kudake",
+      "tags": [
+        "ありがとう",
+        "ありがと",
+        "あざす",
+        "くだけた",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "あざーす(ㅅ˘˘)",
+      "label": "あざーす",
+      "category": "kudake",
+      "tags": [
+        "ありがとう",
+        "ありがと",
+        "あざす",
+        "くだけた",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "さんきゅー(๑˃̵ᴗ˂̵)",
+      "label": "伸ばしたさんきゅ",
+      "category": "kudake",
+      "tags": [
+        "ありがとう",
+        "ありがと",
+        "あざす",
+        "くだけた",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "あざます(˶ᵕᴗᵕ˶)",
+      "label": "あざます",
+      "category": "kudake",
+      "tags": [
+        "ありがとう",
+        "ありがと",
+        "あざす",
+        "くだけた",
         "顔文字"
       ],
       "wide": false,
