@@ -12,6 +12,10 @@ window.MojiMoonToolData = {
       "query": "眠い"
     },
     {
+      "label": "寝る",
+      "query": "寝る"
+    },
+    {
       "label": "うとうと",
       "query": "うとうと"
     },
@@ -26,6 +30,14 @@ window.MojiMoonToolData = {
     {
       "label": "うたたね",
       "query": "うたたね"
+    },
+    {
+      "label": "かわいい",
+      "query": "かわいい"
+    },
+    {
+      "label": "絵文字",
+      "query": "絵文字"
     }
   ],
   "categories": [
@@ -51,7 +63,7 @@ window.MojiMoonToolData = {
     },
     {
       "id": "night",
-      "label": "おやすみ"
+      "label": "すやすや"
     },
     {
       "id": "bed",
@@ -59,7 +71,19 @@ window.MojiMoonToolData = {
     },
     {
       "id": "more",
-      "label": "ほか"
+      "label": "すやぁ"
+    },
+    {
+      "id": "neru",
+      "label": "寝る"
+    },
+    {
+      "id": "kawaii",
+      "label": "かわいい"
+    },
+    {
+      "id": "emoji",
+      "label": "絵文字"
     }
   ],
   "pageSize": 160,
@@ -775,7 +799,8 @@ window.MojiMoonToolData = {
       "label": "眠たい",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -785,7 +810,8 @@ window.MojiMoonToolData = {
       "label": "すやぁ",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -795,7 +821,8 @@ window.MojiMoonToolData = {
       "label": "うとうと寝る",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -805,7 +832,8 @@ window.MojiMoonToolData = {
       "label": "寝落ち",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -815,7 +843,8 @@ window.MojiMoonToolData = {
       "label": "寝落ち寸前",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -825,7 +854,8 @@ window.MojiMoonToolData = {
       "label": "眠くて限界",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -835,7 +865,8 @@ window.MojiMoonToolData = {
       "label": "寝ます",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -845,7 +876,8 @@ window.MojiMoonToolData = {
       "label": "眠い一言",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -855,7 +887,8 @@ window.MojiMoonToolData = {
       "label": "夜のおつかれ",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -865,7 +898,8 @@ window.MojiMoonToolData = {
       "label": "寝落ち連絡",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -875,7 +909,8 @@ window.MojiMoonToolData = {
       "label": "布団へ移動",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -885,7 +920,8 @@ window.MojiMoonToolData = {
       "label": "起きられない",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -895,7 +931,8 @@ window.MojiMoonToolData = {
       "label": "机で寝る",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -905,7 +942,8 @@ window.MojiMoonToolData = {
       "label": "布団で熟睡",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -915,7 +953,8 @@ window.MojiMoonToolData = {
       "label": "ごろ寝",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -925,7 +964,8 @@ window.MojiMoonToolData = {
       "label": "眠いうさぎ",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -935,7 +975,8 @@ window.MojiMoonToolData = {
       "label": "眠くてしょんぼり",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -945,7 +986,8 @@ window.MojiMoonToolData = {
       "label": "やさしいおやすみ",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
       ],
       "wide": false,
       "beadHref": ""
@@ -955,7 +997,328 @@ window.MojiMoonToolData = {
       "label": "眠いうさぎ風",
       "category": "more",
       "tags": [
-        "その他"
+        "すやぁ",
+        "寝落ち"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "もう寝るね(｡-ω-)",
+      "label": "もう寝るね",
+      "category": "neru",
+      "tags": [
+        "寝る",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "先に寝ます( ˘꒳˘ )",
+      "label": "先に寝ます",
+      "category": "neru",
+      "tags": [
+        "寝る",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "寝る準備(¦3[____]",
+      "label": "寝る準備",
+      "category": "neru",
+      "tags": [
+        "寝る",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "お布団入ります( ˘ω˘)",
+      "label": "お布団入ります",
+      "category": "neru",
+      "tags": [
+        "寝る",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "今日はもう寝る(っ˘ω˘)",
+      "label": "今日はもう寝る",
+      "category": "neru",
+      "tags": [
+        "寝る",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "寝る前に一言(｡-ω-)",
+      "label": "寝る前に一言",
+      "category": "neru",
+      "tags": [
+        "寝る",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おやすみ、寝るね(ᵕᴗᵕ)",
+      "label": "おやすみ、寝るね",
+      "category": "neru",
+      "tags": [
+        "寝る",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "電気消して寝る(-ω-)zzz",
+      "label": "電気を消す",
+      "category": "neru",
+      "tags": [
+        "寝る",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "スマホ置いて寝る( ˘ω˘ )",
+      "label": "スマホを置く",
+      "category": "neru",
+      "tags": [
+        "寝る",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "明日ね、もう寝る(´-ω-`)",
+      "label": "明日ね",
+      "category": "neru",
+      "tags": [
+        "寝る",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おやすみ(ᐡ˘ᴥ˘ᐡ)♡",
+      "label": "犬のおやすみ",
+      "category": "kawaii",
+      "tags": [
+        "かわいい",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "すやすやʕ•ᴥ•ʔ♡",
+      "label": "くまのすやすや",
+      "category": "kawaii",
+      "tags": [
+        "かわいい",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おやすみฅ(˘ω˘)ฅ♡",
+      "label": "猫のおやすみ",
+      "category": "kawaii",
+      "tags": [
+        "かわいい",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ねむねむ(ᐢ.ˬ.ᐢ)♡",
+      "label": "うさぎのねむねむ",
+      "category": "kawaii",
+      "tags": [
+        "かわいい",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おやすみ♡(˘ᵕ˘)♡",
+      "label": "ハートのおやすみ",
+      "category": "kawaii",
+      "tags": [
+        "かわいい",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "くまのおやすみʕ￫ᴥ￩ʔ",
+      "label": "くまのおやすみ",
+      "category": "kawaii",
+      "tags": [
+        "かわいい",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "うさぎおやすみ(ᐢ ᵕ ᐢ)♡",
+      "label": "うさぎおやすみ",
+      "category": "kawaii",
+      "tags": [
+        "かわいい",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "猫のおやすみ(=˘ω˘=)♡",
+      "label": "目を閉じた猫",
+      "category": "kawaii",
+      "tags": [
+        "かわいい",
+        "おやすみ",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おやすみ( ˘ω˘ )🌙",
+      "label": "月のおやすみ",
+      "category": "emoji",
+      "tags": [
+        "絵文字",
+        "おやすみ",
+        "寝る",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(っ ̫ -˘)💤",
+      "label": "うとうとに眠り",
+      "category": "emoji",
+      "tags": [
+        "絵文字",
+        "おやすみ",
+        "寝る",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(｡-ω-)⭐",
+      "label": "星の寝顔",
+      "category": "emoji",
+      "tags": [
+        "絵文字",
+        "おやすみ",
+        "寝る",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "すやすや( ˘꒳˘ )☁️",
+      "label": "雲のすやすや",
+      "category": "emoji",
+      "tags": [
+        "絵文字",
+        "おやすみ",
+        "寝る",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(ᵕᴗᵕ)🌙💤",
+      "label": "月と眠り",
+      "category": "emoji",
+      "tags": [
+        "絵文字",
+        "おやすみ",
+        "寝る",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おやすみ(=˘ω˘=)🌙",
+      "label": "猫と月",
+      "category": "emoji",
+      "tags": [
+        "絵文字",
+        "おやすみ",
+        "寝る",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "(¦3[▓▓]💤",
+      "label": "布団と眠り",
+      "category": "emoji",
+      "tags": [
+        "絵文字",
+        "おやすみ",
+        "寝る",
+        "顔文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "いい夢を( ˘͈ ᵕ ˘͈ )⭐",
+      "label": "いい夢と星",
+      "category": "emoji",
+      "tags": [
+        "絵文字",
+        "おやすみ",
+        "寝る",
+        "顔文字"
       ],
       "wide": false,
       "beadHref": ""
