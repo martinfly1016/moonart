@@ -388,7 +388,7 @@
   </url>
   <url>
     <loc>https://mojimoon.com/kaomoji/angry/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1104,6 +1104,12 @@
   <url>
     <loc>https://mojimoon.com/kaomoji/run/</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.84</priority>
+  </url>
+  <url>
+    <loc>https://mojimoon.com/kaomoji/owata/</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.84</priority>
   </url>

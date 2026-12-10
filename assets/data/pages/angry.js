@@ -22,6 +22,22 @@ window.MojiMoonToolData = {
     {
       "label": "絵文字",
       "query": "絵文字"
+    },
+    {
+      "label": "ほっぺ",
+      "query": "ほっぺ"
+    },
+    {
+      "label": "激おこ",
+      "query": "激おこ"
+    },
+    {
+      "label": "推し",
+      "query": "推し"
+    },
+    {
+      "label": "組み合わせ",
+      "query": "組み合わせ"
     }
   ],
   "categories": [
@@ -53,6 +69,26 @@ window.MojiMoonToolData = {
       "id": "emoji",
       "label": "絵文字",
       "heading": "怒りの絵文字"
+    },
+    {
+      "id": "punpun",
+      "label": "ほっぺ",
+      "heading": "ぷんぷん かわいい（ほっぺ・動物）"
+    },
+    {
+      "id": "gekioko",
+      "label": "激おこ",
+      "heading": "激おこ・激おこぷんぷん丸"
+    },
+    {
+      "id": "oshi",
+      "label": "推し",
+      "heading": "推しに怒る？（尊すぎて逆ギレ・推し活）"
+    },
+    {
+      "id": "combo",
+      "label": "組み合わせ",
+      "heading": "怒り 絵文字の組み合わせ"
     }
   ],
   "items": [
@@ -546,6 +582,330 @@ window.MojiMoonToolData = {
       "category": "emoji",
       "tags": [
         "絵文字",
+        "怒る"
+      ]
+    },
+    {
+      "value": "ᐢ(๑´^`๑)ᐢ",
+      "label": "ほっぺのぷん",
+      "category": "punpun",
+      "tags": [
+        "ぷんぷん",
+        "ほっぺ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "ʕ•́ᴥ•̀ʔぷん",
+      "label": "くまのぷん",
+      "category": "punpun",
+      "tags": [
+        "ぷんぷん",
+        "ほっぺ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "ฅ(๑`^´๑)ฅ",
+      "label": "猫の手",
+      "category": "punpun",
+      "tags": [
+        "ぷんぷん",
+        "ほっぺ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "(๑•̀ㅂ•́)وぷん",
+      "label": "口を結んで拳",
+      "category": "punpun",
+      "tags": [
+        "ぷんぷん",
+        "ほっぺ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "ぷくー(๑`ω´๑)",
+      "label": "ぷくー",
+      "category": "punpun",
+      "tags": [
+        "ぷんぷん",
+        "ほっぺ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "ᐢ.ˬ.ᐢぷんぷん",
+      "label": "小さいほっぺ",
+      "category": "punpun",
+      "tags": [
+        "ぷんぷん",
+        "ほっぺ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "₍ᐢ•̀ω•́ᐢ₎むー",
+      "label": "むーのほっぺ",
+      "category": "punpun",
+      "tags": [
+        "ぷんぷん",
+        "ほっぺ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "(｡•́ω•̀｡)ぷく",
+      "label": "ぷくっと",
+      "category": "punpun",
+      "tags": [
+        "ぷんぷん",
+        "ほっぺ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "ฅ^•̀ω•́^ฅぷん",
+      "label": "猫のぷん",
+      "category": "punpun",
+      "tags": [
+        "ぷんぷん",
+        "ほっぺ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "ʕ￫ᴥ￩ʔぷくー",
+      "label": "眉を寄せたくま",
+      "category": "punpun",
+      "tags": [
+        "ぷんぷん",
+        "ほっぺ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "激おこ(╬ಠ益ಠ)",
+      "label": "激おこ",
+      "category": "gekioko",
+      "tags": [
+        "激おこ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "激おこぷんぷん丸(｀へ´)",
+      "label": "激おこぷんぷん丸",
+      "category": "gekioko",
+      "tags": [
+        "激おこ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "ムカ着火ファイヤー(＃｀д´)",
+      "label": "ムカ着火ファイヤー",
+      "category": "gekioko",
+      "tags": [
+        "激おこ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "激おこ(๑`^´๑)",
+      "label": "短い激おこ",
+      "category": "gekioko",
+      "tags": [
+        "激おこ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "ぷんぷん丸(｀Δ´)",
+      "label": "ぷんぷん丸",
+      "category": "gekioko",
+      "tags": [
+        "激おこ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "着火(╬ಠ益ಠ)",
+      "label": "着火",
+      "category": "gekioko",
+      "tags": [
+        "激おこ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "激おこぷん(•̀へ•́)",
+      "label": "激おこぷん",
+      "category": "gekioko",
+      "tags": [
+        "激おこ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "ムカ着火(｀д´)",
+      "label": "ムカ着火",
+      "category": "gekioko",
+      "tags": [
+        "激おこ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "尊すぎて怒(｀へ´)♡",
+      "label": "尊すぎて怒",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "怒る"
+      ]
+    },
+    {
+      "value": "供給過多(๑`^´๑)♡",
+      "label": "供給過多",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "怒る"
+      ]
+    },
+    {
+      "value": "公式ありがとう怒(｀Δ´)♡",
+      "label": "公式ありがとう怒",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "怒る"
+      ]
+    },
+    {
+      "value": "逆ギレ(๑•̀ㅂ•́)♡",
+      "label": "逆ギレ",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "怒る"
+      ]
+    },
+    {
+      "value": "可愛すぎて怒(｡•́ω•̀｡)♡",
+      "label": "可愛すぎて怒",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "怒る"
+      ]
+    },
+    {
+      "value": "更新来て怒(｀へ´)♡",
+      "label": "更新来て怒",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "怒る"
+      ]
+    },
+    {
+      "value": "尊いから怒(๑`^´๑)♡",
+      "label": "尊いから怒",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "怒る"
+      ]
+    },
+    {
+      "value": "供給ありがとう怒(•̀へ•́)♡",
+      "label": "供給ありがとう怒",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "怒る"
+      ]
+    },
+    {
+      "value": "💢😤",
+      "label": "マークと鼻息",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "組み合わせ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "😠🔥",
+      "label": "怒りと火",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "組み合わせ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "💢💢",
+      "label": "マークが二つ",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "組み合わせ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "😤💨",
+      "label": "鼻息と風",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "組み合わせ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "😡🔥",
+      "label": "赤い顔と火",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "組み合わせ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "😠💢💢",
+      "label": "顔とマーク二つ",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "組み合わせ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "ぷんぷん💢",
+      "label": "ぷんぷんとマーク",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "組み合わせ",
+        "怒る"
+      ]
+    },
+    {
+      "value": "激おこ😤🔥",
+      "label": "激おこと火",
+      "category": "combo",
+      "tags": [
+        "絵文字",
+        "組み合わせ",
         "怒る"
       ]
     }
