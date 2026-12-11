@@ -101,7 +101,8 @@ const handwrittenTargets = [
   { html: 'kaomoji/sad/index.html', data: 'assets/data/pages/crying.js', headings: true },
   { html: 'emoji-copy/tear/index.html', data: 'assets/data/pages/tear-emoji.js', headings: true },
   { html: 'kaomoji/angry/index.html', data: 'assets/data/pages/angry.js', headings: true },
-  { html: 'kawaii-copy/food/index.html', data: 'assets/data/pages/kawaii-food.js', headings: true }
+  { html: 'kawaii-copy/food/index.html', data: 'assets/data/pages/kawaii-food.js', headings: true },
+  { html: 'kawaii-copy/ryosangata-otaku/index.html', data: 'assets/data/pages/ryosangata-otaku.js', headings: true }
 ];
 
 async function loadWindowData(file, key) {
@@ -203,7 +204,6 @@ const legacyListTargets = [
   { html: 'kawaii-copy/index.html', data: 'assets/data/kawaii-copy.js', lead: kawaiiHieroglyphLead },
   { html: 'kawaii-copy/yumekawa/index.html', data: 'assets/data/kawaii-copy.js', query: 'ゆめかわ' },
   { html: 'kawaii-copy/name-frame/index.html', data: 'assets/data/kawaii-copy.js', category: 'name' },
-  { html: 'kawaii-copy/ryosangata-otaku/index.html', data: 'assets/data/kawaii-copy.js', query: '量産型' },
   { html: 'emoji-copy/index.html', data: 'assets/data/emoji-copy.js' },
   { html: 'emoji-copy/kawaii/index.html', data: 'assets/data/emoji-copy.js', category: 'kawaii' },
   { html: 'emoji-copy/heart/index.html', data: 'assets/data/emoji-copy.js', category: 'heart', heartCatalog: 'assets/data/emoji-copy-heart-groups.js', pageSize: 120 },
