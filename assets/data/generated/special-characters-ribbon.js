@@ -18,6 +18,22 @@ window.MojiMoonToolData = {
     {
       "label": "量産型",
       "query": "量産"
+    },
+    {
+      "label": "でかい",
+      "query": "でかい"
+    },
+    {
+      "label": "点々",
+      "query": "点々"
+    },
+    {
+      "label": "組み合わせ",
+      "query": "組み合わせ"
+    },
+    {
+      "label": "冬",
+      "query": "冬"
     }
   ],
   "categories": [
@@ -44,6 +60,22 @@ window.MojiMoonToolData = {
     {
       "id": "more",
       "label": "ほか"
+    },
+    {
+      "id": "big",
+      "label": "でかい"
+    },
+    {
+      "id": "line",
+      "label": "点々"
+    },
+    {
+      "id": "emojicombo",
+      "label": "組み合わせ"
+    },
+    {
+      "id": "season",
+      "label": "冬"
     }
   ],
   "pageSize": 160,
@@ -678,6 +710,398 @@ window.MojiMoonToolData = {
       "category": "more",
       "tags": [
         "その他"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "╭━━╮ ╭━━╮\n╰━━╯ ╰━━╯\n   ╰━━╯",
+      "label": "太い輪の大きめリボン",
+      "category": "big",
+      "tags": [
+        "リボン",
+        "でかい",
+        "特殊文字"
+      ],
+      "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "🎀🎀🎀\n🎀　🎀\n 🎀🎀",
+      "label": "絵文字で組んだ大きなリボン",
+      "category": "big",
+      "tags": [
+        "リボン",
+        "でかい",
+        "特殊文字"
+      ],
+      "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "♡━━🎀━━♡",
+      "label": "横に長いリボン",
+      "category": "big",
+      "tags": [
+        "リボン",
+        "でかい",
+        "特殊文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "╱╲  ╱╲\n╲╱🎀╲╱\n  ╲╱",
+      "label": "斜線の大きめリボン",
+      "category": "big",
+      "tags": [
+        "リボン",
+        "でかい",
+        "特殊文字"
+      ],
+      "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "╔══╗╔══╗\n╚══╝╚══╝\n  ╚══╝",
+      "label": "四角い大きめリボン",
+      "category": "big",
+      "tags": [
+        "リボン",
+        "でかい",
+        "特殊文字"
+      ],
+      "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "︵🎀︵\n🎀　🎀\n╰━🎀━╯",
+      "label": "縦に積んだリボン",
+      "category": "big",
+      "tags": [
+        "リボン",
+        "でかい",
+        "特殊文字"
+      ],
+      "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "  ୨🎀୧\n🎀　　🎀\n  ୨🎀୧",
+      "label": "結び目を大きく",
+      "category": "big",
+      "tags": [
+        "リボン",
+        "でかい",
+        "特殊文字"
+      ],
+      "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "꒰ა 🎀🎀 ໒꒱",
+      "label": "両脇が長いフレーム",
+      "category": "big",
+      "tags": [
+        "リボン",
+        "でかい",
+        "特殊文字"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "୨୧・・・・୨୧・・・・",
+      "label": "点々が続くリボン線",
+      "category": "line",
+      "tags": [
+        "リボン",
+        "点々",
+        "区切り"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "୨୧・・・・・・୨୧",
+      "label": "中央が点々",
+      "category": "line",
+      "tags": [
+        "リボン",
+        "点々",
+        "区切り"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "┈ 🎀 ┈",
+      "label": "短いリボン区切り",
+      "category": "line",
+      "tags": [
+        "リボン",
+        "点々",
+        "区切り"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "┈┈🎀┈┈🎀┈┈",
+      "label": "リボンを繰り返す点線",
+      "category": "line",
+      "tags": [
+        "リボン",
+        "点々",
+        "区切り"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "୨୧ ┈┈┈┈ ୨୧",
+      "label": "点線を長く",
+      "category": "line",
+      "tags": [
+        "リボン",
+        "点々",
+        "区切り"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "・・🎀・・🎀・・",
+      "label": "点とリボンの繰り返し",
+      "category": "line",
+      "tags": [
+        "リボン",
+        "点々",
+        "区切り"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "━🎀━🎀━",
+      "label": "実線のリボン区切り",
+      "category": "line",
+      "tags": [
+        "リボン",
+        "点々",
+        "区切り"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "୨ৎ・・・・୨ৎ",
+      "label": "ほどけた点々",
+      "category": "line",
+      "tags": [
+        "リボン",
+        "点々",
+        "区切り"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎀🤍🩰",
+      "label": "白とバレエ",
+      "category": "emojicombo",
+      "tags": [
+        "リボン",
+        "絵文字",
+        "組み合わせ",
+        "量産"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎀🍓🧸",
+      "label": "いちごとくま",
+      "category": "emojicombo",
+      "tags": [
+        "リボン",
+        "絵文字",
+        "組み合わせ",
+        "量産"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎀💗🤍",
+      "label": "ピンクと白",
+      "category": "emojicombo",
+      "tags": [
+        "リボン",
+        "絵文字",
+        "組み合わせ",
+        "量産"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🤍🎀🤍",
+      "label": "白で挟む",
+      "category": "emojicombo",
+      "tags": [
+        "リボン",
+        "絵文字",
+        "組み合わせ",
+        "量産"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎀🌸🥛",
+      "label": "桜とミルク",
+      "category": "emojicombo",
+      "tags": [
+        "リボン",
+        "絵文字",
+        "組み合わせ",
+        "量産"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🩰🎀🤍",
+      "label": "バレエの白",
+      "category": "emojicombo",
+      "tags": [
+        "リボン",
+        "絵文字",
+        "組み合わせ",
+        "量産"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎀🐰💗",
+      "label": "うさぎとピンク",
+      "category": "emojicombo",
+      "tags": [
+        "リボン",
+        "絵文字",
+        "組み合わせ",
+        "量産"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🧸🎀🍓",
+      "label": "くまといちご",
+      "category": "emojicombo",
+      "tags": [
+        "リボン",
+        "絵文字",
+        "組み合わせ",
+        "量産"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎄🎀❄️",
+      "label": "ツリーとリボン",
+      "category": "season",
+      "tags": [
+        "リボン",
+        "冬",
+        "クリスマス"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎀🎄🎀",
+      "label": "ツリーを挟む",
+      "category": "season",
+      "tags": [
+        "リボン",
+        "冬",
+        "クリスマス"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "❄️୨୧❄️",
+      "label": "雪の結び目",
+      "category": "season",
+      "tags": [
+        "リボン",
+        "冬",
+        "クリスマス"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "୨୧ 🎄 ୨୧",
+      "label": "ツリーを中央に",
+      "category": "season",
+      "tags": [
+        "リボン",
+        "冬",
+        "クリスマス"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎁🎀❄️",
+      "label": "冬の包み",
+      "category": "season",
+      "tags": [
+        "リボン",
+        "冬",
+        "クリスマス"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "〇〇🎀🎄",
+      "label": "横にツリーを添える",
+      "category": "season",
+      "tags": [
+        "リボン",
+        "冬",
+        "クリスマス"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "❄️┈🎀┈❄️",
+      "label": "雪の区切り",
+      "category": "season",
+      "tags": [
+        "リボン",
+        "冬",
+        "クリスマス"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎀🤍❄️",
+      "label": "白と雪",
+      "category": "season",
+      "tags": [
+        "リボン",
+        "冬",
+        "クリスマス"
       ],
       "wide": false,
       "beadHref": ""
