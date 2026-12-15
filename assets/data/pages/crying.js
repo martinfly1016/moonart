@@ -10,7 +10,11 @@ window.MojiMoonToolData = {
     { label: 'しくしく', query: 'しくしく' },
     { label: '嬉し泣き', query: '嬉し泣き' },
     { label: '悔し泣き', query: '悔し泣き' },
-    { label: 'かわいい', query: 'かわいい' }
+    { label: 'かわいい', query: 'かわいい' },
+    { label: 'うるうる絵文字', query: '絵文字' },
+    { label: '感動', query: '感動' },
+    { label: 'ぎゅー', query: 'ぎゅー' },
+    { label: '推し', query: '推し' }
   ],
   categories: [
     { id: 'all', label: 'すべて' },
@@ -21,7 +25,11 @@ window.MojiMoonToolData = {
     { id: 'sniff', label: 'しくしく', heading: 'しくしく・ぽろぽろ' },
     { id: 'glad', label: '嬉し泣き', heading: '嬉し泣き' },
     { id: 'frust', label: '悔し泣き', heading: '悔し泣き' },
-    { id: 'cute', label: 'かわいい', heading: 'かわいい泣き顔' }
+    { id: 'cute', label: 'かわいい', heading: 'かわいい泣き顔' },
+    { id: 'uruemoji', label: 'うるうる絵文字', heading: 'うるうる 絵文字の組み合わせ（🥺🥹）' },
+    { id: 'kando', label: '感動', heading: '感動・うるっと' },
+    { id: 'dakitsuku', label: 'ぎゅー', heading: '泣きながら抱きつく・ぎゅー' },
+    { id: 'oshi', label: '推し', heading: '推しで泣く（尊い・供給）' }
   ],
   items: [
     { value: '(｡•́ε•̀｡)', label: 'うるうるした目', category: 'uruuru', tags: ['うるうる', '涙', '泣く'] },
@@ -178,6 +186,44 @@ window.MojiMoonToolData = {
     { value: '(ฅ｡•́ε•̀｡ฅ)', label: '猫のうるうる', category: 'cute', tags: ['かわいい', 'うるうる', '泣く'] },
     { value: '(っ>﹏<っ)', label: '両手でぐすぐす', category: 'cute', tags: ['かわいい', 'しくしく', '泣く'] },
     { value: '(ᐡ｡T ω T｡ᐡ)', label: '犬の大粒', category: 'cute', tags: ['かわいい', '号泣', '泣く'] },
-    { value: '(ฅTдTฅ)', label: '猫の号泣', category: 'cute', tags: ['かわいい', '号泣', '泣く'] }
+    { value: '(ฅTдTฅ)', label: '猫の号泣', category: 'cute', tags: ['かわいい', '号泣', '泣く'] },
+
+    { value: '🥺✨', label: 'ためた涙ときらめき', category: 'uruemoji', tags: ['うるうる', '絵文字', '泣く'] },
+    { value: '🥹🥺', label: 'うるうるを二つ', category: 'uruemoji', tags: ['うるうる', '絵文字', '泣く'] },
+    { value: '🥺🥺', label: 'ためた涙を二つ', category: 'uruemoji', tags: ['うるうる', '絵文字', '泣く'] },
+    { value: '🐰🥺', label: 'うさぎの絵文字', category: 'uruemoji', tags: ['うるうる', '絵文字', '泣く'] },
+    { value: '🐱🥹', label: '猫の絵文字', category: 'uruemoji', tags: ['うるうる', '絵文字', '泣く'] },
+    { value: '🐻🥲', label: 'くまの涙笑顔', category: 'uruemoji', tags: ['うるうる', '絵文字', '泣く'] },
+    { value: '💧🥺💧', label: 'しずくで挟む', category: 'uruemoji', tags: ['うるうる', '絵文字', '涙'] },
+    { value: '✨🥹✨', label: 'きらめきで挟む', category: 'uruemoji', tags: ['うるうる', '絵文字', '泣く'] },
+    { value: '🥹🫧', label: 'うるうると泡', category: 'uruemoji', tags: ['うるうる', '絵文字', '泣く'] },
+    { value: '🧸🥹', label: 'ぬいのうるうる', category: 'uruemoji', tags: ['うるうる', '絵文字', '泣く'] },
+
+    { value: 'うるっときた(｡•́ε•̀｡)', label: 'うるっと', category: 'kando', tags: ['感動', 'うるっと', '泣く'] },
+    { value: '胸が熱くなった(´；ω；｀)', label: '胸が熱い', category: 'kando', tags: ['感動', 'うるっと', '泣く'] },
+    { value: 'じーんと感動(；ε；)', label: 'じーん', category: 'kando', tags: ['感動', 'うるっと', '泣く'] },
+    { value: '言葉にならない(｡•́ω•̀｡)', label: '言葉にならない', category: 'kando', tags: ['感動', 'うるっと', '泣く'] },
+    { value: '余韻で泣いた(´•̥ε•̥｀)', label: '余韻', category: 'kando', tags: ['感動', 'うるっと', '泣く'] },
+    { value: '見終わって泣いた(；ω；)', label: '見終わって', category: 'kando', tags: ['感動', 'うるっと', '泣く'] },
+    { value: '静かに涙が出た(´；ω；｀)', label: '静かな涙', category: 'kando', tags: ['感動', 'うるっと', '涙'] },
+    { value: '感動して黙った(｡；ε；｡)', label: '黙って泣く', category: 'kando', tags: ['感動', 'うるっと', '泣く'] },
+
+    { value: '泣きながらぎゅー(っ´；ε；｀)っ', label: '泣きながらぎゅー', category: 'dakitsuku', tags: ['ぎゅー', '抱きつく', '泣く'] },
+    { value: '(っ｡•́ε•̀｡)っ', label: 'うるうるで抱きつく', category: 'dakitsuku', tags: ['ぎゅー', '抱きつく', 'うるうる'] },
+    { value: 'ぎゅって泣いた(っ；ω；)っ', label: 'ぎゅって泣いた', category: 'dakitsuku', tags: ['ぎゅー', '抱きつく', '泣く'] },
+    { value: '(つ´；ω；｀)つ', label: '波で手を伸ばす', category: 'dakitsuku', tags: ['ぎゅー', '抱きつく', '波'] },
+    { value: '抱きついて泣いた(っ´；∀；｀)っ', label: '抱きついて泣いた', category: 'dakitsuku', tags: ['ぎゅー', '抱きつく', '泣く'] },
+    { value: '(っTωT)っ', label: '大粒で抱きつく', category: 'dakitsuku', tags: ['ぎゅー', '抱きつく', '号泣'] },
+    { value: 'ぎゅーして泣いた(っ｡；ω；｡)っ', label: 'ぎゅーして泣いた', category: 'dakitsuku', tags: ['ぎゅー', '抱きつく', '泣く'] },
+    { value: '(づ；ε；)づ', label: 'うるうるの腕', category: 'dakitsuku', tags: ['ぎゅー', '抱きつく', 'うるうる'] },
+
+    { value: '推しが尊い(｡•́ε•̀｡)', label: '推しが尊い', category: 'oshi', tags: ['推し', '尊い', 'うるうる'] },
+    { value: '供給で泣いた(´；ω；｀)', label: '供給で泣いた', category: 'oshi', tags: ['推し', '尊い', '泣く'] },
+    { value: 'センターでうるうる(；ω；)', label: 'センター', category: 'oshi', tags: ['推し', '尊い', 'うるうる'] },
+    { value: 'アンコールで泣いた(´；ε；｀)', label: 'アンコール', category: 'oshi', tags: ['推し', '尊い', '泣く'] },
+    { value: '〇〇が尊すぎる(｡•́ε•̀｡)', label: '名前を入れて尊い', category: 'oshi', tags: ['推し', '尊い', 'うるうる'] },
+    { value: 'ペンライトで泣いた(；ω；)', label: 'ペンライト', category: 'oshi', tags: ['推し', '尊い', '泣く'] },
+    { value: '卒業で泣いた(´；ω；｀)', label: '卒業', category: 'oshi', tags: ['推し', '尊い', '泣く'] },
+    { value: '今日の推しでうるうる(´•̥ω•̥｀)', label: '今日の推し', category: 'oshi', tags: ['推し', '尊い', 'うるうる'] }
   ]
 };
