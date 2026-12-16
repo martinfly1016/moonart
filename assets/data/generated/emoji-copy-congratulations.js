@@ -22,6 +22,26 @@ window.MojiMoonToolData = {
     {
       "label": "キラキラ",
       "query": "キラキラ"
+    },
+    {
+      "label": "おしゃれ",
+      "query": "おしゃれ"
+    },
+    {
+      "label": "特殊文字",
+      "query": "特殊文字"
+    },
+    {
+      "label": "丁寧",
+      "query": "丁寧"
+    },
+    {
+      "label": "シーン",
+      "query": "シーン"
+    },
+    {
+      "label": "推し",
+      "query": "推し"
     }
   ],
   "categories": [
@@ -44,9 +64,29 @@ window.MojiMoonToolData = {
     {
       "id": "message",
       "label": "短文"
+    },
+    {
+      "id": "combo",
+      "label": "おしゃれ"
+    },
+    {
+      "id": "kigou",
+      "label": "祝"
+    },
+    {
+      "id": "keigo",
+      "label": "丁寧"
+    },
+    {
+      "id": "scene",
+      "label": "シーン"
+    },
+    {
+      "id": "oshi",
+      "label": "推し"
     }
   ],
-  "pageSize": 48,
+  "pageSize": 120,
   "items": [
     {
       "value": "🎉",
@@ -484,6 +524,480 @@ window.MojiMoonToolData = {
       "tags": [
         "おめでとう",
         "短文"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎉🥂✨",
+      "label": "乾杯の並び",
+      "category": "combo",
+      "tags": [
+        "おしゃれ",
+        "組み合わせ",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "💐🕊️🤍",
+      "label": "花と白い鳩",
+      "category": "combo",
+      "tags": [
+        "おしゃれ",
+        "組み合わせ",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎊🥂🤍",
+      "label": "クラッカーと乾杯",
+      "category": "combo",
+      "tags": [
+        "おしゃれ",
+        "組み合わせ",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🌸🕊️✨",
+      "label": "桜と鳩",
+      "category": "combo",
+      "tags": [
+        "おしゃれ",
+        "組み合わせ",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "💐🎉🥂",
+      "label": "花束から乾杯",
+      "category": "combo",
+      "tags": [
+        "おしゃれ",
+        "組み合わせ",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "✨🥂🤍",
+      "label": "光るグラス",
+      "category": "combo",
+      "tags": [
+        "おしゃれ",
+        "組み合わせ",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎉💐🕊️",
+      "label": "祝って花",
+      "category": "combo",
+      "tags": [
+        "おしゃれ",
+        "組み合わせ",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🤍🌸🥂",
+      "label": "白と桜",
+      "category": "combo",
+      "tags": [
+        "おしゃれ",
+        "組み合わせ",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎊🕊️✨",
+      "label": "鳩に紙吹雪",
+      "category": "combo",
+      "tags": [
+        "おしゃれ",
+        "組み合わせ",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🥂🌸🤍",
+      "label": "グラスと桜",
+      "category": "combo",
+      "tags": [
+        "おしゃれ",
+        "組み合わせ",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "＼祝／",
+      "label": "斜めの祝",
+      "category": "kigou",
+      "tags": [
+        "祝",
+        "特殊文字",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🎊 祝 🎊",
+      "label": "紙吹雪の祝",
+      "category": "kigou",
+      "tags": [
+        "祝",
+        "特殊文字",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "✧ ㊗︎ ✧",
+      "label": "丸印の祝",
+      "category": "kigou",
+      "tags": [
+        "祝",
+        "特殊文字",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "⋆ おめでとう ⋆",
+      "label": "星の枠",
+      "category": "kigou",
+      "tags": [
+        "祝",
+        "特殊文字",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "【祝】合格",
+      "label": "角括弧の祝",
+      "category": "kigou",
+      "tags": [
+        "祝",
+        "特殊文字",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "✦ 祝 合格 ✦",
+      "label": "ひし形の祝",
+      "category": "kigou",
+      "tags": [
+        "祝",
+        "特殊文字",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "｡･:*:･祝･:*:･｡",
+      "label": "点々の枠",
+      "category": "kigou",
+      "tags": [
+        "祝",
+        "特殊文字",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "❀ おめでとう ❀",
+      "label": "花の枠",
+      "category": "kigou",
+      "tags": [
+        "祝",
+        "特殊文字",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おめでとうございます 💐",
+      "label": "花束を一つ",
+      "category": "keigo",
+      "tags": [
+        "丁寧",
+        "おめでとう",
+        "ございます"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "心よりお祝い申し上げます 🌸",
+      "label": "お祝いの一文",
+      "category": "keigo",
+      "tags": [
+        "丁寧",
+        "おめでとう",
+        "ございます"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ご成功をお祝いします ✨",
+      "label": "成功への一文",
+      "category": "keigo",
+      "tags": [
+        "丁寧",
+        "おめでとう",
+        "ございます"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おかげさまで、合格しました 🤍",
+      "label": "合格の報告",
+      "category": "keigo",
+      "tags": [
+        "丁寧",
+        "おめでとう",
+        "ございます"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ご結婚おめでとうございます 🕊️",
+      "label": "結婚の一文",
+      "category": "keigo",
+      "tags": [
+        "丁寧",
+        "おめでとう",
+        "ございます"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ご出産おめでとうございます 🌷",
+      "label": "出産の一文",
+      "category": "keigo",
+      "tags": [
+        "丁寧",
+        "おめでとう",
+        "ございます"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ご就任おめでとうございます 🥂",
+      "label": "就任の一文",
+      "category": "keigo",
+      "tags": [
+        "丁寧",
+        "おめでとう",
+        "ございます"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "本日は誠におめでとうございます 🎉",
+      "label": "式のあいさつ",
+      "category": "keigo",
+      "tags": [
+        "丁寧",
+        "おめでとう",
+        "ございます"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "合格、本当におめでとう 🌸",
+      "label": "合格",
+      "category": "scene",
+      "tags": [
+        "シーン",
+        "合格",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "就職、決まりましたね 💐",
+      "label": "就職",
+      "category": "scene",
+      "tags": [
+        "シーン",
+        "合格",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ご結婚、お幸せに 🕊️",
+      "label": "結婚",
+      "category": "scene",
+      "tags": [
+        "シーン",
+        "合格",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "出産、お疲れさまとおめでとう 🌷",
+      "label": "出産",
+      "category": "scene",
+      "tags": [
+        "シーン",
+        "合格",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "内定、おめでとう ✨",
+      "label": "内定",
+      "category": "scene",
+      "tags": [
+        "シーン",
+        "合格",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "昇進、おめでとう 🥂",
+      "label": "昇進",
+      "category": "scene",
+      "tags": [
+        "シーン",
+        "合格",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "開店、おめでとう 🎉",
+      "label": "開店",
+      "category": "scene",
+      "tags": [
+        "シーン",
+        "合格",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "記念日、おめでとう 🤍",
+      "label": "記念日",
+      "category": "scene",
+      "tags": [
+        "シーン",
+        "合格",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "デビュー記念日、おめでとう 🎤",
+      "label": "デビュー記念日",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "受賞、おめでとう 🏆",
+      "label": "受賞",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "首位、おめでとう 👑",
+      "label": "首位",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "結成記念日、おめでとう 💜",
+      "label": "結成記念日",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "初舞台、おめでとう 🌸",
+      "label": "初舞台",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "おめでとう"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ミリオン、おめでとう 💿",
+      "label": "ミリオン",
+      "category": "oshi",
+      "tags": [
+        "推し",
+        "おめでとう"
       ],
       "wide": false,
       "beadHref": ""
