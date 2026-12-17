@@ -7,15 +7,23 @@ window.MojiMoonToolData = {
     { label: 'わーい', query: 'わーい' },
     { label: 'ワクワク', query: 'ワクワク' },
     { label: 'やったー', query: 'やったー' },
-    { label: '幸せ', query: '幸せ' }
+    { label: '幸せ', query: '幸せ' },
+    { label: '絵文字', query: '絵文字' },
+    { label: '喜ぶ', query: '喜ぶ' },
+    { label: 'ひらがな', query: 'ひらがな' },
+    { label: '推し', query: '推し' }
   ],
   categories: [
     { id: 'all', label: 'すべて' },
     { id: 'glad', label: '嬉しい', heading: '嬉しい' },
     { id: 'wai', label: 'わーい', heading: 'わーい 顔文字' },
-    { id: 'waku', label: 'ワクワク', heading: 'ワクワク' },
-    { id: 'yatta', label: 'やったー', heading: 'やったー' },
-    { id: 'bliss', label: '幸せ', heading: '幸せ' }
+    { id: 'waku', label: 'ワクワク', heading: 'ワクワク（続きはワクワク顔文字）' },
+    { id: 'yatta', label: 'やったー', heading: 'やったー（続きはやったー顔文字）' },
+    { id: 'bliss', label: '幸せ', heading: '幸せ' },
+    { id: 'emoji', label: '絵文字', heading: '嬉しい 絵文字の組み合わせ' },
+    { id: 'yorokobi', label: '喜ぶ', heading: '喜び・喜ぶ顔文字' },
+    { id: 'hiragana', label: 'ひらがな', heading: 'うれしい（ひらがな）かわいい顔文字' },
+    { id: 'oshi', label: '推し', heading: '推しに嬉しい（供給・ファンサ）' }
   ],
   items: [
     { value: '( ˶ˆᗜˆ˵ )', label: 'にこにこ', category: 'glad', tags: ['嬉しい', '顔文字'] },
@@ -117,6 +125,40 @@ window.MojiMoonToolData = {
     { value: '(ˊ꒳ˋ)♡', label: '満足の幸せ', category: 'bliss', tags: ['幸せ', '顔文字'] },
     { value: '(ᵕᴗᵕ)♡', label: '短い幸せ', category: 'bliss', tags: ['幸せ', '顔文字'] },
     { value: '(˘ ˘ ˘)', label: 'まどろむ', category: 'bliss', tags: ['幸せ', '顔文字'] },
-    { value: '(灬º‿º灬)♡', label: 'ときめき', category: 'bliss', tags: ['幸せ', '顔文字'] }
+    { value: '(灬º‿º灬)♡', label: 'ときめき', category: 'bliss', tags: ['幸せ', '顔文字'] },
+
+    { value: '☺️💗😊', label: 'にこハート', category: 'emoji', tags: ['絵文字', '嬉しい'] },
+    { value: '🥰🌸☺️', label: '花の笑顔', category: 'emoji', tags: ['絵文字', '嬉しい'] },
+    { value: '😊🫶💖', label: '両手ハート', category: 'emoji', tags: ['絵文字', '嬉しい'] },
+    { value: '😄💕☺️', label: 'にこリボン', category: 'emoji', tags: ['絵文字', '嬉しい'] },
+    { value: '☺️🎀🥰', label: 'リボン笑顔', category: 'emoji', tags: ['絵文字', '嬉しい'] },
+    { value: '😊🌷😄', label: '花にこ', category: 'emoji', tags: ['絵文字', '嬉しい'] },
+    { value: '🥰✨☺️', label: 'きらにこ', category: 'emoji', tags: ['絵文字', '嬉しい'] },
+    { value: '💖😊🍀', label: 'クローバー', category: 'emoji', tags: ['絵文字', '嬉しい'] },
+    { value: '☺️🎶🥰', label: 'うたの笑顔', category: 'emoji', tags: ['絵文字', '嬉しい'] },
+    { value: '😊💞😄', label: 'ハートにこ', category: 'emoji', tags: ['絵文字', '嬉しい'] },
+
+    { value: '喜び(˶ˆᗜˆ˵)', label: '喜び', category: 'yorokobi', tags: ['喜ぶ', '喜び', '顔文字'], wide: true },
+    { value: '喜ぶ顔(´꒳`)', label: '喜ぶ顔', category: 'yorokobi', tags: ['喜ぶ', '喜び', '顔文字'], wide: true },
+    { value: '喜びがこぼれる(ᵔ꒳ᵔ)', label: 'こぼれる', category: 'yorokobi', tags: ['喜ぶ', '喜び', '顔文字'], wide: true },
+    { value: '今日の喜び(≧◡≦)', label: '今日の喜び', category: 'yorokobi', tags: ['喜ぶ', '喜び', '顔文字'], wide: true },
+    { value: '小さな喜び(ᵕᴗᵕ)', label: '小さな喜び', category: 'yorokobi', tags: ['喜ぶ', '喜び', '顔文字'], wide: true },
+    { value: '喜びをかみしめる(˘ᵕ˘)', label: 'かみしめる', category: 'yorokobi', tags: ['喜ぶ', '喜び', '顔文字'], wide: true },
+    { value: '喜んで目が細まる(ˊᗜˋ)', label: '目が細まる', category: 'yorokobi', tags: ['喜ぶ', '喜び', '顔文字'], wide: true },
+    { value: 'うれしい喜び(｡˃ ᵕ ˂｡)', label: 'うれしい喜び', category: 'yorokobi', tags: ['喜ぶ', '喜び', '顔文字'], wide: true },
+
+    { value: 'うれしい(˶ᵔ ᵕ ᵔ˶)', label: 'うれしい', category: 'hiragana', tags: ['うれしい', 'ひらがな', 'かわいい'], wide: true },
+    { value: 'うれしいな(´꒳`)♡', label: 'うれしいな', category: 'hiragana', tags: ['うれしい', 'ひらがな', 'かわいい'], wide: true },
+    { value: 'きょうはうれしい(｡• ᵕ •｡)', label: 'きょうは', category: 'hiragana', tags: ['うれしい', 'ひらがな', 'かわいい'], wide: true },
+    { value: 'うれしいよ(ᵔ꒳ᵔ)', label: 'うれしいよ', category: 'hiragana', tags: ['うれしい', 'ひらがな', 'かわいい'], wide: true },
+    { value: 'ちょっとうれしい(˘ᵕ˘)', label: 'ちょっと', category: 'hiragana', tags: ['うれしい', 'ひらがな', 'かわいい'], wide: true },
+    { value: 'うれしいきもち(◍ ´꒳` ◍)', label: 'きもち', category: 'hiragana', tags: ['うれしい', 'ひらがな', 'かわいい'], wide: true },
+
+    { value: '供給が嬉しい( ˶ˆᗜˆ˵ )', label: '供給', category: 'oshi', tags: ['推し', '嬉しい', '供給'], wide: true },
+    { value: 'ファンサもらえた(´꒳`)', label: 'ファンサ', category: 'oshi', tags: ['推し', '嬉しい', 'ファンサ'], wide: true },
+    { value: '推しの一言が嬉しい(*´꒳`*)', label: '一言', category: 'oshi', tags: ['推し', '嬉しい', 'ファンサ'], wide: true },
+    { value: '手紙が届いて嬉しい(ᵔ꒳ᵔ)', label: '手紙', category: 'oshi', tags: ['推し', '嬉しい', '供給'], wide: true },
+    { value: '今日の供給で満ちた(˘ᵕ˘)', label: '満ちた', category: 'oshi', tags: ['推し', '嬉しい', '供給'], wide: true },
+    { value: '名前を呼ばれて嬉しい(｡˃ ᵕ ˂｡)', label: '名前', category: 'oshi', tags: ['推し', '嬉しい', 'ファンサ'], wide: true }
   ]
 };
