@@ -18,6 +18,26 @@ window.MojiMoonToolData = {
     {
       "label": "絵文字",
       "query": "絵文字"
+    },
+    {
+      "label": "甘える",
+      "query": "甘える"
+    },
+    {
+      "label": "後ろ",
+      "query": "後ろ"
+    },
+    {
+      "label": "動物",
+      "query": "動物"
+    },
+    {
+      "label": "推し",
+      "query": "推し"
+    },
+    {
+      "label": "慰め",
+      "query": "慰め"
     }
   ],
   "categories": [
@@ -40,6 +60,26 @@ window.MojiMoonToolData = {
     {
       "id": "emoji",
       "label": "絵文字"
+    },
+    {
+      "id": "amae",
+      "label": "甘える"
+    },
+    {
+      "id": "ushiro",
+      "label": "後ろ"
+    },
+    {
+      "id": "animal",
+      "label": "動物"
+    },
+    {
+      "id": "oshihug",
+      "label": "推し"
+    },
+    {
+      "id": "nagusame",
+      "label": "慰め"
     }
   ],
   "pageSize": 160,
@@ -589,6 +629,568 @@ window.MojiMoonToolData = {
       "tags": [
         "絵文字",
         "ハグ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ぴとっ(っ˘꒳˘ς)",
+      "label": "ぴとっとくっつく",
+      "category": "amae",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "甘える",
+        "ぴとっ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ぎゅーっと(⊃｡•́ω•̀｡)⊃",
+      "label": "ぎゅーっと両腕",
+      "category": "amae",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "甘える",
+        "ぴとっ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "あまえぎゅー(っ´꒳`)っ",
+      "label": "甘えてぎゅー",
+      "category": "amae",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "甘える",
+        "ぴとっ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ぴとっ♡(づ￣³￣)づ",
+      "label": "ぴとっにハート",
+      "category": "amae",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "甘える",
+        "ぴとっ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ぎゅーして(っ˘ω˘ς)",
+      "label": "ぎゅーしてと頼む",
+      "category": "amae",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "甘える",
+        "ぴとっ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "くっついた(⊃ᵔ꒳ᵔ)⊃",
+      "label": "くっついた顔",
+      "category": "amae",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "甘える",
+        "ぴとっ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "あまえてぎゅー(っ´∀｀)っ♡",
+      "label": "甘えてハート",
+      "category": "amae",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "甘える",
+        "ぴとっ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ぴとっと(づ｡◕ᴗ◕｡)づ",
+      "label": "まるい目でぴとっ",
+      "category": "amae",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "甘える",
+        "ぴとっ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ぎゅっとして(っ´ω｀)っ♡",
+      "label": "ぎゅっとしてハート",
+      "category": "amae",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "甘える",
+        "ぴとっ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "そばでぴとっ(⊃˘︶˘)⊃",
+      "label": "そばでぴとっ",
+      "category": "amae",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "甘える",
+        "ぴとっ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "うしろからぎゅー⊂(・ω・⊂)",
+      "label": "後ろから腕を回す",
+      "category": "ushiro",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "後ろ",
+        "飛びつき"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "飛びつきぎゅー(っ≧▽≦)っﾉ",
+      "label": "飛びついてぎゅー",
+      "category": "ushiro",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "後ろ",
+        "飛びつき"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "後ろハグ(つ´∀｀)⊃",
+      "label": "後ろからハグ",
+      "category": "ushiro",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "後ろ",
+        "飛びつき"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "だきつきっ(っ´Д｀)⊃",
+      "label": "だきつく",
+      "category": "ushiro",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "後ろ",
+        "飛びつき"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "うしろぴとっ⊂(˘ω˘⊂)",
+      "label": "後ろからぴとっ",
+      "category": "ushiro",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "後ろ",
+        "飛びつき"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "とびつき(っ✧ω✧)っﾉ",
+      "label": "目が星で飛びつき",
+      "category": "ushiro",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "後ろ",
+        "飛びつき"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "背中からぎゅー⊂(´・ω・｀⊂)ﾉ",
+      "label": "背中からぎゅー",
+      "category": "ushiro",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "後ろ",
+        "飛びつき"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "飛びついてハグ(っ´▽｀)っﾉ",
+      "label": "飛びついてハグ",
+      "category": "ushiro",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "後ろ",
+        "飛びつき"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "うさぎぎゅー(っ･ⅹ･)っ",
+      "label": "うさぎがぎゅー",
+      "category": "animal",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "動物",
+        "うさぎ",
+        "くま",
+        "ねこ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "くまぎゅーʕっ´ᴥ`ʔっ",
+      "label": "くまがぎゅー",
+      "category": "animal",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "動物",
+        "うさぎ",
+        "くま",
+        "ねこ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ねこぎゅー(っ=^･ω･^=)っ",
+      "label": "ねこがぎゅー",
+      "category": "animal",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "動物",
+        "うさぎ",
+        "くま",
+        "ねこ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "うさぎぴとっ(⊃･ⅹ･)⊃",
+      "label": "うさぎがぴとっ",
+      "category": "animal",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "動物",
+        "うさぎ",
+        "くま",
+        "ねこ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "くまのハグʕ⊃•ᴥ•ʔ⊃",
+      "label": "くまのハグ",
+      "category": "animal",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "動物",
+        "うさぎ",
+        "くま",
+        "ねこ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ねこのぎゅー(=っ^･ｪ･^=)っ",
+      "label": "ねこのぎゅー",
+      "category": "animal",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "動物",
+        "うさぎ",
+        "くま",
+        "ねこ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "うさぎ飛びつき(っ･ⅹ･)っﾉ",
+      "label": "うさぎが飛びつき",
+      "category": "animal",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "動物",
+        "うさぎ",
+        "くま",
+        "ねこ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "くまうしろʕ⊂•ᴥ•ʔ⊂",
+      "label": "くまが後ろから",
+      "category": "animal",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "動物",
+        "うさぎ",
+        "くま",
+        "ねこ"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ぎゅー🤗💗",
+      "label": "ぎゅーと開いた手",
+      "category": "oshihug",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "絵文字",
+        "推し"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "推しハグ🫂✨",
+      "label": "推しへのハグ",
+      "category": "oshihug",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "絵文字",
+        "推し"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ぎゅーっと🤗💕",
+      "label": "ぎゅーっとハート",
+      "category": "oshihug",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "絵文字",
+        "推し"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ぴとっ🫂💗",
+      "label": "ぴとっと二人",
+      "category": "oshihug",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "絵文字",
+        "推し"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ハグ🫶✨",
+      "label": "ハートの手でハグ",
+      "category": "oshihug",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "絵文字",
+        "推し"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ぎゅー💗🫂",
+      "label": "ハートと二人",
+      "category": "oshihug",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "絵文字",
+        "推し"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "推しにぎゅー🤗💖",
+      "label": "推しにぎゅー",
+      "category": "oshihug",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "絵文字",
+        "推し"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "あまえハグ🫶💗",
+      "label": "甘えるハグ",
+      "category": "oshihug",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "絵文字",
+        "推し"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "慰めぎゅー(っ´；ω；`)っ",
+      "label": "泣いている顔をぎゅー",
+      "category": "nagusame",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "慰め",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おつかれぎゅー(づ｡◕‿◕｡)づ",
+      "label": "おつかれのぎゅー",
+      "category": "nagusame",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "慰め",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "だいじょうぶぎゅー(っ˘̩̩̩ω˘̩̩̩)っ",
+      "label": "だいじょうぶとぎゅー",
+      "category": "nagusame",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "慰め",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "よしよしぎゅー(っ´ω`)っ♡",
+      "label": "よしよししてぎゅー",
+      "category": "nagusame",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "慰め",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "がんばったねハグ(⊃´∀｀)⊃",
+      "label": "がんばったね",
+      "category": "nagusame",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "慰め",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おつかれさまぎゅー(っ´꒳`)っ",
+      "label": "おつかれさま",
+      "category": "nagusame",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "慰め",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "そっとハグ(⊃˘ω˘)⊃",
+      "label": "そっとハグ",
+      "category": "nagusame",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "慰め",
+        "お疲れ様"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "なぐさめぴとっ(っ´･_･`)っ",
+      "label": "なぐさめてぴとっ",
+      "category": "nagusame",
+      "tags": [
+        "ハグ",
+        "ぎゅー",
+        "慰め",
+        "お疲れ様"
       ],
       "wide": false,
       "beadHref": ""

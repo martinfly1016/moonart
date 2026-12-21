@@ -198,7 +198,7 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://mojimoon.com/emoji-copy/sparkle/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://mojimoon.com/en/emoji-copy/sparkle/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mojimoon.com/emoji-copy/sparkle/"/>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -605,7 +605,7 @@
   </url>
   <url>
     <loc>https://mojimoon.com/kaomoji/hug/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1128,6 +1128,12 @@
   <url>
     <loc>https://mojimoon.com/kaomoji/wakuwaku/</loc>
     <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.84</priority>
+  </url>
+  <url>
+    <loc>https://mojimoon.com/kaomoji/memo/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.84</priority>
   </url>

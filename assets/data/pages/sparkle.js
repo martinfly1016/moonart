@@ -7,7 +7,11 @@ window.MojiMoonToolData = {
     { label: '文字', query: '文字' },
     { label: '星', query: '星' },
     { label: '夜', query: '夜' },
-    { label: '名前', query: '名前' }
+    { label: '名前', query: '名前' },
+    { label: '特殊文字', query: '特殊文字' },
+    { label: '装飾', query: '装飾' },
+    { label: '色', query: '色' },
+    { label: '推し', query: '推し' }
   ],
   categories: [
     { id: 'all', label: 'すべて' },
@@ -15,7 +19,11 @@ window.MojiMoonToolData = {
     { id: 'words', label: '文字', heading: '✨で文字を挟む' },
     { id: 'combo', label: '組み合わせ', heading: '短く並べたキラキラ' },
     { id: 'symbol', label: '記号', heading: '細いキラキラ記号' },
-    { id: 'night', label: '夜', heading: '月と星の夜' }
+    { id: 'night', label: '夜', heading: '月と星の夜' },
+    { id: 'tokushu', label: '特殊文字', heading: 'かわいいキラキラ特殊文字・記号（✧˖°・⋆˙⟡）' },
+    { id: 'namae', label: '装飾', heading: 'SNS・インスタ名前装飾用キラキラ枠' },
+    { id: 'iro', label: '色', heading: '白・ピンク・水色のキラキラ絵文字組み合わせ' },
+    { id: 'oshi', label: '推し', heading: '推し活・お祝いに添えるキラキラ装飾' }
   ],
   items: [
     { value: '✨', label: '定番のきらめき', category: 'single', tags: ['キラキラ', '絵文字'] },
@@ -106,6 +114,48 @@ window.MojiMoonToolData = {
     { value: '🌕', label: '満月', category: 'night', tags: ['月', '夜'] },
     { value: 'good night 🌙✨', label: '英語のひとこと', category: 'night', tags: ['夜', 'キラキラ'] },
     { value: 'おやすみ 🌙', label: '夜の挨拶', category: 'night', tags: ['夜'] },
-    { value: 'おやすみ 🌙✨', label: '月ときらめき', category: 'night', tags: ['夜', 'キラキラ', '文字'] }
+    { value: 'おやすみ 🌙✨', label: '月ときらめき', category: 'night', tags: ['夜', 'キラキラ', '文字'] },
+
+    { value: '⋆˙⟡', label: '細い星と菱', category: 'tokushu', tags: ['キラキラ', '特殊文字', '記号'] },
+    { value: '✧˖°.⋆', label: '流れ星に小さな星', category: 'tokushu', tags: ['キラキラ', '特殊文字', '記号'] },
+    { value: '⋆˙⟡˖°', label: '菱と流れ星', category: 'tokushu', tags: ['キラキラ', '特殊文字', '記号'] },
+    { value: '✧･ﾟ: *', label: '光がこぼれる列', category: 'tokushu', tags: ['キラキラ', '特殊文字', '記号'] },
+    { value: '˚₊‧꒰ა ✧ ໒꒱‧₊˚', label: '羽のあいだの光', category: 'tokushu', tags: ['キラキラ', '特殊文字', '記号'] },
+    { value: '˚⋆˙⟡˖°', label: '輪から始まる流れ星', category: 'tokushu', tags: ['キラキラ', '特殊文字', '記号'] },
+    { value: '⟡˙⋆', label: '菱を先に置く', category: 'tokushu', tags: ['キラキラ', '特殊文字', '記号'] },
+    { value: '✧˖°⋆˙', label: '流れ星と細い星', category: 'tokushu', tags: ['キラキラ', '特殊文字', '記号'] },
+    { value: '‧₊˚✧', label: '小さな光のあと', category: 'tokushu', tags: ['キラキラ', '特殊文字', '記号'] },
+    { value: '⋆˙⟡ ⋆˙⟡', label: '細い光を二つ', category: 'tokushu', tags: ['キラキラ', '特殊文字', '記号'] },
+
+    { value: '✨ 名前 ✨', label: 'きらめきで名前', category: 'namae', tags: ['キラキラ', '名前', '装飾'] },
+    { value: '✧･ﾟ 名前 ･ﾟ✧', label: '光の粒で名前', category: 'namae', tags: ['キラキラ', '名前', '装飾'] },
+    { value: '⋆˙⟡ 名前 ⟡˙⋆', label: '細い光で名前', category: 'namae', tags: ['キラキラ', '名前', '装飾'] },
+    { value: '˚₊‧ 名前 ‧₊˚', label: '小さな輪で名前', category: 'namae', tags: ['キラキラ', '名前', '装飾'] },
+    { value: '✨♡ 名前 ♡✨', label: 'ハートときらめき', category: 'namae', tags: ['キラキラ', '名前', '装飾'] },
+    { value: '✧˖° 名前 °˖✧', label: '流れ星で名前', category: 'namae', tags: ['キラキラ', '名前', '装飾'] },
+    { value: '⋆名前⋆ ✨', label: '細い星と絵文字', category: 'namae', tags: ['キラキラ', '名前', '装飾'] },
+    { value: '₊˚⊹ 名前 ⊹˚₊', label: '小さい光で名前', category: 'namae', tags: ['キラキラ', '名前', '装飾'] },
+    { value: '✨⋆˙ 名前 ˙⋆✨', label: '点ときらめき', category: 'namae', tags: ['キラキラ', '名前', '装飾'] },
+    { value: '♡‧₊˚ 名前 ˚₊‧♡', label: 'ハートの輪', category: 'namae', tags: ['キラキラ', '名前', '装飾'] },
+
+    { value: '🤍✨🩵', label: '白と水色', category: 'iro', tags: ['キラキラ', '色', '白', '水色'] },
+    { value: '💗✨🤍', label: 'ピンクと白', category: 'iro', tags: ['キラキラ', '色', 'ピンク', '白'] },
+    { value: '🩵✨🤍✨', label: '水色を光で挟む', category: 'iro', tags: ['キラキラ', '色', '水色', '白'] },
+    { value: '🩷✨🤍', label: '薄いピンクと白', category: 'iro', tags: ['キラキラ', '色', 'ピンク', '白'] },
+    { value: '🤍💗✨🩵', label: '白ピンク水色', category: 'iro', tags: ['キラキラ', '色', '白', 'ピンク', '水色'] },
+    { value: '✨🩵🤍', label: '光と水色と白', category: 'iro', tags: ['キラキラ', '色', '水色', '白'] },
+    { value: '💗🤍✨💗', label: 'ピンクと白を往復', category: 'iro', tags: ['キラキラ', '色', 'ピンク', '白'] },
+    { value: '🩵💗✨', label: '水色とピンク', category: 'iro', tags: ['キラキラ', '色', '水色', 'ピンク'] },
+    { value: '🤍✨🩷✨', label: '白と薄いピンク', category: 'iro', tags: ['キラキラ', '色', '白', 'ピンク'] },
+    { value: '💙✨🤍✨', label: '青と白の光', category: 'iro', tags: ['キラキラ', '色', '水色', '白'] },
+
+    { value: '✨🎂✨', label: 'ケーキを光で', category: 'oshi', tags: ['キラキラ', '推し', 'お祝い'] },
+    { value: '🎉✨🎊', label: 'お祝いの光', category: 'oshi', tags: ['キラキラ', '推し', 'お祝い'] },
+    { value: '推し✨💖✨', label: '推しにハート', category: 'oshi', tags: ['キラキラ', '推し', 'お祝い'] },
+    { value: 'おめでとう✨🌟', label: 'おめでとうと星', category: 'oshi', tags: ['キラキラ', '推し', 'お祝い'] },
+    { value: '✨🎁✨', label: '贈り物を光で', category: 'oshi', tags: ['キラキラ', '推し', 'お祝い'] },
+    { value: 'ライブ✨💖', label: 'ライブのハート', category: 'oshi', tags: ['キラキラ', '推し', 'お祝い'] },
+    { value: '✨🏆✨', label: 'トロフィーを光で', category: 'oshi', tags: ['キラキラ', '推し', 'お祝い'] },
+    { value: 'お祝い✨🎀✨', label: 'リボンのお祝い', category: 'oshi', tags: ['キラキラ', '推し', 'お祝い'] }
   ]
 };
