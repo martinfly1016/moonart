@@ -102,7 +102,8 @@ const handwrittenTargets = [
   { html: 'emoji-copy/tear/index.html', data: 'assets/data/pages/tear-emoji.js', headings: true },
   { html: 'kaomoji/angry/index.html', data: 'assets/data/pages/angry.js', headings: true },
   { html: 'kawaii-copy/food/index.html', data: 'assets/data/pages/kawaii-food.js', headings: true },
-  { html: 'kawaii-copy/ryosangata-otaku/index.html', data: 'assets/data/pages/ryosangata-otaku.js', headings: true }
+  { html: 'kawaii-copy/ryosangata-otaku/index.html', data: 'assets/data/pages/ryosangata-otaku.js', headings: true },
+  { html: 'emoji-combinations/kawaii/index.html', data: 'assets/data/pages/emoji-combinations-kawaii.js', headings: true }
 ];
 
 async function loadWindowData(file, key) {
@@ -195,7 +196,6 @@ const kawaiiHieroglyphLead = {
 
 const legacyListTargets = [
   { html: 'emoji-combinations/index.html', data: 'assets/data/emoji-combinations.js', reserve: true },
-  { html: 'emoji-combinations/kawaii/index.html', data: 'assets/data/emoji-combinations.js', category: 'kawaii' },
   { html: 'emoji-combinations/white/index.html', data: 'assets/data/emoji-combinations.js', category: 'white' },
   { html: 'kaomoji/index.html', data: 'assets/data/kaomoji.js' },
   { html: 'kaomoji/love/index.html', data: 'assets/data/kaomoji.js', category: 'love' },
@@ -539,6 +539,7 @@ async function bumpSitemapDates(checkOnly, extraFiles) {
   locs.add('https://mojimoon.com/kaomoji/sad/');
   locs.add('https://mojimoon.com/emoji-copy/sparkle/');
   locs.add('https://mojimoon.com/emoji-copy/tear/');
+  locs.add('https://mojimoon.com/emoji-combinations/kawaii/');
   locs.add('https://mojimoon.com/kawaii-copy/');
   for (const file of extraFiles) {
     const loc = htmlFileToLoc(file);
