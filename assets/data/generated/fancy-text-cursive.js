@@ -22,6 +22,22 @@ window.MojiMoonToolData = {
     {
       "label": "クリスマス",
       "query": "クリスマス"
+    },
+    {
+      "label": "女の子",
+      "query": "女の子"
+    },
+    {
+      "label": "男の子",
+      "query": "男の子"
+    },
+    {
+      "label": "英語名",
+      "query": "英語名"
+    },
+    {
+      "label": "よく検索",
+      "query": "よく検索"
     }
   ],
   "categories": [
@@ -44,9 +60,25 @@ window.MojiMoonToolData = {
     {
       "id": "card",
       "label": "メッセージカード"
+    },
+    {
+      "id": "girl-name",
+      "label": "女の子"
+    },
+    {
+      "id": "boy-name",
+      "label": "男の子"
+    },
+    {
+      "id": "en-name",
+      "label": "英語名"
+    },
+    {
+      "id": "popular-name",
+      "label": "よく検索"
     }
   ],
-  "pageSize": 200,
+  "pageSize": 240,
   "items": [
     {
       "value": "𝒜",
@@ -1325,6 +1357,159 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
+      "value": "𝓐𝓴𝓪𝓻𝓲",
+      "label": "akari（あかり）",
+      "category": "popular-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "よく検索",
+        "akari",
+        "あかり",
+        "女の子",
+        "Akari"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝓡𝓲𝓴𝓸",
+      "label": "riko（りこ）",
+      "category": "popular-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "よく検索",
+        "riko",
+        "りこ",
+        "女の子",
+        "Riko"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝓘𝓬𝓱𝓲𝓴𝓪",
+      "label": "ichika（いちか）",
+      "category": "popular-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "よく検索",
+        "ichika",
+        "いちか",
+        "女の子",
+        "Ichika"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝓜𝓲𝓸",
+      "label": "mio（みお）",
+      "category": "popular-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "よく検索",
+        "mio",
+        "みお",
+        "女の子",
+        "Mio"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝓚𝓸𝓱𝓪𝓻𝓾",
+      "label": "koharu（こはる）",
+      "category": "popular-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "よく検索",
+        "koharu",
+        "こはる",
+        "女の子",
+        "Koharu"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝓨𝓾𝓲",
+      "label": "yui（ゆい）",
+      "category": "popular-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "よく検索",
+        "yui",
+        "ゆい",
+        "女の子",
+        "Yui"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝓐𝓵𝓲𝓬𝓮",
+      "label": "alice（ありす）",
+      "category": "popular-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "よく検索",
+        "alice",
+        "ありす",
+        "英語名",
+        "Alice"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝓗𝓪𝓻𝓾",
+      "label": "haru（はる）",
+      "category": "popular-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "よく検索",
+        "haru",
+        "はる",
+        "男の子",
+        "Haru"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝓡𝓮𝓷",
+      "label": "ren（れん）",
+      "category": "popular-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "よく検索",
+        "ren",
+        "れん",
+        "男の子",
+        "Ren"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
       "value": "ℋ𝒶𝓅𝓅𝓎 ℬ𝒾𝓇𝓉𝒽𝒹𝒶𝓎",
       "label": "Happy Birthday 細い",
       "category": "card",
@@ -2002,6 +2187,1030 @@ window.MojiMoonToolData = {
         "飾り"
       ],
       "wide": true,
+      "beadHref": ""
+    },
+    {
+      "value": "ℛ𝒾𝒸ℴ",
+      "label": "rico（りこ）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "rico",
+        "りこ",
+        "Rico"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒜𝒾𝓃𝒶",
+      "label": "aina（あいな）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "aina",
+        "あいな",
+        "Aina"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℋ𝒾𝓃𝒶𝓉𝒶",
+      "label": "hinata（ひなた）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "hinata",
+        "ひなた",
+        "Hinata"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℋ𝒾𝓂𝒶𝓇𝒾",
+      "label": "himari（ひまり）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "himari",
+        "ひまり",
+        "Himari"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒯𝓈𝓊𝓂𝓊ℊ𝒾",
+      "label": "tsumugi（つむぎ）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "tsumugi",
+        "つむぎ",
+        "Tsumugi"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒴𝓊𝒶",
+      "label": "yua（ゆあ）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "yua",
+        "ゆあ",
+        "Yua"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℛ𝒾ℴ",
+      "label": "rio（りお）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "rio",
+        "りお",
+        "Rio"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒮𝓊𝒾",
+      "label": "sui（すい）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "sui",
+        "すい",
+        "Sui"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℰ𝓂𝒶",
+      "label": "ema（えま）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "ema",
+        "えま",
+        "Ema"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒩ℴ𝒶",
+      "label": "noa（のあ）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "noa",
+        "のあ",
+        "Noa"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒮𝒶𝓇𝒶",
+      "label": "sara（さら）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "sara",
+        "さら",
+        "Sara"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℛ𝒾𝒶",
+      "label": "ria（りあ）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "ria",
+        "りあ",
+        "Ria"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℳ𝒾𝓉𝓈𝓊𝓀𝒾",
+      "label": "mitsuki（みつき）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "mitsuki",
+        "みつき",
+        "Mitsuki"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒦ℴ𝓉ℴ𝓃ℯ",
+      "label": "kotone（ことね）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "kotone",
+        "ことね",
+        "Kotone"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℋℴ𝓃ℴ𝓀𝒶",
+      "label": "honoka（ほのか）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "honoka",
+        "ほのか",
+        "Honoka"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒩𝒶𝓃𝒶𝓂𝒾",
+      "label": "nanami（ななみ）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "nanami",
+        "ななみ",
+        "Nanami"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒜𝓎𝒶𝓀𝒶",
+      "label": "ayaka（あやか）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "ayaka",
+        "あやか",
+        "Ayaka"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℳ𝒾𝓈𝒶𝓀𝒾",
+      "label": "misaki（みさき）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "misaki",
+        "みさき",
+        "Misaki"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒴𝓊𝓀𝒾𝓃𝒶",
+      "label": "yukina（ゆきな）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "yukina",
+        "ゆきな",
+        "Yukina"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒦𝒶𝓃ℴ𝓃",
+      "label": "kanon（かのん）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "kanon",
+        "かのん",
+        "Kanon"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒦ℴ𝒽𝒶𝓃ℯ",
+      "label": "kohane（こはね）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "kohane",
+        "こはね",
+        "Kohane"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℋ𝒾𝓃𝒶𝓃ℴ",
+      "label": "hinano（ひなの）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "hinano",
+        "ひなの",
+        "Hinano"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒴𝓊𝒾𝓃𝒶",
+      "label": "yuina（ゆいな）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "yuina",
+        "ゆいな",
+        "Yuina"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒜𝓀𝒶𝓃ℯ",
+      "label": "akane（あかね）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "akane",
+        "あかね",
+        "Akane"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒮𝒽𝒾ℴ𝓇𝒾",
+      "label": "shiori（しおり）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "shiori",
+        "しおり",
+        "Shiori"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℳ𝒾𝓎𝓊",
+      "label": "miyu（みゆ）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "miyu",
+        "みゆ",
+        "Miyu"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℛ𝒾𝓃ℴ𝓃",
+      "label": "rinon（りのん）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "rinon",
+        "りのん",
+        "Rinon"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒦ℴ𝓀ℴ𝓇ℴ",
+      "label": "kokoro（こころ）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "kokoro",
+        "こころ",
+        "Kokoro"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℋ𝒾𝓎ℴ𝓇𝒾",
+      "label": "hiyori（ひより）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "hiyori",
+        "ひより",
+        "Hiyori"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℳℴ𝓂ℴ𝓀𝒶",
+      "label": "momoka（ももか）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "momoka",
+        "ももか",
+        "Momoka"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒦𝒶𝓇𝒾𝓃",
+      "label": "karin（かりん）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "karin",
+        "かりん",
+        "Karin"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒜𝒾𝓇𝒾",
+      "label": "airi（あいり）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "airi",
+        "あいり",
+        "Airi"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℳ𝒶𝓃𝒶",
+      "label": "mana（まな）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "mana",
+        "まな",
+        "Mana"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℛ𝒾𝓃𝓀𝒶",
+      "label": "rinka（りんか）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "rinka",
+        "りんか",
+        "Rinka"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒩𝒶𝓉𝓈𝓊𝓀𝒾",
+      "label": "natsuki（なつき）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "natsuki",
+        "なつき",
+        "Natsuki"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒮𝒶𝓎𝒶𝓀𝒶",
+      "label": "sayaka（さやか）",
+      "category": "girl-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "女の子",
+        "sayaka",
+        "さやか",
+        "Sayaka"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒴𝓊𝓉ℴ",
+      "label": "yuto（ゆうと）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "yuto",
+        "ゆうと",
+        "Yuto"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℋ𝒶𝓇𝓊𝓉ℴ",
+      "label": "haruto（はると）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "haruto",
+        "はると",
+        "Haruto"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℳ𝒾𝓃𝒶𝓉ℴ",
+      "label": "minato（みなと）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "minato",
+        "みなと",
+        "Minato"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒜𝓈𝒶𝒽𝒾",
+      "label": "asahi（あさひ）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "asahi",
+        "あさひ",
+        "Asahi"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒮ℴ𝓉𝒶",
+      "label": "sota（そうた）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "sota",
+        "そうた",
+        "Sota"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒴𝓊𝓂𝒶",
+      "label": "yuma（ゆうま）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "yuma",
+        "ゆうま",
+        "Yuma"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℛ𝒾𝓀𝓊",
+      "label": "riku（りく）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "riku",
+        "りく",
+        "Riku"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℐ𝓉𝓈𝓊𝓀𝒾",
+      "label": "itsuki（いつき）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "itsuki",
+        "いつき",
+        "Itsuki"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒦𝒶𝒾𝓉ℴ",
+      "label": "kaito（かいと）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "kaito",
+        "かいと",
+        "Kaito"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒴𝓊𝓈ℯ𝒾",
+      "label": "yusei（ゆうせい）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "yusei",
+        "ゆうせい",
+        "Yusei"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒜ℴ𝓉ℴ",
+      "label": "aoto（あおと）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "aoto",
+        "あおと",
+        "Aoto"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℋ𝒶𝓇𝓊𝓀𝒾",
+      "label": "haruki（はるき）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "haruki",
+        "はるき",
+        "Haruki"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒴𝒶𝓂𝒶𝓉ℴ",
+      "label": "yamato（やまと）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "yamato",
+        "やまと",
+        "Yamato"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒦ℴ𝓈ℯ𝒾",
+      "label": "kosei（こうせい）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "kosei",
+        "こうせい",
+        "Kosei"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℛ𝒾𝓉𝓈𝓊",
+      "label": "ritsu（りつ）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "ritsu",
+        "りつ",
+        "Ritsu"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒦𝒶𝓃𝒶𝓉𝒶",
+      "label": "kanata（かなた）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "kanata",
+        "かなた",
+        "Kanata"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒮𝒶𝓀𝓊",
+      "label": "saku（さく）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "saku",
+        "さく",
+        "Saku"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℛℯ𝒾",
+      "label": "rei（れい）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "rei",
+        "れい",
+        "Rei"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒩𝒶ℴ",
+      "label": "nao（なお）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "nao",
+        "なお",
+        "Nao"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℋ𝒶𝓎𝒶𝓉ℴ",
+      "label": "hayato（はやと）",
+      "category": "boy-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "男の子",
+        "hayato",
+        "はやと",
+        "Hayato"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℒ𝓊𝒸𝒶𝓈",
+      "label": "lucas（ルーカス）",
+      "category": "en-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "英語名",
+        "lucas",
+        "ルーカス",
+        "Lucas"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒪𝓁𝒾𝓋ℯ𝓇",
+      "label": "oliver（オリバー）",
+      "category": "en-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "英語名",
+        "oliver",
+        "オリバー",
+        "Oliver"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒜𝓂ℯ𝓁𝒾𝒶",
+      "label": "amelia（アメリア）",
+      "category": "en-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "英語名",
+        "amelia",
+        "アメリア",
+        "Amelia"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒞𝒽𝒶𝓇𝓁ℴ𝓉𝓉ℯ",
+      "label": "charlotte（シャーロット）",
+      "category": "en-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "英語名",
+        "charlotte",
+        "シャーロット",
+        "Charlotte"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℋℯ𝓃𝓇𝓎",
+      "label": "henry（ヘンリー）",
+      "category": "en-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "英語名",
+        "henry",
+        "ヘンリー",
+        "Henry"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒥𝒶𝒸𝓀",
+      "label": "jack（ジャック）",
+      "category": "en-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "英語名",
+        "jack",
+        "ジャック",
+        "Jack"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "𝒜𝓋𝒶",
+      "label": "ava（アヴァ）",
+      "category": "en-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "英語名",
+        "ava",
+        "アヴァ",
+        "Ava"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ℳ𝒾𝓁𝒶",
+      "label": "mila（ミラ）",
+      "category": "en-name",
+      "tags": [
+        "名前",
+        "筆記体",
+        "名前の筆記体一覧",
+        "英語名",
+        "mila",
+        "ミラ",
+        "Mila"
+      ],
+      "wide": false,
       "beadHref": ""
     }
   ]
