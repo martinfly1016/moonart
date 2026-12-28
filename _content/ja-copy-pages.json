@@ -29262,7 +29262,7 @@
       ]
     },
     {
-      "lastmod": "2026-10-11",
+      "lastmod": "2026-12-28",
       "skipGeneratedEnrichment": true,
       "showGroupHeadings": true,
       "pageSize": 160,
@@ -29271,15 +29271,15 @@
       "slug": "special-characters-dot",
       "path": "/special-characters/dot/",
       "family": "special-characters",
-      "title": "ドットリボン・星ドット コピペ | ドット記号 - MojiMoon",
-      "description": "ドットリボン、星ドット、ハートのドット、クリスマスのドットをコピーできます。各模様からアイロンビーズの図案作成へ進めます。",
-      "ogTitle": "ドットリボン・星ドットのコピペ",
-      "ogDescription": "点で描いたリボンと星。ビーズ図案の下絵にもなります。",
+      "title": "ドット絵文字 コピペ｜ドットリボン・星ドット・ハートのドット記号 かわいい一覧 - MojiMoon",
+      "description": "ドット絵文字をコピペできます。点でつないだ・⋆˙ ⁺ ˖ の一行や、ドットリボン、星ドット、ハートのドットをかわいい一覧から選べます。アイロンビーズの図案へも進めます。点の動物もあります。",
+      "ogTitle": "ドット絵文字 コピペ｜ドットリボン・星ドット・ハートのドット記号 かわいい一覧",
+      "ogDescription": "ドット絵文字をコピペできます。点でつないだ・⋆˙ ⁺ ˖ の一行や、ドットリボン、星ドット、ハートのドットをかわいい一覧から選べます。アイロンビーズの図案へも進めます。点の動物もあります。",
       "eyebrow": "Dot Symbols",
-      "h1": "ドットリボン・星ドット コピペ",
-      "hero": "ドットリボンや星ドットは、点と線で描いた文字の模様です。プロフィールの飾りや、シールの下絵に使えます。輪郭がマス目で追えるものには、アイロンビーズの図案作成へのボタンを付けています。",
+      "h1": "ドット絵文字・ドット記号コピペ",
+      "hero": "ドット絵文字は、点と線で小さく描いた文字の模様です。一行の・⋆˙ ⁺ ˖ はプロフィールや見出しに置けます。ドットリボンや星ドットは、シールの下絵にも使えます。輪郭がマス目で追えるものには、アイロンビーズの図案作成へのボタンを付けています。",
       "toolLabel": "ドット記号",
-      "searchPlaceholder": "ドットリボン、星ドット、ハート、クリスマス",
+      "searchPlaceholder": "ドット絵文字、ドットリボン、星ドット、ハート、一行、動物、区切り",
       "draftPlaceholder": "模様をクリックするとここに入ります",
       "composerHint": "幅の広い模様は、貼ったあと改行が残るか確認してください。",
       "recentLabel": "最近使ったドット",
@@ -29299,6 +29299,26 @@
         {
           "id": "xmas",
           "label": "クリスマス"
+        },
+        {
+          "id": "ichigyo",
+          "label": "一行"
+        },
+        {
+          "id": "ribbon2",
+          "label": "リボン追加"
+        },
+        {
+          "id": "spark",
+          "label": "キラキラ"
+        },
+        {
+          "id": "animal",
+          "label": "動物"
+        },
+        {
+          "id": "line",
+          "label": "区切り"
         }
       ],
       "quickFilters": [
@@ -29317,6 +29337,26 @@
         {
           "label": "クリスマス",
           "query": "クリスマス"
+        },
+        {
+          "label": "一行",
+          "query": "一行"
+        },
+        {
+          "label": "リボン追加",
+          "query": "リボン追加"
+        },
+        {
+          "label": "キラキラ",
+          "query": "キラキラ"
+        },
+        {
+          "label": "動物",
+          "query": "動物"
+        },
+        {
+          "label": "区切り",
+          "query": "区切り"
         }
       ],
       "itemGroups": [
@@ -29539,12 +29579,489 @@
               "beadHref": "https://beads.mojimoon.com/christmas?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-xmas"
             }
           ]
+        },
+        {
+          "category": "ichigyo",
+          "heading": "一行で使えるドット絵文字（・⋆˙ ⁺ ˖ 点つなぎ）",
+          "tags": [
+            "ドット",
+            "一行",
+            "ドット絵文字"
+          ],
+          "items": [
+            {
+              "value": "・⋆˙ ⁺ ˖",
+              "label": "点と星屑の一行",
+              "tags": [
+                "ドット",
+                "一行"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "˖ ⁺ ˙⋆・",
+              "label": "逆向きの点つなぎ",
+              "tags": [
+                "ドット",
+                "一行"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "・゜・。.",
+              "label": "小さな丸の点つなぎ",
+              "tags": [
+                "ドット",
+                "一行"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "˙ . ˖ . ˙",
+              "label": "まばらなプレ点",
+              "tags": [
+                "ドット",
+                "一行"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "⁺‧₊˚・",
+              "label": "細いプラスの点",
+              "tags": [
+                "ドット",
+                "一行"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "・:*:・",
+              "label": "星を挟んだ点",
+              "tags": [
+                "ドット",
+                "一行"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "˚₊‧ ・ ‧₊˚",
+              "label": "左右対称の点飾り",
+              "tags": [
+                "ドット",
+                "一行"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": ".｡.:*・",
+              "label": "泡と星の点",
+              "tags": [
+                "ドット",
+                "一行"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "⋆｡°✩・",
+              "label": "小さな星屑の一行",
+              "tags": [
+                "ドット",
+                "一行"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "・‥…‥・",
+              "label": "点と三点リーダ",
+              "tags": [
+                "ドット",
+                "一行"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            }
+          ]
+        },
+        {
+          "category": "ribbon2",
+          "heading": "ドットリボン・ドットハートの追加デザイン",
+          "tags": [
+            "ドット",
+            "リボン追加",
+            "ハート"
+          ],
+          "items": [
+            {
+              "value": "⢀⣀♡⣀⡀",
+              "label": "小さなハートの結び",
+              "tags": [
+                "ドット",
+                "リボン追加"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
+            },
+            {
+              "value": "·̩͙ ♡ ·̩͙",
+              "label": "ゆらぎのハート点",
+              "tags": [
+                "ドット",
+                "リボン追加"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
+            },
+            {
+              "value": "♡‧₊˚・₊˚‧♡",
+              "label": "ハートで挟む点飾り",
+              "tags": [
+                "ドット",
+                "リボン追加"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
+            },
+            {
+              "value": "⢀⡴♡⢦⡀",
+              "label": "丸いハートリボン",
+              "tags": [
+                "ドット",
+                "リボン追加"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
+            },
+            {
+              "value": "  ⢀⡀  ⢀⡀\n ⠈⠉♡⠉⠁\n   ⠈⠁",
+              "label": "点がハートを結ぶリボン",
+              "tags": [
+                "ドット",
+                "リボン追加"
+              ],
+              "wide": true,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
+            },
+            {
+              "value": "⢀⡴⠤♡⠤⢦⡀",
+              "label": "点がハートを結ぶ輪",
+              "tags": [
+                "ドット",
+                "リボン追加"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-ribbon"
+            },
+            {
+              "value": "· · ♡ · ♡ · ·",
+              "label": "点が二つのハート",
+              "tags": [
+                "ドット",
+                "リボン追加"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
+            },
+            {
+              "value": "♡・⋆・♡",
+              "label": "星点を挟むハート",
+              "tags": [
+                "ドット",
+                "リボン追加"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-heart"
+            }
+          ]
+        },
+        {
+          "category": "spark",
+          "heading": "星・キラキラのドット",
+          "tags": [
+            "ドット",
+            "キラキラ",
+            "星"
+          ],
+          "items": [
+            {
+              "value": "⋆｡°✩ ⋆｡°✩",
+              "label": "星屑を二つ並べる",
+              "tags": [
+                "ドット",
+                "キラキラ"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-spark"
+            },
+            {
+              "value": "✦ ˖ ✦ ˖ ✦",
+              "label": "プレを挟む星",
+              "tags": [
+                "ドット",
+                "キラキラ"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
+            },
+            {
+              "value": "⋆⁺₊⋆ ・ ⋆⁺₊⋆",
+              "label": "プラス付きの星屑",
+              "tags": [
+                "ドット",
+                "キラキラ"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-spark"
+            },
+            {
+              "value": "  ✧\n ✧ ✧\n✧ ✧ ✧\n ✧ ✧\n  ✧",
+              "label": "白抜きの五点星",
+              "tags": [
+                "ドット",
+                "キラキラ"
+              ],
+              "wide": true,
+              "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
+            },
+            {
+              "value": "˚ ⋆｡˚ ✦ ˚｡⋆ ˚",
+              "label": "星を点で囲む",
+              "tags": [
+                "ドット",
+                "キラキラ"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-spark"
+            },
+            {
+              "value": "✩ ‧₊˚ ✩",
+              "label": "小さな星のペア",
+              "tags": [
+                "ドット",
+                "キラキラ"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-spark"
+            },
+            {
+              "value": "⋆ ｡ ˚ ✦ ˚ ｡ ⋆",
+              "label": "左右に広がる星屑",
+              "tags": [
+                "ドット",
+                "キラキラ"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-spark"
+            },
+            {
+              "value": " ✦ · ✦\n· ✦ ·\n ✦ · ✦",
+              "label": "点と星の格子",
+              "tags": [
+                "ドット",
+                "キラキラ"
+              ],
+              "wide": true,
+              "beadHref": "https://beads.mojimoon.com/oshare?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-star"
+            }
+          ]
+        },
+        {
+          "category": "animal",
+          "heading": "ドット動物・ドット顔（ねこ・くま・うさぎ）",
+          "tags": [
+            "ドット",
+            "動物",
+            "ねこ",
+            "くま",
+            "うさぎ"
+          ],
+          "items": [
+            {
+              "value": "  /\\_/\\\n ( · · )\n  >ᴥ<",
+              "label": "点描のねこ顔",
+              "tags": [
+                "ドット",
+                "動物"
+              ],
+              "wide": true,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-animal"
+            },
+            {
+              "value": "  /\\   /\\\n ( · · )\n  (  ᴥ  )",
+              "label": "点描のくま顔",
+              "tags": [
+                "ドット",
+                "動物"
+              ],
+              "wide": true,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-animal"
+            },
+            {
+              "value": "  /\\_/\\\n (•.•)\n  > <",
+              "label": "点描のうさぎ顔",
+              "tags": [
+                "ドット",
+                "動物"
+              ],
+              "wide": true,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-animal"
+            },
+            {
+              "value": " /\\_/\\\n( •.• )\n > ^ <",
+              "label": "点描のねこ全身",
+              "tags": [
+                "ドット",
+                "動物"
+              ],
+              "wide": true,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-animal"
+            },
+            {
+              "value": " ʕ •ᴥ• ʔ\n /|   |\\",
+              "label": "点描のくま全身",
+              "tags": [
+                "ドット",
+                "動物"
+              ],
+              "wide": true,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-animal"
+            },
+            {
+              "value": " (\\_/)\n (•.•)\n />♡",
+              "label": "ハートを持つうさぎ",
+              "tags": [
+                "ドット",
+                "動物"
+              ],
+              "wide": true,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-animal"
+            },
+            {
+              "value": "·ฅ^•ﻌ•^ฅ·",
+              "label": "点で挟んだねこ顔",
+              "tags": [
+                "ドット",
+                "動物"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-animal"
+            },
+            {
+              "value": "·ʕ•ᴥ•ʔ·",
+              "label": "点で挟んだくま顔",
+              "tags": [
+                "ドット",
+                "動物"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-animal"
+            }
+          ]
+        },
+        {
+          "category": "line",
+          "heading": "SNS見出し・区切りに使えるドットライン",
+          "tags": [
+            "ドット",
+            "区切り",
+            "ライン"
+          ],
+          "items": [
+            {
+              "value": "・・・・・・・・",
+              "label": "点が続く区切り",
+              "tags": [
+                "ドット",
+                "区切り"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "⋆｡°✩ ・・・・ ✩°｡⋆",
+              "label": "星で挟む点線",
+              "tags": [
+                "ドット",
+                "区切り"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "♡ ・・・・・・ ♡",
+              "label": "ハートで挟む点線",
+              "tags": [
+                "ドット",
+                "区切り"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "─── ・ ───",
+              "label": "中央に点がある線",
+              "tags": [
+                "ドット",
+                "区切り"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "˚₊‧ ・・・・ ‧₊˚",
+              "label": "飾り付きの点線",
+              "tags": [
+                "ドット",
+                "区切り"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "✦ ・・・・・・ ✦",
+              "label": "星で挟む長い点線",
+              "tags": [
+                "ドット",
+                "区切り"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "· · · ── · · ·",
+              "label": "点と線の交互",
+              "tags": [
+                "ドット",
+                "区切り"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            },
+            {
+              "value": "⋆ ⋆ ⋆ ⋆ ⋆ ⋆ ⋆",
+              "label": "星点が並ぶ区切り",
+              "tags": [
+                "ドット",
+                "区切り"
+              ],
+              "wide": false,
+              "beadHref": "https://beads.mojimoon.com/zuan?utm_source=mojimoon&utm_medium=referral&utm_campaign=dot-line"
+            }
+          ]
         }
       ],
       "seo": {
         "heading": "模様をコピーして、必要ならビーズにする",
         "paragraphs": [
-          "ドット絵文字は、絵文字そのものではなく、点と線で小さい絵を作った文字です。スマホの幅で崩れないよう、一行あたりの文字数を短くしてあります。崩れないかは、コピーしたあとメモアプリで見てください。フォントが等幅でないと、星の点がずれます。",
+          "ドット絵文字は、絵文字そのものではなく、点と線で小さい絵を作った文字です。一行の・⋆˙ ⁺ ˖ はプロフィールや見出しに置けます。スマホの幅で崩れないよう、一行あたりの文字数を短くしてあります。崩れないかは、コピーしたあとメモアプリで見てください。フォントが等幅でないと、星の点がずれます。",
           "アイロンビーズ図案にするボタンは、模様に近い図案集を開きます。星はおしゃれ図案、ハートとリボンは無料図案、クリスマスのドットはクリスマス図案です。模様データは自動では渡らないので、見本を見ながらエディタでマスを塗ります。"
         ],
         "sections": [
@@ -29562,6 +30079,14 @@
               {
                 "title": "クリスマス",
                 "body": "ツリーは縦に長いので、チャットよりストーリーや待ち受けのメモ向きです。"
+              },
+              {
+                "title": "一行のドット絵文字",
+                "body": "・⋆˙ ⁺ ˖ のような点つなぎは、名前の横や見出しの下に置けます。縦に長い星や動物は、チャットよりメモ向きです。"
+              },
+              {
+                "title": "ドット動物",
+                "body": "ねこ・くま・うさぎは、点の目で顔だけ置くものと、複数行の全身があります。全身は等幅に近いメモで形が残りやすいです。"
               }
             ]
           }
@@ -29616,7 +30141,9 @@
           "title": "アイロンビーズ図案（無料）",
           "description": "点と線の模様を、ビーズの図案にする。"
         }
-      ]
+      ],
+      "twitterTitle": "ドット絵文字 コピペ｜ドットリボン・星ドット・ハートのドット記号 かわいい一覧",
+      "twitterDescription": "ドット絵文字をコピペできます。点でつないだ・⋆˙ ⁺ ˖ の一行や、ドットリボン、星ドット、ハートのドットをかわいい一覧から選べます。アイロンビーズの図案へも進めます。点の動物もあります。"
     },
     {
       "lastmod": "2026-11-23",
@@ -39388,25 +39915,25 @@
     },
     {
       "renderMode": "embed",
-      "lastmod": "2026-10-30",
+      "lastmod": "2026-12-28",
       "skipGeneratedEnrichment": true,
       "showGroupHeadings": true,
-      "pageSize": 200,
+      "pageSize": 240,
       "changefreq": "weekly",
       "priority": "0.8",
       "slug": "fancy-text-cursive",
       "path": "/fancy-text-generator/cursive/",
       "family": "fancy-text",
-      "title": "筆記体 変換｜A–Z一覧・名前・メッセージカード - MojiMoon",
-      "description": "AからZの細い筆記体と太い筆記体、よく使う名前、誕生日・ありがとう・クリスマスのカード文言をコピーできます。ひらがなは変換できません。",
-      "ogTitle": "筆記体 変換｜A–Z・名前・カード文言",
-      "ogDescription": "細い筆記体と太い筆記体のAからZ、名前、誕生日やクリスマスのカードをコピーできます。",
+      "title": "筆記体 変換｜名前の筆記体一覧（ローマ字）・A–Z・メッセージカード - MojiMoon",
+      "description": "名前をローマ字で筆記体にできます。akari・riko・mio などの例と、A–Z、カード文言をコピーできます。ひらがなは変換できません。細い筆記体の見本から名前をコピーできます。",
+      "ogTitle": "筆記体 変換｜名前の筆記体一覧（ローマ字）・A–Z・メッセージカード",
+      "ogDescription": "名前をローマ字で筆記体にできます。akari・riko・mio などの例と、A–Z、カード文言をコピーできます。ひらがなは変換できません。細い筆記体の見本から名前をコピーできます。",
       "eyebrow": "Cursive Copy",
       "h1": "筆記体 変換",
-      "hero": "英字を細い筆記体・太い筆記体・斜体にします。下の一覧に、AからZ、よく使う名前、誕生日やクリスマスのカード文言を置いています。ひらがなは変換できません。",
+      "hero": "英字を細い筆記体・太い筆記体・斜体にします。名前はローマ字で入れると筆記体になります。下の一覧に、AからZ、よく使う名前、名前の筆記体一覧、誕生日やクリスマスのカード文言を置いています。ひらがなは変換できません。",
       "catalogHeading": "コピーできる筆記体",
       "toolLabel": "筆記体の一覧",
-      "searchPlaceholder": "A、名前、誕生日、ありがとう、クリスマス",
+      "searchPlaceholder": "A、名前、akari、あかり、rico、誕生日、ありがとう",
       "draftPlaceholder": "文字をクリックするとここに追加されます",
       "composerHint": "名前とカード文言を草稿でつないでから、まとめてコピーできます。",
       "recentLabel": "最近コピーした筆記体",
@@ -39426,6 +39953,22 @@
         {
           "id": "card",
           "label": "メッセージカード"
+        },
+        {
+          "id": "girl-name",
+          "label": "女の子"
+        },
+        {
+          "id": "boy-name",
+          "label": "男の子"
+        },
+        {
+          "id": "en-name",
+          "label": "英語名"
+        },
+        {
+          "id": "popular-name",
+          "label": "よく検索"
         }
       ],
       "quickFilters": [
@@ -39448,6 +39991,22 @@
         {
           "label": "クリスマス",
           "query": "クリスマス"
+        },
+        {
+          "label": "女の子",
+          "query": "女の子"
+        },
+        {
+          "label": "男の子",
+          "query": "男の子"
+        },
+        {
+          "label": "英語名",
+          "query": "英語名"
+        },
+        {
+          "label": "よく検索",
+          "query": "よく検索"
         }
       ],
       "itemGroups": [
@@ -40454,6 +41013,153 @@
           ]
         },
         {
+          "category": "popular-name",
+          "heading": "名前の筆記体一覧（よく検索される名前）",
+          "tags": [
+            "名前",
+            "筆記体",
+            "名前の筆記体一覧",
+            "よく検索"
+          ],
+          "items": [
+            {
+              "value": "𝓐𝓴𝓪𝓻𝓲",
+              "label": "akari（あかり）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "よく検索",
+                "akari",
+                "あかり",
+                "女の子",
+                "Akari"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝓡𝓲𝓴𝓸",
+              "label": "riko（りこ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "よく検索",
+                "riko",
+                "りこ",
+                "女の子",
+                "Riko"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝓘𝓬𝓱𝓲𝓴𝓪",
+              "label": "ichika（いちか）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "よく検索",
+                "ichika",
+                "いちか",
+                "女の子",
+                "Ichika"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝓜𝓲𝓸",
+              "label": "mio（みお）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "よく検索",
+                "mio",
+                "みお",
+                "女の子",
+                "Mio"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝓚𝓸𝓱𝓪𝓻𝓾",
+              "label": "koharu（こはる）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "よく検索",
+                "koharu",
+                "こはる",
+                "女の子",
+                "Koharu"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝓨𝓾𝓲",
+              "label": "yui（ゆい）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "よく検索",
+                "yui",
+                "ゆい",
+                "女の子",
+                "Yui"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝓐𝓵𝓲𝓬𝓮",
+              "label": "alice（ありす）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "よく検索",
+                "alice",
+                "ありす",
+                "英語名",
+                "Alice"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝓗𝓪𝓻𝓾",
+              "label": "haru（はる）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "よく検索",
+                "haru",
+                "はる",
+                "男の子",
+                "Haru"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝓡𝓮𝓷",
+              "label": "ren（れん）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "よく検索",
+                "ren",
+                "れん",
+                "男の子",
+                "Ren"
+              ],
+              "wide": false
+            }
+          ]
+        },
+        {
           "category": "card",
           "heading": "メッセージカード",
           "tags": [
@@ -40960,6 +41666,938 @@
                 "飾り"
               ],
               "wide": true
+            }
+          ]
+        },
+        {
+          "category": "girl-name",
+          "heading": "名前の筆記体一覧（女の子）",
+          "tags": [
+            "名前",
+            "筆記体",
+            "名前の筆記体一覧",
+            "女の子"
+          ],
+          "items": [
+            {
+              "value": "ℛ𝒾𝒸ℴ",
+              "label": "rico（りこ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "rico",
+                "りこ",
+                "女の子",
+                "Rico"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒜𝒾𝓃𝒶",
+              "label": "aina（あいな）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "aina",
+                "あいな",
+                "女の子",
+                "Aina"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℋ𝒾𝓃𝒶𝓉𝒶",
+              "label": "hinata（ひなた）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "hinata",
+                "ひなた",
+                "女の子",
+                "Hinata"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℋ𝒾𝓂𝒶𝓇𝒾",
+              "label": "himari（ひまり）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "himari",
+                "ひまり",
+                "女の子",
+                "Himari"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒯𝓈𝓊𝓂𝓊ℊ𝒾",
+              "label": "tsumugi（つむぎ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "tsumugi",
+                "つむぎ",
+                "女の子",
+                "Tsumugi"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒴𝓊𝒶",
+              "label": "yua（ゆあ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "yua",
+                "ゆあ",
+                "女の子",
+                "Yua"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℛ𝒾ℴ",
+              "label": "rio（りお）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "rio",
+                "りお",
+                "女の子",
+                "Rio"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒮𝓊𝒾",
+              "label": "sui（すい）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "sui",
+                "すい",
+                "女の子",
+                "Sui"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℰ𝓂𝒶",
+              "label": "ema（えま）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "ema",
+                "えま",
+                "女の子",
+                "Ema"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒩ℴ𝒶",
+              "label": "noa（のあ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "noa",
+                "のあ",
+                "女の子",
+                "Noa"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒮𝒶𝓇𝒶",
+              "label": "sara（さら）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "sara",
+                "さら",
+                "女の子",
+                "Sara"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℛ𝒾𝒶",
+              "label": "ria（りあ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "ria",
+                "りあ",
+                "女の子",
+                "Ria"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℳ𝒾𝓉𝓈𝓊𝓀𝒾",
+              "label": "mitsuki（みつき）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "mitsuki",
+                "みつき",
+                "女の子",
+                "Mitsuki"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒦ℴ𝓉ℴ𝓃ℯ",
+              "label": "kotone（ことね）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "kotone",
+                "ことね",
+                "女の子",
+                "Kotone"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℋℴ𝓃ℴ𝓀𝒶",
+              "label": "honoka（ほのか）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "honoka",
+                "ほのか",
+                "女の子",
+                "Honoka"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒩𝒶𝓃𝒶𝓂𝒾",
+              "label": "nanami（ななみ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "nanami",
+                "ななみ",
+                "女の子",
+                "Nanami"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒜𝓎𝒶𝓀𝒶",
+              "label": "ayaka（あやか）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "ayaka",
+                "あやか",
+                "女の子",
+                "Ayaka"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℳ𝒾𝓈𝒶𝓀𝒾",
+              "label": "misaki（みさき）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "misaki",
+                "みさき",
+                "女の子",
+                "Misaki"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒴𝓊𝓀𝒾𝓃𝒶",
+              "label": "yukina（ゆきな）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "yukina",
+                "ゆきな",
+                "女の子",
+                "Yukina"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒦𝒶𝓃ℴ𝓃",
+              "label": "kanon（かのん）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "kanon",
+                "かのん",
+                "女の子",
+                "Kanon"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒦ℴ𝒽𝒶𝓃ℯ",
+              "label": "kohane（こはね）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "kohane",
+                "こはね",
+                "女の子",
+                "Kohane"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℋ𝒾𝓃𝒶𝓃ℴ",
+              "label": "hinano（ひなの）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "hinano",
+                "ひなの",
+                "女の子",
+                "Hinano"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒴𝓊𝒾𝓃𝒶",
+              "label": "yuina（ゆいな）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "yuina",
+                "ゆいな",
+                "女の子",
+                "Yuina"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒜𝓀𝒶𝓃ℯ",
+              "label": "akane（あかね）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "akane",
+                "あかね",
+                "女の子",
+                "Akane"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒮𝒽𝒾ℴ𝓇𝒾",
+              "label": "shiori（しおり）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "shiori",
+                "しおり",
+                "女の子",
+                "Shiori"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℳ𝒾𝓎𝓊",
+              "label": "miyu（みゆ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "miyu",
+                "みゆ",
+                "女の子",
+                "Miyu"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℛ𝒾𝓃ℴ𝓃",
+              "label": "rinon（りのん）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "rinon",
+                "りのん",
+                "女の子",
+                "Rinon"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒦ℴ𝓀ℴ𝓇ℴ",
+              "label": "kokoro（こころ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "kokoro",
+                "こころ",
+                "女の子",
+                "Kokoro"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℋ𝒾𝓎ℴ𝓇𝒾",
+              "label": "hiyori（ひより）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "hiyori",
+                "ひより",
+                "女の子",
+                "Hiyori"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℳℴ𝓂ℴ𝓀𝒶",
+              "label": "momoka（ももか）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "momoka",
+                "ももか",
+                "女の子",
+                "Momoka"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒦𝒶𝓇𝒾𝓃",
+              "label": "karin（かりん）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "karin",
+                "かりん",
+                "女の子",
+                "Karin"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒜𝒾𝓇𝒾",
+              "label": "airi（あいり）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "airi",
+                "あいり",
+                "女の子",
+                "Airi"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℳ𝒶𝓃𝒶",
+              "label": "mana（まな）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "mana",
+                "まな",
+                "女の子",
+                "Mana"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℛ𝒾𝓃𝓀𝒶",
+              "label": "rinka（りんか）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "rinka",
+                "りんか",
+                "女の子",
+                "Rinka"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒩𝒶𝓉𝓈𝓊𝓀𝒾",
+              "label": "natsuki（なつき）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "natsuki",
+                "なつき",
+                "女の子",
+                "Natsuki"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒮𝒶𝓎𝒶𝓀𝒶",
+              "label": "sayaka（さやか）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "sayaka",
+                "さやか",
+                "女の子",
+                "Sayaka"
+              ],
+              "wide": false
+            }
+          ]
+        },
+        {
+          "category": "boy-name",
+          "heading": "名前の筆記体一覧（男の子）",
+          "tags": [
+            "名前",
+            "筆記体",
+            "名前の筆記体一覧",
+            "男の子"
+          ],
+          "items": [
+            {
+              "value": "𝒴𝓊𝓉ℴ",
+              "label": "yuto（ゆうと）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "yuto",
+                "ゆうと",
+                "男の子",
+                "Yuto"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℋ𝒶𝓇𝓊𝓉ℴ",
+              "label": "haruto（はると）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "haruto",
+                "はると",
+                "男の子",
+                "Haruto"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℳ𝒾𝓃𝒶𝓉ℴ",
+              "label": "minato（みなと）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "minato",
+                "みなと",
+                "男の子",
+                "Minato"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒜𝓈𝒶𝒽𝒾",
+              "label": "asahi（あさひ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "asahi",
+                "あさひ",
+                "男の子",
+                "Asahi"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒮ℴ𝓉𝒶",
+              "label": "sota（そうた）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "sota",
+                "そうた",
+                "男の子",
+                "Sota"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒴𝓊𝓂𝒶",
+              "label": "yuma（ゆうま）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "yuma",
+                "ゆうま",
+                "男の子",
+                "Yuma"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℛ𝒾𝓀𝓊",
+              "label": "riku（りく）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "riku",
+                "りく",
+                "男の子",
+                "Riku"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℐ𝓉𝓈𝓊𝓀𝒾",
+              "label": "itsuki（いつき）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "itsuki",
+                "いつき",
+                "男の子",
+                "Itsuki"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒦𝒶𝒾𝓉ℴ",
+              "label": "kaito（かいと）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "kaito",
+                "かいと",
+                "男の子",
+                "Kaito"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒴𝓊𝓈ℯ𝒾",
+              "label": "yusei（ゆうせい）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "yusei",
+                "ゆうせい",
+                "男の子",
+                "Yusei"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒜ℴ𝓉ℴ",
+              "label": "aoto（あおと）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "aoto",
+                "あおと",
+                "男の子",
+                "Aoto"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℋ𝒶𝓇𝓊𝓀𝒾",
+              "label": "haruki（はるき）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "haruki",
+                "はるき",
+                "男の子",
+                "Haruki"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒴𝒶𝓂𝒶𝓉ℴ",
+              "label": "yamato（やまと）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "yamato",
+                "やまと",
+                "男の子",
+                "Yamato"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒦ℴ𝓈ℯ𝒾",
+              "label": "kosei（こうせい）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "kosei",
+                "こうせい",
+                "男の子",
+                "Kosei"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℛ𝒾𝓉𝓈𝓊",
+              "label": "ritsu（りつ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "ritsu",
+                "りつ",
+                "男の子",
+                "Ritsu"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒦𝒶𝓃𝒶𝓉𝒶",
+              "label": "kanata（かなた）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "kanata",
+                "かなた",
+                "男の子",
+                "Kanata"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒮𝒶𝓀𝓊",
+              "label": "saku（さく）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "saku",
+                "さく",
+                "男の子",
+                "Saku"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℛℯ𝒾",
+              "label": "rei（れい）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "rei",
+                "れい",
+                "男の子",
+                "Rei"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒩𝒶ℴ",
+              "label": "nao（なお）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "nao",
+                "なお",
+                "男の子",
+                "Nao"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℋ𝒶𝓎𝒶𝓉ℴ",
+              "label": "hayato（はやと）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "hayato",
+                "はやと",
+                "男の子",
+                "Hayato"
+              ],
+              "wide": false
+            }
+          ]
+        },
+        {
+          "category": "en-name",
+          "heading": "名前の筆記体一覧（英語名）",
+          "tags": [
+            "名前",
+            "筆記体",
+            "名前の筆記体一覧",
+            "英語名"
+          ],
+          "items": [
+            {
+              "value": "ℒ𝓊𝒸𝒶𝓈",
+              "label": "lucas（ルーカス）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "lucas",
+                "ルーカス",
+                "英語名",
+                "Lucas"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒪𝓁𝒾𝓋ℯ𝓇",
+              "label": "oliver（オリバー）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "oliver",
+                "オリバー",
+                "英語名",
+                "Oliver"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒜𝓂ℯ𝓁𝒾𝒶",
+              "label": "amelia（アメリア）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "amelia",
+                "アメリア",
+                "英語名",
+                "Amelia"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒞𝒽𝒶𝓇𝓁ℴ𝓉𝓉ℯ",
+              "label": "charlotte（シャーロット）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "charlotte",
+                "シャーロット",
+                "英語名",
+                "Charlotte"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℋℯ𝓃𝓇𝓎",
+              "label": "henry（ヘンリー）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "henry",
+                "ヘンリー",
+                "英語名",
+                "Henry"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒥𝒶𝒸𝓀",
+              "label": "jack（ジャック）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "jack",
+                "ジャック",
+                "英語名",
+                "Jack"
+              ],
+              "wide": false
+            },
+            {
+              "value": "𝒜𝓋𝒶",
+              "label": "ava（アヴァ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "ava",
+                "アヴァ",
+                "英語名",
+                "Ava"
+              ],
+              "wide": false
+            },
+            {
+              "value": "ℳ𝒾𝓁𝒶",
+              "label": "mila（ミラ）",
+              "tags": [
+                "名前",
+                "筆記体",
+                "名前の筆記体一覧",
+                "mila",
+                "ミラ",
+                "英語名",
+                "Mila"
+              ],
+              "wide": false
             }
           ]
         }
@@ -49908,6 +51546,11 @@
           "href": "/kaomoji/peek/",
           "title": "チラ見顔文字",
           "description": "壁の陰から見る顔。指差しは正面です。"
+        },
+        {
+          "href": "/kaomoji/kimoi/",
+          "title": "きもい顔文字",
+          "description": "ニチャアやデュフフのネタ笑い。面白い顔より口元がゆるみます。"
         }
       ]
     },
@@ -53717,6 +55360,522 @@
           "href": "/kaomoji/kawaii/",
           "title": "可愛い顔文字",
           "description": "落ち込みをやわらかくしたいときの、丸い顔です。"
+        }
+      ]
+    },
+    {
+      "lastmod": "2026-12-28",
+      "skipGeneratedEnrichment": true,
+      "showGroupHeadings": true,
+      "pageSize": 200,
+      "changefreq": "weekly",
+      "priority": "0.84",
+      "slug": "kaomoji-kimoi",
+      "path": "/kaomoji/kimoi/",
+      "family": "kaomoji",
+      "navCurrent": "kaomoji",
+      "title": "きもい 顔文字 コピペ｜ニチャア・デュフフ・キモい笑い ネタ顔文字一覧 - MojiMoon",
+      "description": "きもい顔文字をコピペできます。ニチャアやデュフフはネタの笑いです。(´ڡ`)ﾆﾁｬｱとﾃﾞｭﾌﾌを、ツッコミやドン引きの顔と一緒に選べます。友達同士の冗談や推し活の実況に使えます。きもかわの顔も同じページです。",
+      "ogTitle": "きもい 顔文字 コピペ｜ニチャア・デュフフ・キモい笑い ネタ顔文字一覧",
+      "ogDescription": "きもい顔文字をコピペできます。ニチャアやデュフフはネタの笑いです。(´ڡ`)ﾆﾁｬｱとﾃﾞｭﾌﾌを、ツッコミやドン引きの顔と一緒に選べます。友達同士の冗談や推し活の実況に使えます。きもかわの顔も同じページです。",
+      "twitterTitle": "きもい 顔文字 コピペ｜ニチャア・デュフフ・キモい笑い ネタ顔文字一覧",
+      "twitterDescription": "きもい顔文字をコピペできます。ニチャアやデュフフはネタの笑いです。(´ڡ`)ﾆﾁｬｱとﾃﾞｭﾌﾌを、ツッコミやドン引きの顔と一緒に選べます。友達同士の冗談や推し活の実況に使えます。きもかわの顔も同じページです。",
+      "eyebrow": "Kimoi Kaomoji",
+      "h1": "きもい顔文字・キモい顔文字",
+      "hero": "きもい顔文字は、ニチャアやデュフフのように口元がゆるむネタの笑いで、SNSのツッコミや推し活の友達同士の冗談に使います。相手を傷つけるために送る顔ではありません。からかい寄りの笑いは面白い顔文字、笑いが消えた横目はジト目顔文字に分けています。",
+      "toolLabel": "きもい顔文字",
+      "searchPlaceholder": "きもい、ニチャア、デュフフ、コポォ、推し、キモッ、絵文字",
+      "draftPlaceholder": "顔文字をクリックするとここに入ります",
+      "composerHint": "きもい顔は友達へのネタとして文末に一つ。相手を傷つける文には足しません。",
+      "recentLabel": "最近使ったきもい顔文字",
+      "categories": [
+        {
+          "id": "teiban",
+          "label": "定番"
+        },
+        {
+          "id": "nichaa",
+          "label": "ニチャア"
+        },
+        {
+          "id": "otaku",
+          "label": "デュフフ"
+        },
+        {
+          "id": "oshi",
+          "label": "推し"
+        },
+        {
+          "id": "donbiki",
+          "label": "ドン引き"
+        },
+        {
+          "id": "kunekune",
+          "label": "うねうね"
+        },
+        {
+          "id": "emoji",
+          "label": "絵文字"
+        }
+      ],
+      "quickFilters": [
+        {
+          "label": "定番",
+          "query": "定番"
+        },
+        {
+          "label": "ニチャア",
+          "query": "ニチャア"
+        },
+        {
+          "label": "デュフフ",
+          "query": "デュフフ"
+        },
+        {
+          "label": "推し",
+          "query": "推し"
+        },
+        {
+          "label": "ドン引き",
+          "query": "ドン引き"
+        },
+        {
+          "label": "うねうね",
+          "query": "うねうね"
+        },
+        {
+          "label": "絵文字",
+          "query": "絵文字"
+        }
+      ],
+      "heroLinks": [
+        {
+          "href": "/kaomoji/funny/",
+          "label": "面白い顔文字"
+        },
+        {
+          "href": "/kaomoji/jitome/",
+          "label": "ジト目顔文字"
+        },
+        {
+          "href": "/kaomoji/oshi/",
+          "label": "推し活顔文字"
+        },
+        {
+          "href": "/kaomoji/scared/",
+          "label": "怖い顔文字"
+        },
+        {
+          "href": "/kaomoji/",
+          "label": "顔文字一覧"
+        }
+      ],
+      "itemGroups": [
+        {
+          "category": "teiban",
+          "heading": "定番のきもい顔文字",
+          "tags": [
+            "顔文字",
+            "きもい",
+            "キモい",
+            "定番",
+            "ネタ"
+          ],
+          "items": [
+            {
+              "value": "(´ڡ`)ﾆﾁｬｱ",
+              "label": "定番のニチャ顔"
+            },
+            {
+              "value": "きもい( ͡° ͜ʖ ͡°)",
+              "label": "横目でニヤけるきもい"
+            },
+            {
+              "value": "ｷﾓｲ(ﾟ∀ﾟ)ﾆﾁｬ",
+              "label": "半角のキモイとニチャ"
+            },
+            {
+              "value": "(￢ڡ￢)ｷﾓｯ",
+              "label": "ジト目ぎみのキモッ"
+            },
+            {
+              "value": "きもかわ(´艸`)ﾆﾔ",
+              "label": "きもかわの草笑い"
+            },
+            {
+              "value": "(ﾟڡﾟ)ﾆﾁｬ",
+              "label": "目が点のニチャ"
+            },
+            {
+              "value": "きもっ(¬ڡ¬)",
+              "label": "ひらがなのきもっ"
+            },
+            {
+              "value": "(´ڡ`)きもい顔",
+              "label": "言葉つきのきもい顔"
+            },
+            {
+              "value": "キモいよ(・ε・)ﾆﾔｧ",
+              "label": "口をとがらせたキモいよ"
+            },
+            {
+              "value": "( ͡~ ͜ʖ ͡°)ｷﾓ",
+              "label": "片目をつぶったキモ"
+            }
+          ]
+        },
+        {
+          "category": "nichaa",
+          "heading": "ニチャア・ニヤニヤ笑い",
+          "tags": [
+            "顔文字",
+            "ニチャア",
+            "ニヤニヤ",
+            "きもい"
+          ],
+          "items": [
+            {
+              "value": "ニチャア( ͡° ͜ʖ ͡°)",
+              "label": "ニチャアの一言"
+            },
+            {
+              "value": "にちゃあ(￢ڡ￢)",
+              "label": "ひらがなのにちゃあ"
+            },
+            {
+              "value": "(ﾟ∀ﾟ)ﾆﾁｬｧ",
+              "label": "伸ばしたニチャァ"
+            },
+            {
+              "value": "ﾆﾁｬｱｱ(´艸`)",
+              "label": "長いニチャアア"
+            },
+            {
+              "value": "(¬ڡ¬)にちゃっ",
+              "label": "短いにちゃっ"
+            },
+            {
+              "value": "にちゃにちゃ(・ε・)",
+              "label": "繰り返すにちゃ"
+            },
+            {
+              "value": "(ﾟڡﾟ)ニチャア",
+              "label": "目が点のニチャア"
+            },
+            {
+              "value": "(*´ڡ`*)ﾆﾁｬ",
+              "label": "頬のあるニチャ"
+            },
+            {
+              "value": "ニチャ…(￢ڡ￢)ゞ",
+              "label": "余韻のニチャ"
+            },
+            {
+              "value": "(´ڡ`)っニチャ",
+              "label": "小さく漏れるニチャ"
+            }
+          ]
+        },
+        {
+          "category": "otaku",
+          "heading": "デュフフ・コポォ（オタク笑い）",
+          "tags": [
+            "顔文字",
+            "デュフフ",
+            "コポォ",
+            "オタク",
+            "きもい"
+          ],
+          "items": [
+            {
+              "value": "ﾃﾞｭﾌﾌ",
+              "label": "半角のデュフフ"
+            },
+            {
+              "value": "デュフフ(ﾟ⊿ﾟ)ﾊｧ",
+              "label": "息の漏れるデュフフ"
+            },
+            {
+              "value": "ｺﾎﾟｫ",
+              "label": "半角のコポォ"
+            },
+            {
+              "value": "コポォ( ﾟ∀ﾟ)ﾉ",
+              "label": "手を上げたコポォ"
+            },
+            {
+              "value": "ﾃﾞｭﾌﾌﾌ(；´Д｀)汗",
+              "label": "汗だくのデュフフフ"
+            },
+            {
+              "value": "(；´∀`)ｺﾎﾟｫｫ",
+              "label": "伸ばしたコポォォ"
+            },
+            {
+              "value": "でゅふふ(ﾟ⊿ﾟ)ゞ",
+              "label": "ひらがなのでゅふふ"
+            },
+            {
+              "value": "ｺﾎﾟｺﾎﾟ(；´Д｀)ﾌｩ",
+              "label": "繰り返すコポコポ"
+            }
+          ]
+        },
+        {
+          "category": "oshi",
+          "heading": "推しを見てニヤける・限界オタク",
+          "tags": [
+            "顔文字",
+            "推し",
+            "推し活",
+            "限界オタク",
+            "きもい"
+          ],
+          "items": [
+            {
+              "value": "推し見てﾆﾁｬ( ͡° ͜ʖ ͡°)",
+              "label": "推しを見てニチャ"
+            },
+            {
+              "value": "限界オタク(；´ڡ`)ﾊｧﾊｧ",
+              "label": "限界オタクの一言"
+            },
+            {
+              "value": "推しが尊い(´艸`)ゞ",
+              "label": "尊くてニヤける"
+            },
+            {
+              "value": "現場でﾃﾞｭﾌﾌ(ﾟ∀ﾟ)ﾉ",
+              "label": "現場のデュフフ"
+            },
+            {
+              "value": "推し供給過多(ﾉ∀｀)ﾆﾁｬ",
+              "label": "供給過多でニヤける"
+            },
+            {
+              "value": "尊死寸前(´ڡ`)",
+              "label": "尊死寸前の顔"
+            },
+            {
+              "value": "推しの笑顔でｺﾎﾟｫ(ﾟ⊿ﾟ)",
+              "label": "推しの笑顔でコポォ"
+            },
+            {
+              "value": "限界化( ͡~ ͜ʖ ͡°)ﾆﾁｬ",
+              "label": "限界化してニチャ"
+            }
+          ]
+        },
+        {
+          "category": "donbiki",
+          "heading": "キモッ！ドン引きリアクション",
+          "tags": [
+            "顔文字",
+            "キモッ",
+            "ドン引き",
+            "虫",
+            "きもい"
+          ],
+          "items": [
+            {
+              "value": "キモッ！((( ；ﾟДﾟ)))",
+              "label": "キモッの一言"
+            },
+            {
+              "value": "虫ｷﾓｯ(´Д｀；)",
+              "label": "虫にキモッ"
+            },
+            {
+              "value": "うへぇ(´；∀；｀)",
+              "label": "うへぇのドン引き"
+            },
+            {
+              "value": "ドン引き((( ；∀；)))",
+              "label": "ドン引きの一言"
+            },
+            {
+              "value": "ｷﾓｯ虫無理(ﾟ皿ﾟ)",
+              "label": "虫が無理な顔"
+            },
+            {
+              "value": "ぬめっ(´Д｀；)",
+              "label": "ぬめっとした反応"
+            },
+            {
+              "value": "げっ( ;∀;)ﾉ",
+              "label": "げっの一言"
+            },
+            {
+              "value": "鳥肌ｷﾓｯ((( ；´Д｀)))",
+              "label": "鳥肌のキモッ"
+            },
+            {
+              "value": "無理無理(´Д｀；)虫",
+              "label": "虫に無理無理"
+            },
+            {
+              "value": "ひぇっ虫だ(ﾟДﾟ;)",
+              "label": "虫を見つけたひぇっ"
+            }
+          ]
+        },
+        {
+          "category": "kunekune",
+          "heading": "うねうね・くねくね動くきもかわ顔文字",
+          "tags": [
+            "顔文字",
+            "うねうね",
+            "くねくね",
+            "きもかわ"
+          ],
+          "items": [
+            {
+              "value": "うねうね～(´艸`)～",
+              "label": "うねうねの一言"
+            },
+            {
+              "value": "～くねくね(・ε・)～",
+              "label": "くねくねの一言"
+            },
+            {
+              "value": "～( ͡° ͜ʖ ͡°)～",
+              "label": "左右に揺れる顔"
+            },
+            {
+              "value": "うねうね動く～(ﾟ∀ﾟ)～",
+              "label": "動くうねうね"
+            },
+            {
+              "value": "くねくね～(¬ڡ¬)～",
+              "label": "余韻のくねくね"
+            },
+            {
+              "value": "～うね(￢ڡ￢)うね～",
+              "label": "うねを挟んだ顔"
+            },
+            {
+              "value": "(ﾟڡﾟ)～くねくね～",
+              "label": "後ろでくねる顔"
+            },
+            {
+              "value": "にょろにょろ～(・ε・)～",
+              "label": "にょろにょろの顔"
+            }
+          ]
+        },
+        {
+          "category": "emoji",
+          "heading": "絵文字付き・きもかわ組み合わせ",
+          "tags": [
+            "顔文字",
+            "絵文字",
+            "きもかわ",
+            "きもい"
+          ],
+          "items": [
+            {
+              "value": "🤢(´Д｀；)げっ",
+              "label": "吐き気とげっ"
+            },
+            {
+              "value": "🐛キモッ(ﾟДﾟ;)",
+              "label": "虫とキモッ"
+            },
+            {
+              "value": "🫠ﾆﾁｬ( ͡° ͜ʖ ͡°)",
+              "label": "とろけるニチャ"
+            },
+            {
+              "value": "🥴ﾃﾞｭﾌﾌ(ﾟ⊿ﾟ)",
+              "label": "ふらふらデュフフ"
+            },
+            {
+              "value": "🫣推しﾆﾁｬ(¬ڡ¬)",
+              "label": "隠れて推しニチャ"
+            },
+            {
+              "value": "🪳げっ((( ；∀；)))",
+              "label": "虫のげっ"
+            },
+            {
+              "value": "🤢🐛(ﾟ皿ﾟ)むり",
+              "label": "虫に吐き気"
+            },
+            {
+              "value": "🫠ｺﾎﾟｫ(ﾟ∀ﾟ)",
+              "label": "とろけるコポォ"
+            }
+          ]
+        }
+      ],
+      "seo": {
+        "heading": "ニチャアの口元と、ネタとして使う距離感",
+        "paragraphs": [
+          "きもい顔文字は、自分の笑い方が少しキモいくらいゆるむネタの顔です。(´ڡ`)ﾆﾁｬｱ は口が「ڡ」になって涎が出そうな笑い、ﾃﾞｭﾌﾌ と ｺﾎﾟｫ はオタクが堪えきれないときの息です。",
+          "友達へのツッコミや推し活の実況には使えます。相手を下げる言葉と一緒に送ると、冗談ではなく攻撃になります。"
+        ],
+        "sections": [
+          {
+            "heading": "きもい顔文字の使い分け",
+            "cards": [
+              {
+                "title": "「ニチャア」顔文字の由来と口元の記号",
+                "body": "ニチャアは、口角がゆるんで涎が出そうな笑いを言葉にしたネタです。口の「ڡ」や「ڡ」に近いゆるい口が目印で、普通のニヤニヤより一段キモかわいく見えます。文末に一つ置くと、自分でツッコむ余白が残ります。"
+              },
+              {
+                "title": "ネタとして使う時の相手との距離感",
+                "body": "きもい顔文字は、仲のいい友達や推し活仲間への冗談向きです。初対面や目上の人、相手の見た目を笑う文には使いません。キモッは虫やぬめっとした物へのドン引きに使い、人そのものを指しません。"
+              },
+              {
+                "title": "きもい と きもかわ の違い",
+                "body": "きもいは、笑い方がだらしなく見えるネタです。きもかわは、そのだらしなさがかわいく見える温度です。うねうね動く顔や絵文字付きの組み合わせは、きもかわ寄りです。ドン引きのキモッは、きもかわとは分けて使います。"
+              }
+            ]
+          }
+        ],
+        "links": [
+          {
+            "href": "/kaomoji/funny/",
+            "label": "面白い顔文字"
+          },
+          {
+            "href": "/kaomoji/jitome/",
+            "label": "ジト目顔文字"
+          },
+          {
+            "href": "/kaomoji/oshi/",
+            "label": "推し活顔文字"
+          },
+          {
+            "href": "/kaomoji/scared/",
+            "label": "怖い顔文字"
+          },
+          {
+            "href": "/kaomoji/",
+            "label": "顔文字一覧"
+          }
+        ]
+      },
+      "related": [
+        {
+          "href": "/kaomoji/funny/",
+          "title": "面白い顔文字",
+          "description": "ニヤニヤや指差しのからかい。きもい顔は、より口元がゆるむネタです。"
+        },
+        {
+          "href": "/kaomoji/jitome/",
+          "title": "ジト目顔文字",
+          "description": "笑いが消えた横目。ニチャアのあとに冷めた目を置くときに使います。"
+        },
+        {
+          "href": "/kaomoji/oshi/",
+          "title": "推し活顔文字",
+          "description": "推しを見て限界になる顔。ニチャアより素直な推し活の顔です。"
+        },
+        {
+          "href": "/kaomoji/scared/",
+          "title": "怖い顔文字",
+          "description": "怖がる顔。虫へのキモッはドン引きで、怖がりとは別です。"
         }
       ]
     }
