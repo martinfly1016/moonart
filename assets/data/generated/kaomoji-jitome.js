@@ -30,6 +30,18 @@ window.MojiMoonToolData = {
     {
       "label": "推し",
       "query": "推し"
+    },
+    {
+      "label": "真顔・無表情",
+      "query": "真顔"
+    },
+    {
+      "label": "スン・虚無",
+      "query": "虚無"
+    },
+    {
+      "label": "真顔ツッコミ",
+      "query": "ツッコミ"
     }
   ],
   "categories": [
@@ -64,6 +76,18 @@ window.MojiMoonToolData = {
     {
       "id": "oshi",
       "label": "推し"
+    },
+    {
+      "id": "magao",
+      "label": "真顔・無表情"
+    },
+    {
+      "id": "sun",
+      "label": "スン・虚無"
+    },
+    {
+      "id": "atsu",
+      "label": "真顔ツッコミ"
     }
   ],
   "pageSize": 200,
@@ -808,6 +832,360 @@ window.MojiMoonToolData = {
         "ジト目",
         "推し",
         "推し活"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "真顔キープ(￣ー￣)",
+      "label": "表情を動かさない",
+      "category": "magao",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "無表情",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "無表情のまま(￣_￣)",
+      "label": "無表情を保つ",
+      "category": "magao",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "無表情",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "感情オフ(´-ω-`)",
+      "label": "感情を切った顔",
+      "category": "magao",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "無表情",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "真顔で聞く(￣＾￣)",
+      "label": "真顔で耳を傾ける",
+      "category": "magao",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "無表情",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "口を結んだ真顔(・ε・；)",
+      "label": "口を結ぶ",
+      "category": "magao",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "無表情",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "まばたきだけ真顔(￣‥￣)",
+      "label": "まばたきだけ動く",
+      "category": "magao",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "無表情",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "真顔でうなずく(・_・)ﾉｼ",
+      "label": "真顔のうなずき",
+      "category": "magao",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "無表情",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "無の表情(￣～￣)",
+      "label": "波口の無表情",
+      "category": "magao",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "無表情",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "真顔で既読(－ω－)ゞ",
+      "label": "既読だけ返す",
+      "category": "magao",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "無表情",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "表情筋休憩中(￣､￣)",
+      "label": "表情筋をお休み",
+      "category": "magao",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "無表情",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "スン顔(´-ω-`)",
+      "label": "スンとした顔",
+      "category": "sun",
+      "tags": [
+        "顔文字",
+        "スン",
+        "虚無",
+        "真顔",
+        "無表情"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "虚無(￣ー￣)…",
+      "label": "虚無の余韻",
+      "category": "sun",
+      "tags": [
+        "顔文字",
+        "スン",
+        "虚無",
+        "真顔",
+        "無表情"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "感情が消えた(・ω・｀)",
+      "label": "感情が抜けた",
+      "category": "sun",
+      "tags": [
+        "顔文字",
+        "スン",
+        "虚無",
+        "真顔",
+        "無表情"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "スン……(￣_￣)",
+      "label": "長いスン",
+      "category": "sun",
+      "tags": [
+        "顔文字",
+        "スン",
+        "虚無",
+        "真顔",
+        "無表情"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "心が無(´･ω･`)",
+      "label": "心が空っぽ",
+      "category": "sun",
+      "tags": [
+        "顔文字",
+        "スン",
+        "虚無",
+        "真顔",
+        "無表情"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "虚無顔で帰宅(－_－)ﾉ",
+      "label": "虚無で帰る",
+      "category": "sun",
+      "tags": [
+        "顔文字",
+        "スン",
+        "虚無",
+        "真顔",
+        "無表情"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "何も感じない(￣‥￣)…",
+      "label": "何も残らない",
+      "category": "sun",
+      "tags": [
+        "顔文字",
+        "スン",
+        "虚無",
+        "真顔",
+        "無表情"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "スン顔でスルー(・_・)σ",
+      "label": "スンのまま流す",
+      "category": "sun",
+      "tags": [
+        "顔文字",
+        "スン",
+        "虚無",
+        "真顔",
+        "無表情"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "真顔で圧(￣ー￣)",
+      "label": "真顔の圧",
+      "category": "atsu",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "圧",
+        "ツッコミ",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "真顔ツッコミ(・_・)ﾉ",
+      "label": "真顔のツッコミ",
+      "category": "atsu",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "圧",
+        "ツッコミ",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "それ本気？真顔(￣_￣)",
+      "label": "本気か確かめる",
+      "category": "atsu",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "圧",
+        "ツッコミ",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "真顔で待つ(－ω－)ﾉ",
+      "label": "真顔で返事を待つ",
+      "category": "atsu",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "圧",
+        "ツッコミ",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "圧がすごい真顔(￣＾￣)",
+      "label": "圧のある真顔",
+      "category": "atsu",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "圧",
+        "ツッコミ",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "真顔で「で？」(・ε・)",
+      "label": "続きを促す真顔",
+      "category": "atsu",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "圧",
+        "ツッコミ",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "無言の圧(￣‥￣)ｼﾞｰ",
+      "label": "無言で圧をかける",
+      "category": "atsu",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "圧",
+        "ツッコミ",
+        "ジト目"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "真顔で見返す(－_－)ﾉｼ",
+      "label": "真顔で見返す",
+      "category": "atsu",
+      "tags": [
+        "顔文字",
+        "真顔",
+        "圧",
+        "ツッコミ",
+        "ジト目"
       ],
       "wide": false,
       "beadHref": ""

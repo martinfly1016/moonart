@@ -1073,7 +1073,7 @@
   </url>
   <url>
     <loc>https://mojimoon.com/kaomoji/jitome/</loc>
-    <lastmod>2026-12-02</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.84</priority>
   </url>
@@ -1146,6 +1146,12 @@
   <url>
     <loc>https://mojimoon.com/kaomoji/kimoi/</loc>
     <lastmod>2026-12-28</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.84</priority>
+  </url>
+  <url>
+    <loc>https://mojimoon.com/kaomoji/dokidoki/</loc>
+    <lastmod>2026-12-29</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.84</priority>
   </url>
