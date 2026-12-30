@@ -174,8 +174,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "(｀・θ・´)",
-      "label": "きりっとした小鳥",
+      "value": "(・v・)",
+      "label": "vのくちばし",
       "category": "teiban",
       "tags": [
         "顔文字",
@@ -234,53 +234,53 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
+      "value": "(ε･)◞",
+      "label": "たまごから顔を出す",
+      "category": "hiyoko",
+      "tags": [
+        "顔文字",
+        "鳥",
+        "ひよこ",
+        "ピヨ",
+        "ピヨピヨ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "⊂(･ε･)⊃",
+      "label": "ふわふわの羽",
+      "category": "hiyoko",
+      "tags": [
+        "顔文字",
+        "鳥",
+        "ひよこ",
+        "ピヨ",
+        "ピヨピヨ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🥚→(･ϖ･)",
+      "label": "たまごからひよこ",
+      "category": "hiyoko",
+      "tags": [
+        "顔文字",
+        "鳥",
+        "ひよこ",
+        "ピヨ",
+        "ピヨピヨ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
       "value": "ぴよぴよ( ･ϖ･)",
       "label": "ぴよぴよ鳴く",
-      "category": "hiyoko",
-      "tags": [
-        "顔文字",
-        "鳥",
-        "ひよこ",
-        "ピヨ",
-        "ピヨピヨ",
-        "かわいい"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "ひよこです(・θ＜)",
-      "label": "ひよこの名乗り",
-      "category": "hiyoko",
-      "tags": [
-        "顔文字",
-        "鳥",
-        "ひよこ",
-        "ピヨ",
-        "ピヨピヨ",
-        "かわいい"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "(・θ・)ピヨッ",
-      "label": "短いピヨッ",
-      "category": "hiyoko",
-      "tags": [
-        "顔文字",
-        "鳥",
-        "ひよこ",
-        "ピヨ",
-        "ピヨピヨ",
-        "かわいい"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "ﾋﾟﾖﾋﾟﾖ(･θ･)",
-      "label": "半角のピヨピヨ",
       "category": "hiyoko",
       "tags": [
         "顔文字",
@@ -309,38 +309,38 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "たまごからピヨ(・θ・)ノ",
-      "label": "かえったばかり",
-      "category": "hiyoko",
-      "tags": [
-        "顔文字",
-        "鳥",
-        "ひよこ",
-        "ピヨ",
-        "ピヨピヨ",
-        "かわいい"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "ひよこ歩き(θ)ピヨ",
-      "label": "よちよち歩く",
-      "category": "hiyoko",
-      "tags": [
-        "顔文字",
-        "鳥",
-        "ひよこ",
-        "ピヨ",
-        "ピヨピヨ",
-        "かわいい"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "ふわふわひよこ(◕θ◕)",
+      "value": "ふわふわひよこ(◕ᴗ◕)",
       "label": "まるいひよこ",
+      "category": "hiyoko",
+      "tags": [
+        "顔文字",
+        "鳥",
+        "ひよこ",
+        "ピヨ",
+        "ピヨピヨ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ˎ₍ ᵕ v ᵕ ₎ˏ",
+      "label": "ちいさなピヨ",
+      "category": "hiyoko",
+      "tags": [
+        "顔文字",
+        "鳥",
+        "ひよこ",
+        "ピヨ",
+        "ピヨピヨ",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "( ˘ ㅂ ˘ )ピヨ",
+      "label": "目を細めたひよこ",
       "category": "hiyoko",
       "tags": [
         "顔文字",
@@ -369,8 +369,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "ぺんぎん(・θ・)ノ",
-      "label": "手を振るペンギン",
+      "value": "( ･ㅂ･)ﾉ",
+      "label": "フリッパーを振る",
       "category": "penguin",
       "tags": [
         "顔文字",
@@ -383,8 +383,22 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "(・θ・)ペンギン",
-      "label": "名前を後ろに",
+      "value": "。∠(･ϖ･ )ゝ",
+      "label": "首をかしげるペンギン",
+      "category": "penguin",
+      "tags": [
+        "顔文字",
+        "鳥",
+        "ペンギン",
+        "ぺんぎん",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "┌(･Θ･)┘",
+      "label": "両手を上げるペンギン",
       "category": "penguin",
       "tags": [
         "顔文字",
@@ -411,21 +425,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "氷のうえのぺんぎん(・θ・)",
-      "label": "氷の上で立つ",
-      "category": "penguin",
-      "tags": [
-        "顔文字",
-        "鳥",
-        "ペンギン",
-        "ぺんぎん",
-        "かわいい"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "ぺんぎん歩き(θ)ノシ",
+      "value": "(･ㅂ･)ノシ",
       "label": "左右に揺れる",
       "category": "penguin",
       "tags": [
@@ -439,7 +439,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "まるぺん(・⊝・)ノ",
+      "value": "┌(◕ㅂ◕)┘",
       "label": "まるいペンギン",
       "category": "penguin",
       "tags": [
@@ -453,8 +453,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "ぺんぎんのあいさつ(･θ･)ﾉ",
-      "label": "朝のあいさつ",
+      "value": "。∠(・v・ )ゝ",
+      "label": "あいさつするペンギン",
       "category": "penguin",
       "tags": [
         "顔文字",
@@ -467,8 +467,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "おなかまるぺん(◕θ◕)ノ",
-      "label": "おなかがまるい",
+      "value": "( ˘ㅂ˘ )ﾉ",
+      "label": "目を細めて手を振る",
       "category": "penguin",
       "tags": [
         "顔文字",
@@ -481,8 +481,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "ふくろう(・θ・)",
-      "label": "定番のふくろう",
+      "value": "{◎v◎}",
+      "label": "まる目のふくろう",
       "category": "fukurou",
       "tags": [
         "顔文字",
@@ -495,8 +495,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "ホーホー(・⊝・)",
-      "label": "ホーホーと鳴く",
+      "value": "(◉ᴗ◉)",
+      "label": "大きな目でにっこり",
       "category": "fukurou",
       "tags": [
         "顔文字",
@@ -509,8 +509,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "みみずく(｀・θ・´)",
-      "label": "耳のあるみみずく",
+      "value": "(◎▽◎)",
+      "label": "目を見開くふくろう",
       "category": "fukurou",
       "tags": [
         "顔文字",
@@ -523,8 +523,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "(◉θ◉)ふくろう",
-      "label": "大きな目のふくろう",
+      "value": "(●⊝●)",
+      "label": "まるい口のふくろう",
       "category": "fukurou",
       "tags": [
         "顔文字",
@@ -537,8 +537,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "まる目ふくろう(●θ●)",
-      "label": "まるい目",
+      "value": "{◎Θ◎}",
+      "label": "きりっとしたふくろう",
       "category": "fukurou",
       "tags": [
         "顔文字",
@@ -551,8 +551,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "みみずくの耳(／・θ・＼)",
-      "label": "耳が立つ",
+      "value": "(◉ω◉)",
+      "label": "夜のふくろう",
       "category": "fukurou",
       "tags": [
         "顔文字",
@@ -565,8 +565,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "ふくろうの見回り(・θ・)ﾝ?",
-      "label": "首をかしげる",
+      "value": "／(⊙ω⊙)＼",
+      "label": "みみずくの耳",
       "category": "fukurou",
       "tags": [
         "顔文字",
@@ -579,8 +579,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "夜ふくろう(・θ・)☆",
-      "label": "夜の星と一緒",
+      "value": "(◎▽◎)ホー",
+      "label": "ホーと鳴く",
       "category": "fukurou",
       "tags": [
         "顔文字",
@@ -593,7 +593,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "文鳥です(・θ・)",
+      "value": "文鳥です(･v･)",
       "label": "文鳥の名乗り",
       "category": "pet",
       "tags": [
@@ -625,7 +625,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "すずめチュン(・θ・)",
+      "value": "すずめチュン(･ε･)",
       "label": "すずめのチュン",
       "category": "pet",
       "tags": [
@@ -657,7 +657,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "インコおしゃべり(・θ・)♪",
+      "value": "インコおしゃべり(◕ㅂ◕)♪",
       "label": "おしゃべりインコ",
       "category": "pet",
       "tags": [
@@ -673,7 +673,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "すずめの朝(・θ＜)",
+      "value": "すずめの朝(・⊝・)",
       "label": "朝のすずめ",
       "category": "pet",
       "tags": [
@@ -705,7 +705,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "文鳥ふくらむ(●θ●)",
+      "value": "文鳥ふくらむ(●ᴗ●)",
       "label": "まるくふくらむ",
       "category": "pet",
       "tags": [
@@ -721,7 +721,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "手乗り文鳥(・θ・)♡",
+      "value": "手乗り文鳥( ˘ v ˘ )♡",
       "label": "手のひらの文鳥",
       "category": "pet",
       "tags": [
@@ -737,7 +737,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "インコの水浴び(・θ・)ｼｬﾊﾞ",
+      "value": "インコの水浴び(･ㅂ･)ｼｬﾊﾞ",
       "label": "水浴びのあと",
       "category": "pet",
       "tags": [
@@ -753,8 +753,53 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "はばたく(・θ・)ﾉｼ",
+      "value": "ε(･ϖ･)з",
       "label": "羽をはばたかせる",
+      "category": "fly",
+      "tags": [
+        "顔文字",
+        "鳥",
+        "はばたく",
+        "飛ぶ",
+        "動き",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "⊂(･ε･)⊃ ﾊﾞｻﾊﾞｻ",
+      "label": "バサバサ羽ばたく",
+      "category": "fly",
+      "tags": [
+        "顔文字",
+        "鳥",
+        "はばたく",
+        "飛ぶ",
+        "動き",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ε=ε=ε=(･v･)",
+      "label": "空を飛ぶ小鳥",
+      "category": "fly",
+      "tags": [
+        "顔文字",
+        "鳥",
+        "はばたく",
+        "飛ぶ",
+        "動き",
+        "かわいい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ヾ(･ϖ･)ﾉﾞ",
+      "label": "羽を振って飛ぶ",
       "category": "fly",
       "tags": [
         "顔文字",
@@ -783,8 +828,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "ぴょんと飛ぶ(・θ・)ノ",
-      "label": "ぴょんと跳ぶ",
+      "value": "ε(◕ϖ◕)з",
+      "label": "まる目で羽ばたく",
       "category": "fly",
       "tags": [
         "顔文字",
@@ -798,8 +843,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "羽ばたき( ･ϖ･)ﾉ",
-      "label": "小さく羽ばたく",
+      "value": "⊂(･ㅂ･)⊃",
+      "label": "羽を広げる",
       "category": "fly",
       "tags": [
         "顔文字",
@@ -813,53 +858,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "空まで飛ぶ(・θ・)彡",
-      "label": "空へ上がる",
-      "category": "fly",
-      "tags": [
-        "顔文字",
-        "鳥",
-        "はばたく",
-        "飛ぶ",
-        "動き",
-        "かわいい"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "小鳥が横切る～(・θ・)～",
-      "label": "横を横切る",
-      "category": "fly",
-      "tags": [
-        "顔文字",
-        "鳥",
-        "はばたく",
-        "飛ぶ",
-        "動き",
-        "かわいい"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "着地する(・θ・)ﾉ",
-      "label": "枝に降りる",
-      "category": "fly",
-      "tags": [
-        "顔文字",
-        "鳥",
-        "はばたく",
-        "飛ぶ",
-        "動き",
-        "かわいい"
-      ],
-      "wide": false,
-      "beadHref": ""
-    },
-    {
-      "value": "くるっと回る(・ϖ・)ゞ",
-      "label": "くるっと向きを変える",
+      "value": "ヾ(・v・)ﾉﾞ",
+      "label": "飛び立つ小鳥",
       "category": "fly",
       "tags": [
         "顔文字",
@@ -891,7 +891,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "🐤ピヨ(・θ・)",
+      "value": "🐤(ε･)◞",
       "label": "ひよこの絵文字",
       "category": "emoji",
       "tags": [
@@ -909,7 +909,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "🐧ぺんぎん(・θ・)",
+      "value": "🐧( ･ㅂ･)ﾉ",
       "label": "ペンギンの絵文字",
       "category": "emoji",
       "tags": [
@@ -927,7 +927,7 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "🦉ふくろう(・θ・)",
+      "value": "🦉{◎v◎}",
       "label": "ふくろうの絵文字",
       "category": "emoji",
       "tags": [
@@ -981,8 +981,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "🐤ひよこ日和(・θ・)",
-      "label": "ひよこの日和",
+      "value": "🐤ピヨ(・v・)",
+      "label": "ピヨの絵文字",
       "category": "emoji",
       "tags": [
         "顔文字",
@@ -999,8 +999,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "🐧よちよち(・θ・)ノ",
-      "label": "よちよちペンギン",
+      "value": "🐧┌(･Θ･)┘",
+      "label": "手を上げるペンギン絵文字",
       "category": "emoji",
       "tags": [
         "顔文字",

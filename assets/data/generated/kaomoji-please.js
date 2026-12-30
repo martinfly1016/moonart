@@ -863,8 +863,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "お願い 🙏",
-      "label": "短いお願いの絵文字",
+      "value": "🙏🥺✨",
+      "label": "うるうるお願い",
       "category": "emoji",
       "tags": [
         "顔文字",
@@ -877,8 +877,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "お願いします 🙏",
-      "label": "丁寧なお願いの絵文字",
+      "value": "🙇‍♀️🙏💦",
+      "label": "ぺこりと合掌",
       "category": "emoji",
       "tags": [
         "顔文字",
@@ -891,8 +891,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "おねがいします 🙏",
-      "label": "ひらがなの丁寧",
+      "value": "🙏💕(人ᵕᴗᵕ人)",
+      "label": "かわいい合掌",
       "category": "emoji",
       "tags": [
         "顔文字",
@@ -905,8 +905,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "🙏 おねがい",
-      "label": "絵文字が先",
+      "value": "🥺👉👈🙏",
+      "label": "もじもじお願い",
       "category": "emoji",
       "tags": [
         "顔文字",
@@ -919,8 +919,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "かわいくお願い 🙏✨",
-      "label": "きらめきを足す",
+      "value": "🙏🥺💕",
+      "label": "ハートのお願い",
       "category": "emoji",
       "tags": [
         "顔文字",
@@ -933,8 +933,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "🙏 合掌でお願い",
-      "label": "合掌の一言",
+      "value": "🙇‍♀️🙏✨",
+      "label": "きらめくぺこり",
       "category": "emoji",
       "tags": [
         "顔文字",
@@ -947,8 +947,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "ひとつお願い 🙏",
-      "label": "一つに絞る絵文字",
+      "value": "🙏💦🥺",
+      "label": "汗のお願い",
       "category": "emoji",
       "tags": [
         "顔文字",
@@ -961,8 +961,8 @@ window.MojiMoonToolData = {
       "beadHref": ""
     },
     {
-      "value": "よろしくお願いします 🙏",
-      "label": "よろしくの絵文字",
+      "value": "🥺🙏💗",
+      "label": "ピンクのお願い",
       "category": "emoji",
       "tags": [
         "顔文字",
