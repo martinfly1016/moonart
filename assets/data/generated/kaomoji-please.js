@@ -30,6 +30,18 @@ window.MojiMoonToolData = {
     {
       "label": "土下座",
       "query": "土下座"
+    },
+    {
+      "label": "丁寧",
+      "query": "丁寧"
+    },
+    {
+      "label": "絵文字",
+      "query": "絵文字"
+    },
+    {
+      "label": "推し",
+      "query": "推し"
     }
   ],
   "categories": [
@@ -60,6 +72,18 @@ window.MojiMoonToolData = {
     {
       "id": "dogeza",
       "label": "土下座"
+    },
+    {
+      "id": "teinei",
+      "label": "丁寧"
+    },
+    {
+      "id": "emoji",
+      "label": "絵文字"
+    },
+    {
+      "id": "oshi",
+      "label": "推し"
     }
   ],
   "pageSize": 200,
@@ -684,6 +708,388 @@ window.MojiMoonToolData = {
         "土下座",
         "お願い",
         "おねがい"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "お願いします(人´ω｀人)",
+      "label": "丁寧な仕事LINE",
+      "category": "teinei",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "お願いします",
+        "丁寧",
+        "敬語",
+        "よろしく"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "よろしくお願いいたします(人˘ω˘人)",
+      "label": "改まったお願い",
+      "category": "teinei",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "お願いします",
+        "丁寧",
+        "敬語",
+        "よろしく"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ご確認をお願いします(人´∀｀人)",
+      "label": "確認の依頼",
+      "category": "teinei",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "お願いします",
+        "丁寧",
+        "敬語",
+        "よろしく"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "お手数ですがお願いします(人・ω・人)",
+      "label": "ひと手間の依頼",
+      "category": "teinei",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "お願いします",
+        "丁寧",
+        "敬語",
+        "よろしく"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ご返信をお願いします(人˘꒳˘人)",
+      "label": "返事を待つ",
+      "category": "teinei",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "お願いします",
+        "丁寧",
+        "敬語",
+        "よろしく"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "こちらでお願いします(人ᵕᴗᵕ人)",
+      "label": "こちら、と指す丁寧",
+      "category": "teinei",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "お願いします",
+        "丁寧",
+        "敬語",
+        "よろしく"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "少々お待ちください、お願いします(人´꒳`人)",
+      "label": "待ち時間のお願い",
+      "category": "teinei",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "お願いします",
+        "丁寧",
+        "敬語",
+        "よろしく"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "明日までにお願いします(人・∀・人)",
+      "label": "期限つきの依頼",
+      "category": "teinei",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "お願いします",
+        "丁寧",
+        "敬語",
+        "よろしく"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ご査収のほどお願いします(人´∀｀)人",
+      "label": "資料を渡すとき",
+      "category": "teinei",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "お願いします",
+        "丁寧",
+        "敬語",
+        "よろしく"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "引き続きよろしくお願いします(人´ω｀)人",
+      "label": "続きのお願い",
+      "category": "teinei",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "お願いします",
+        "丁寧",
+        "敬語",
+        "よろしく"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🙏🥺✨",
+      "label": "うるうるお願い",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "絵文字",
+        "🙏",
+        "合掌"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🙇‍♀️🙏💦",
+      "label": "ぺこりと合掌",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "絵文字",
+        "🙏",
+        "合掌"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🙏💕(人ᵕᴗᵕ人)",
+      "label": "かわいい合掌",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "絵文字",
+        "🙏",
+        "合掌"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🥺👉👈🙏",
+      "label": "もじもじお願い",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "絵文字",
+        "🙏",
+        "合掌"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🙏🥺💕",
+      "label": "ハートのお願い",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "絵文字",
+        "🙏",
+        "合掌"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🙇‍♀️🙏✨",
+      "label": "きらめくぺこり",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "絵文字",
+        "🙏",
+        "合掌"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🙏💦🥺",
+      "label": "汗のお願い",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "絵文字",
+        "🙏",
+        "合掌"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "🥺🙏💗",
+      "label": "ピンクのお願い",
+      "category": "emoji",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "絵文字",
+        "🙏",
+        "合掌"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ファンサお願いします(人ᵕᴗᵕ人)",
+      "label": "ファンサを頼む",
+      "category": "oshi",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "推し",
+        "ファンサ",
+        "当選",
+        "祈願"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "当選祈願お願いします 🙏",
+      "label": "当選を祈る",
+      "category": "oshi",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "推し",
+        "ファンサ",
+        "当選",
+        "祈願"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "推しに届け、お願いします(人´꒳`人)",
+      "label": "想いを届ける",
+      "category": "oshi",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "推し",
+        "ファンサ",
+        "当選",
+        "祈願"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "チケット当たりますように 🙏",
+      "label": "チケット祈願",
+      "category": "oshi",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "推し",
+        "ファンサ",
+        "当選",
+        "祈願"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ファンサください(人˶ᵕᵕ˶人)",
+      "label": "かわいくファンサ待ち",
+      "category": "oshi",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "推し",
+        "ファンサ",
+        "当選",
+        "祈願"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "当選しますように、お願いします 🙏",
+      "label": "当選のお願い",
+      "category": "oshi",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "推し",
+        "ファンサ",
+        "当選",
+        "祈願"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "最前で見たい、お願いします(人´ω｀人)",
+      "label": "最前のお願い",
+      "category": "oshi",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "推し",
+        "ファンサ",
+        "当選",
+        "祈願"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "応援するので、ファンサお願いします 🙏",
+      "label": "応援とお願い",
+      "category": "oshi",
+      "tags": [
+        "顔文字",
+        "お願い",
+        "推し",
+        "ファンサ",
+        "当選",
+        "祈願"
       ],
       "wide": false,
       "beadHref": ""
