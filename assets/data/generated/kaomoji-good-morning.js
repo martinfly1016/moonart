@@ -22,6 +22,18 @@ window.MojiMoonToolData = {
     {
       "label": "元気",
       "query": "元気"
+    },
+    {
+      "label": "おはようございます（丁寧・職場LINEにも）",
+      "query": "丁寧"
+    },
+    {
+      "label": "寝起き・眠い朝・起きれない",
+      "query": "寝起き"
+    },
+    {
+      "label": "推しへのおはよう・朝のあいさつ投稿",
+      "query": "推し"
     }
   ],
   "categories": [
@@ -44,9 +56,21 @@ window.MojiMoonToolData = {
     {
       "id": "message",
       "label": "短文"
+    },
+    {
+      "id": "teinei",
+      "label": "おはようございます（丁寧・職場LINEにも）"
+    },
+    {
+      "id": "neoki",
+      "label": "寝起き・眠い朝・起きれない"
+    },
+    {
+      "id": "oshi",
+      "label": "推しへのおはよう・朝のあいさつ投稿"
     }
   ],
-  "pageSize": 48,
+  "pageSize": 200,
   "items": [
     {
       "value": "(｡･ω･)ﾉﾞ",
@@ -484,6 +508,370 @@ window.MojiMoonToolData = {
       "tags": [
         "LINE",
         "短文"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはようございます(˶ᵔ ᵕ ᵔ˶)ﾉ",
+      "label": "丁寧なまるい顔",
+      "category": "teinei",
+      "tags": [
+        "おはよう",
+        "おはようございます",
+        "丁寧",
+        "職場",
+        "LINE"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはようございます。今日もよろしくお願いします(｡･ω･)ﾉﾞ",
+      "label": "職場の朝のあいさつ",
+      "category": "teinei",
+      "tags": [
+        "おはよう",
+        "おはようございます",
+        "丁寧",
+        "職場",
+        "LINE"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはようございます☀( ´ ▽ ` )ﾉ",
+      "label": "太陽つきの丁寧",
+      "category": "teinei",
+      "tags": [
+        "おはよう",
+        "おはようございます",
+        "丁寧",
+        "職場",
+        "LINE"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはようございます(*ˊᵕˋ*)ﾉ",
+      "label": "やわらかい丁寧",
+      "category": "teinei",
+      "tags": [
+        "おはよう",
+        "おはようございます",
+        "丁寧",
+        "職場",
+        "LINE"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはようございます、本日もよろしくお願いいたします(人´∀｀)",
+      "label": "本日もよろしく",
+      "category": "teinei",
+      "tags": [
+        "おはよう",
+        "おはようございます",
+        "丁寧",
+        "職場",
+        "LINE"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはようございます(๑˘︶˘๑)ﾉ",
+      "label": "目を細めた丁寧",
+      "category": "teinei",
+      "tags": [
+        "おはよう",
+        "おはようございます",
+        "丁寧",
+        "職場",
+        "LINE"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはようございます☀良い一日を(*´▽`*)",
+      "label": "良い一日を",
+      "category": "teinei",
+      "tags": [
+        "おはよう",
+        "おはようございます",
+        "丁寧",
+        "職場",
+        "LINE"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはようございます。ご連絡ありがとうございます(｡•ᴗ•｡)",
+      "label": "連絡への返事",
+      "category": "teinei",
+      "tags": [
+        "おはよう",
+        "おはようございます",
+        "丁寧",
+        "職場",
+        "LINE"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはようございます(っ˘ω˘ς )ﾉ",
+      "label": "抱えるような丁寧",
+      "category": "teinei",
+      "tags": [
+        "おはよう",
+        "おはようございます",
+        "丁寧",
+        "職場",
+        "LINE"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはようございます、朝のあいさつです( *ˊᵕˋ)ﾉ",
+      "label": "朝のあいさつです",
+      "category": "teinei",
+      "tags": [
+        "おはよう",
+        "おはようございます",
+        "丁寧",
+        "職場",
+        "LINE"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "ねむい…まだ布団の中(´-ω-`)zzz",
+      "label": "まだ布団の中",
+      "category": "neoki",
+      "tags": [
+        "おはよう",
+        "寝起き",
+        "眠い",
+        "朝",
+        "起きれない"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "起きれない朝(。-ω-)zzz",
+      "label": "起きれない朝",
+      "category": "neoki",
+      "tags": [
+        "おはよう",
+        "寝起き",
+        "眠い",
+        "朝",
+        "起きれない"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "あと5分だけ…(っ-ω-ς)zzZ",
+      "label": "あと5分",
+      "category": "neoki",
+      "tags": [
+        "おはよう",
+        "寝起き",
+        "眠い",
+        "朝",
+        "起きれない"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "寝起きでぼーっとしてる( ˘ω˘ )ｽﾔｧ",
+      "label": "寝起きでぼーっと",
+      "category": "neoki",
+      "tags": [
+        "おはよう",
+        "寝起き",
+        "眠い",
+        "朝",
+        "起きれない"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "アラーム止めたのにまた寝た(´-ω-`)｡o○",
+      "label": "また寝た朝",
+      "category": "neoki",
+      "tags": [
+        "おはよう",
+        "寝起き",
+        "眠い",
+        "朝",
+        "起きれない"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはよう…まだ目が開かない(´-εก̀ )",
+      "label": "目が開かない",
+      "category": "neoki",
+      "tags": [
+        "おはよう",
+        "寝起き",
+        "眠い",
+        "朝",
+        "起きれない"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "眠いままおはよう(。-ω-)ﾉ",
+      "label": "眠いままのあいさつ",
+      "category": "neoki",
+      "tags": [
+        "おはよう",
+        "寝起き",
+        "眠い",
+        "朝",
+        "起きれない"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "布団から出られない朝(´；ω；`)",
+      "label": "布団から出られない",
+      "category": "neoki",
+      "tags": [
+        "おはよう",
+        "寝起き",
+        "眠い",
+        "朝",
+        "起きれない"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "推しおはよう☀今日も大好き(♡˙︶˙♡)",
+      "label": "推しへの大好き",
+      "category": "oshi",
+      "tags": [
+        "おはよう",
+        "推し",
+        "推し活",
+        "朝",
+        "投稿"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはよう、推しが尊い朝(*˃̵ᴗ˂̵)و",
+      "label": "尊い朝",
+      "category": "oshi",
+      "tags": [
+        "おはよう",
+        "推し",
+        "推し活",
+        "朝",
+        "投稿"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "現場前のおはよう(๑•̀ㅂ•́)و✧",
+      "label": "現場前のあいさつ",
+      "category": "oshi",
+      "tags": [
+        "おはよう",
+        "推し",
+        "推し活",
+        "朝",
+        "投稿"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "推しの配信、朝から待機(｡･∀･)ﾉﾞ",
+      "label": "朝から配信待ち",
+      "category": "oshi",
+      "tags": [
+        "おはよう",
+        "推し",
+        "推し活",
+        "朝",
+        "投稿"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはよう担当カラーで今日もいくよ🩷",
+      "label": "担当カラーの朝",
+      "category": "oshi",
+      "tags": [
+        "おはよう",
+        "推し",
+        "推し活",
+        "朝",
+        "投稿"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "朝から推しの話していい？(˶ᵔ ᵕ ᵔ˶)♡",
+      "label": "朝から推しの話",
+      "category": "oshi",
+      "tags": [
+        "おはよう",
+        "推し",
+        "推し活",
+        "朝",
+        "投稿"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "おはよう、今日の現場がんばる(ง •̀ω•́)ง",
+      "label": "現場をがんばる",
+      "category": "oshi",
+      "tags": [
+        "おはよう",
+        "推し",
+        "推し活",
+        "朝",
+        "投稿"
+      ],
+      "wide": false,
+      "beadHref": ""
+    },
+    {
+      "value": "推しおはよう。今日もいちばんかわいい✨",
+      "label": "いちばんかわいい",
+      "category": "oshi",
+      "tags": [
+        "おはよう",
+        "推し",
+        "推し活",
+        "朝",
+        "投稿"
       ],
       "wide": false,
       "beadHref": ""
