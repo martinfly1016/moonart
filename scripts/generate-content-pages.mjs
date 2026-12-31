@@ -199,7 +199,6 @@ const legacyListTargets = [
   { html: 'emoji-combinations/white/index.html', data: 'assets/data/emoji-combinations.js', category: 'white' },
   { html: 'kaomoji/index.html', data: 'assets/data/kaomoji.js' },
   { html: 'kaomoji/love/index.html', data: 'assets/data/kaomoji.js', category: 'love' },
-  { html: 'kaomoji/rabbit/index.html', data: 'assets/data/kaomoji.js', category: 'rabbit' },
   { html: 'special-characters/arrow/index.html', data: 'assets/data/special-characters.js', category: 'arrow' },
   { html: 'kawaii-copy/index.html', data: 'assets/data/kawaii-copy.js', lead: kawaiiHieroglyphLead },
   { html: 'kawaii-copy/yumekawa/index.html', data: 'assets/data/kawaii-copy.js', query: 'ゆめかわ' },
